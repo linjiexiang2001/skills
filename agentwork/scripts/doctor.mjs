@@ -40,10 +40,13 @@ const REQUIRED_FILES = [
   'scripts/doctor.mjs',
 ];
 
-const PURITY_RULES = [
+// Public default rules intentionally omit private company/project names.
+// Maintainers can add local-only rules via AGENTWORK_PURITY_EXTRA_RULES:
+// a JSON array of { category, pattern, flags }.
+const BASE_PURITY_RULES = [
   {
     category: 'company-or-private-project',
-    regex: /微盟|weimob|天玑|tianji|webot|dsh-ops|magpie-dsh-ops|workbuddy|zcode|\bmagpie\b/gi,
+    regex: /@[\w.-]+\.(?:internal|corp|local)\b|\b(?:internal|private)-project\b/gi,
   },
   {
     category: 'concrete-model-or-vendor',
@@ -55,9 +58,33 @@ const PURITY_RULES = [
   },
   {
     category: 'hardcoded-local-tool-or-path',
-    regex: /~\/\.workbuddy|~\/\.opencodereview|\/c\/Program Files|agy-fast_fast|\bagy-fast\b|migrated-settings_magpie|migrated-settings|dsh-ops-tools|sessionrelay|\bgraft\b|tmp-ledger(?:\.py)?|cross-review(?:\.mjs)?|\bask-matt\b|mattpocock|\bponytail\b|impeccable|ego-browser|oil-ui-pro|oil-art-landing|oil-motion-effect/gi,
+    regex: /\/c\/Program Files|\bgraft\b|tmp-ledger(?:\.py)?|cross-review(?:\.mjs)?|\bask-matt\b|mattpocock|\bponytail\b|impeccable|ego-browser|oil-ui-pro|oil-art-landing|oil-motion-effect/gi,
   },
 ];
+
+function buildPurityRules() {
+  const rules = BASE_PURITY_RULES.map((rule) => ({ ...rule }));
+  const raw = process.env.AGENTWORK_PURITY_EXTRA_RULES;
+  if (!raw) return rules;
+  try {
+    const extra = JSON.parse(raw);
+    if (!Array.isArray(extra)) return rules;
+    for (const item of extra) {
+      if (!item || typeof item.pattern !== 'string') continue;
+      try {
+        rules.push({
+          category: typeof item.category === 'string' ? item.category : 'private-project',
+          regex: new RegExp(item.pattern, typeof item.flags === 'string' ? item.flags : 'gi'),
+        });
+      } catch {
+        // Ignore malformed local rule entries.
+      }
+    }
+  } catch {
+    // Ignore malformed local rule JSON.
+  }
+  return rules;
+}
 
 function parseArgs(argv) {
   const opts = { local: false, json: false, help: false };
@@ -190,6 +217,7 @@ function checkMarkdownLinks(mdFiles, errors) {
 }
 
 function checkOpenSourcePurity(files, errors) {
+  const purityRules = buildPurityRules();
   let scannedLines = 0;
   for (const file of files) {
     const relFile = path.relative(AGENTWORK_ROOT, file).replaceAll('\\', '/');
@@ -204,7 +232,7 @@ function checkOpenSourcePurity(files, errors) {
       const line = isProbeScript
         ? lines[idx].replace(/CLAUDE\.md|\.claude(?:\/skills)?/g, '')
         : lines[idx];
-      for (const rule of PURITY_RULES) {
+      for (const rule of purityRules) {
         rule.regex.lastIndex = 0;
         let m;
         while ((m = rule.regex.exec(line)) !== null) {

@@ -98,6 +98,8 @@ node <agentwork-dir>/scripts/doctor.mjs
 node <agentwork-dir>/scripts/doctor.mjs --local
 ```
 
+公开默认规则不内置私有公司/项目名；如需在本地继续校验私有名称，可通过环境变量 `AGENTWORK_PURITY_EXTRA_RULES` 传入 JSON 规则数组（每项含 `category`、`pattern`、`flags`）。
+
 ---
 
 ## 部署与目录结构
