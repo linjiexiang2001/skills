@@ -376,17 +376,13 @@ function probeMemory(baseRoot, cwd) {
 }
 
 function probeRouter() {
-  const candidates = [];
-  if (process.env.AGENTWORK_ROUTER) {
-    candidates.push(path.resolve(process.env.AGENTWORK_ROUTER));
+  const routerPath = process.env.AGENTWORK_ROUTER;
+  if (!routerPath) {
+    return { present: false, path: null };
   }
-  candidates.push(
-    path.join(os.homedir(), '.agents', 'scripts', 'skill-catalog', 'skill-catalog.mjs')
-  );
-  for (const candidate of candidates) {
-    if (isFile(candidate)) {
-      return { present: true, path: candidate };
-    }
+  const candidate = path.resolve(routerPath);
+  if (isFile(candidate)) {
+    return { present: true, path: candidate };
   }
   return { present: false, path: null };
 }

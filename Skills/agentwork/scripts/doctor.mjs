@@ -297,27 +297,35 @@ function checkEnvProbeSelfTest(errors) {
   }
 }
 
+function expandHomePath(p, home) {
+  if (p === '~') return home;
+  if (p.startsWith('~/') || p.startsWith('~\\')) return path.join(home, p.slice(2));
+  return p;
+}
+
+function parseLocalPathList(envName, home) {
+  const raw = process.env[envName];
+  if (!raw) return [];
+  let values = null;
+  try {
+    const parsed = JSON.parse(raw);
+    if (Array.isArray(parsed)) values = parsed;
+  } catch {
+    // Not JSON; fall back to delimiter-separated paths.
+  }
+  if (!values) values = raw.split(path.delimiter);
+  return values
+    .filter((item) => typeof item === 'string' && item.trim())
+    .map((item) => path.resolve(expandHomePath(item.trim(), home)));
+}
+
 function checkLocalHealth(errors, warnings, localSummary) {
   const home = os.homedir();
   const canonicalRoot = fs.realpathSync(AGENTWORK_ROOT);
   localSummary.canonicalRoot = canonicalRoot;
 
-  // 1. Cross-host Junction / SSOT reachability
-  const mirrors = [
-    path.join(home, '.config', 'magpie', 'library', 'skills', 'agentwork'),
-    path.join(
-      home,
-      '.gemini',
-      'config',
-      'plugins',
-      'migrated-settings',
-      'skills',
-      'magpie-skills',
-      '.skills',
-      'agentwork'
-    ),
-    path.join(home, '.codex', 'skills', 'agentwork'),
-  ];
+  // 1. Optional cross-host mirror reachability (configure via AGENTWORK_LOCAL_MIRRORS)
+  const mirrors = parseLocalPathList('AGENTWORK_LOCAL_MIRRORS', home);
   localSummary.mirrors = [];
   for (const mirror of mirrors) {
     const parent = path.dirname(mirror);
@@ -352,17 +360,10 @@ function checkLocalHealth(errors, warnings, localSummary) {
     }
   }
 
-  // Check stale stub absence
-  const staleStub = path.join(
-    home,
-    '.gemini',
-    'config',
-    'plugins',
-    'migrated-settings',
-    'skills',
-    'agentwork'
-  );
-  if (fs.existsSync(staleStub)) {
+  // Optional stale stub checks (configure via AGENTWORK_LOCAL_STALE_STUBS)
+  const staleStubs = parseLocalPathList('AGENTWORK_LOCAL_STALE_STUBS', home);
+  for (const staleStub of staleStubs) {
+    if (!fs.existsSync(staleStub)) continue;
     const stubSkill = path.join(staleStub, 'SKILL.md');
     const stubRefs = path.join(staleStub, 'references');
     const size = fs.existsSync(stubSkill) ? fs.statSync(stubSkill).size : 0;
@@ -373,17 +374,26 @@ function checkLocalHealth(errors, warnings, localSummary) {
     }
   }
 
-  // 2. External skill-catalog router health (if present)
-  const catalogScript = path.join(home, '.agents', 'scripts', 'skill-catalog', 'skill-catalog.mjs');
-  if (fs.existsSync(catalogScript)) {
+  // 2. Optional external router health (configure via AGENTWORK_ROUTER)
+  const routerScript = process.env.AGENTWORK_ROUTER
+    ? path.resolve(expandHomePath(process.env.AGENTWORK_ROUTER, home))
+    : null;
+  const hitsStaleStub = (out) =>
+    staleStubs.some(
+      (stub) =>
+        out.includes(stub) ||
+        out.includes(stub.replaceAll('\\', '/')) ||
+        out.includes(stub.replaceAll('/', '\\'))
+    );
+  if (routerScript && fs.existsSync(routerScript)) {
     try {
       const out = execFileSync(
         process.execPath,
-        [catalogScript, 'search', 'agentwork', '--limit', '3', '--readonly'],
+        [routerScript, 'search', 'agentwork', '--limit', '3', '--readonly'],
         { encoding: 'utf8', timeout: 10000, windowsHide: true }
       );
-      if (/migrated-settings[\\/]+skills[\\/]+agentwork[\\/]+SKILL\.md/i.test(out)) {
-        errors.push('[local:router] skill-catalog still resolves agentwork to removed stub path');
+      if (hitsStaleStub(out)) {
+        errors.push('[local:router] router still resolves agentwork to a removed stub path');
         localSummary.router = 'stub-hit';
       } else {
         localSummary.router = 'ok';
@@ -393,65 +403,66 @@ function checkLocalHealth(errors, warnings, localSummary) {
       try {
         const out = execFileSync(
           process.execPath,
-          [catalogScript, 'search', 'agentwork', '--limit', '3'],
+          [routerScript, 'search', 'agentwork', '--limit', '3'],
           { encoding: 'utf8', timeout: 10000, windowsHide: true }
         );
-        if (/migrated-settings[\\/]+skills[\\/]+agentwork[\\/]+SKILL\.md/i.test(out)) {
-          errors.push('[local:router] skill-catalog still resolves agentwork to removed stub path');
+        if (hitsStaleStub(out)) {
+          errors.push('[local:router] router still resolves agentwork to a removed stub path');
           localSummary.router = 'stub-hit';
         } else {
           localSummary.router = 'ok';
         }
       } catch (err2) {
-        errors.push(`[local:router] skill-catalog health check failed: ${err2.message}`);
+        errors.push(`[local:router] router health check failed: ${err2.message}`);
         localSummary.router = 'error';
       }
     }
   } else {
-    localSummary.router = 'not-installed';
+    localSummary.router = routerScript ? 'not-found' : 'not-configured';
   }
 
-  // 3. Optional local ponytail hook health (100% read-only via createRequire)
-  const ponytailConfigPath = path.join(home, '.claude', 'ponytail', 'hooks', 'ponytail-config.js');
-  const ponytailInstrPath = path.join(
-    home,
-    '.claude',
-    'ponytail',
-    'hooks',
-    'ponytail-instructions.js'
-  );
-  if (fs.existsSync(ponytailConfigPath) && fs.existsSync(ponytailInstrPath)) {
-    try {
-      const req = createRequire(import.meta.url);
-      const cfg = req(ponytailConfigPath);
-      const instr = req(ponytailInstrPath);
-      const defaultMode = cfg.getDefaultMode();
-      const rendered = instr.getPonytailInstructions(defaultMode);
-      localSummary.ponytail = { defaultMode, healthy: true };
-      if (defaultMode === 'ultra++') {
-        const conflicting = [
-          'lazy senior developer',
-          'shortest working diff wins',
-          'The best code is the code never written',
-          '## The smallest complete change',
-        ];
-        for (const phrase of conflicting) {
-          if (rendered.toLowerCase().includes(phrase.toLowerCase())) {
-            errors.push(
-              `[local:ponytail] ultra++ output contains conflicting minimal-diff phrase: "${phrase}"`
-            );
-            localSummary.ponytail.healthy = false;
-          }
-        }
-      } else {
-        warnings.push(`[local:ponytail] Default mode resolved to "${defaultMode}" (not ultra++)`);
-      }
-    } catch (err) {
-      errors.push(`[local:ponytail] Failed to evaluate ponytail hooks: ${err.message}`);
-      localSummary.ponytail = { healthy: false, error: err.message };
-    }
+  // 3. Optional hook health (configure via AGENTWORK_PONYTAIL_HOOKS_DIR)
+  const hooksDir = process.env.AGENTWORK_PONYTAIL_HOOKS_DIR
+    ? path.resolve(expandHomePath(process.env.AGENTWORK_PONYTAIL_HOOKS_DIR, home))
+    : null;
+  if (!hooksDir) {
+    localSummary.ponytail = 'not-configured';
   } else {
-    localSummary.ponytail = 'not-installed';
+    const ponytailConfigPath = path.join(hooksDir, 'ponytail-config.js');
+    const ponytailInstrPath = path.join(hooksDir, 'ponytail-instructions.js');
+    if (!fs.existsSync(ponytailConfigPath) || !fs.existsSync(ponytailInstrPath)) {
+      localSummary.ponytail = 'not-found';
+    } else {
+      try {
+        const req = createRequire(import.meta.url);
+        const cfg = req(ponytailConfigPath);
+        const instr = req(ponytailInstrPath);
+        const defaultMode = cfg.getDefaultMode();
+        const rendered = instr.getPonytailInstructions(defaultMode);
+        localSummary.ponytail = { defaultMode, healthy: true };
+        if (defaultMode === 'ultra++') {
+          const conflicting = [
+            'lazy senior developer',
+            'shortest working diff wins',
+            'The best code is the code never written',
+            '## The smallest complete change',
+          ];
+          for (const phrase of conflicting) {
+            if (rendered.toLowerCase().includes(phrase.toLowerCase())) {
+              errors.push(
+                `[local:ponytail] ultra++ output contains conflicting minimal-diff phrase: "${phrase}"`
+              );
+              localSummary.ponytail.healthy = false;
+            }
+          }
+        } else {
+          warnings.push(`[local:ponytail] Default mode resolved to "${defaultMode}" (not ultra++)`);
+        }
+      } catch (err) {
+        errors.push(`[local:ponytail] Failed to evaluate hooks: ${err.message}`);
+        localSummary.ponytail = { healthy: false, error: err.message };
+      }
+    }
   }
 }
 

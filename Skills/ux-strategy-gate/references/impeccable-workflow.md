@@ -3,7 +3,7 @@
 > 本文件只维护能力地图、路由编排与验收闭环，**不复制 `impeccable` 上游正文**。执行前按顺序动态探测真源并只读命中的 `SKILL.md` / `reference/*.md`：
 > 1. `<workspace>/.agents/skills/impeccable/`
 > 2. `~/.agents/skills/impeccable/`
-> 3. `~/.config/.../library/skills/impeccable/`（或通过技能路由索引定位）
+> 3. 宿主技能目录或环境变量指定的技能根目录（动态探测）
 > 若均不存在，显式降级为纯源码审查并标注 `已跳过（impeccable 未安装）`，严禁假称已调用。
 
 ## 一、定界（S0）

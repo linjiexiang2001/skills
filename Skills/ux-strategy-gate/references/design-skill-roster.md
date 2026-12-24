@@ -7,7 +7,7 @@
 1. **按顺序动态探测真源（不写死本机专属绝对路径）**：
    - 优先级 1：当前工作区 `.agents/skills/<skill>/SKILL.md`
    - 优先级 2：`~/.agents/skills/<skill>/SKILL.md`
-   - 优先级 3：`~/.config/magpie/library/skills/<skill>/SKILL.md`（或通过 `magpie-skills` 路由索引定位）
+   - 优先级 3：宿主技能目录或环境变量指定的技能根目录（动态探测）
 2. **只读本局席位，拒绝全量吞吐**：每局按场景动态选 **3–5 个互补席位（含主持席 `ux-strategy-gate`）**，不启动全量技能名单；每个席位由 `/swarm` 中 1 个独立 worker 承担，只读自己对应的 1 份 `SKILL.md`（及命中参考），主 Agent 不把全部设计 Skills 一次读入主上下文。
 3. **缺失显式降级**：若某推荐席位在当前设备未安装，自动由主持席按其核心视角简要补位或跳过，并在决议报告元数据中标注 `已跳过（未安装）`，严禁假称已调用；有效席位不足 3 席时标 `⚠️ DEGRADED: 有效席位不足 3`，不得冒充正式圆桌表决。
 4. **人物视角自动入席纪律**：`feizhizhang-perspective`、`emilkowal-perspective` 等人物视角 Skill 随场景匹配**自动入席**，不再要求用户点名；入席后必须在派发指令中显式指定 **「第三人称专业分析模式，不角色扮演、不输出套话免责声明」**，直接提取其心智模型、启发式、反例与边界盲区。
@@ -25,12 +25,12 @@
 
 | Skill | 真源位置 | 核心专长（上桌价值） | 已知盲区（供 Round 2 互捉） |
 | :--- | :--- | :--- | :--- |
-| `oil-ui-pro` | `~/.config/magpie/library/skills/oil-ui-pro/` | 领域骨架（说服/工作区/内容浏览/游玩）、存量诊断与改造、3 方向同屏 HTML 对比（`style-explorer.html`）、`DESIGN.md` 治理、真实截图盲审与 UX 风险探针 | 常规路径单兵运行，不替代上游立项验证或底层 IME/状态机契约 |
+| `oil-ui-pro` | `~/.agents/skills/oil-ui-pro/` | 领域骨架（说服/工作区/内容浏览/游玩）、存量诊断与改造、3 方向同屏 HTML 对比（`style-explorer.html`）、`DESIGN.md` 治理、真实截图盲审与 UX 风险探针 | 常规路径单兵运行，不替代上游立项验证或底层 IME/状态机契约 |
 | `impeccable` | `~/.agents/skills/impeccable/`（动态探测） | 4 页面模式、Nielsen 10 项启发式定量评分（`/40`）+ 角色红旗 + `detect` 扫描、20+ 专项精修命令；圆桌中可作为独立席位入席并承担 B5 命令路由（按任务类型路由到命令真源、按需读取 reference、注入 `[Impeccable route]` 任务前缀，见 `references/impeccable-command-routing.md`） | 独立运行时自成闭环指令流；存量项目须额外受宿主 `DESIGN.md`、Scope Lock 与圆桌投票约束 |
 | `gemini-frontend-design` | `~/.agents/skills/gemini-frontend-design/` | 0→1 独立网站与 Web App 视觉定调、破除千篇一律配色、2 字体/3 档正文字号纪律、按格式选首屏（工具直进内容；品牌页弃 50/50 模板）、清理眉标/装饰假胶囊/按钮墙/嵌套卡盒 | 偏 0→1 独立站点，重型 B 端存量系统不可拿“禁一切胶囊”误杀合法业务状态徽章 |
-| `oil-art-landing` | `~/.config/magpie/library/skills/oil-art-landing/` | 艺术感品牌官网与多屏落地页：50 套非日常艺术媒介锚点、0 积分 3 方向预览、星型 `--ref` 分屏出图与透明前景遮挡交接包 | 仅用于艺术感官网/落地页视觉稿，不用于后台工作台或直接写业务代码 |
-| `oil-explorer-annotate` | `~/.config/magpie/library/skills/oil-explorer-annotate/` | `oil-ui-pro` 对比页非侵入式后处理：精准高亮框、Before/After Tooltip、跨方案同区联动、`1–9` 导览 | 仅做对比页标注增强，不参与设计策略决策；严禁改动 `oil-ui-pro` 源码 |
-| `prototype` | `~/.config/magpie/library/skills/prototype/` | 单一高杠杆 UI 部件发散：按命名轴线构建 3–5 个真差异可交互变体 + 零动画切换器（`PICKER.md`） | 每次只聚焦一个组件/局部，不处理全站信息架构或整页改版 |
+| `oil-art-landing` | `~/.agents/skills/oil-art-landing/` | 艺术感品牌官网与多屏落地页：50 套非日常艺术媒介锚点、0 积分 3 方向预览、星型 `--ref` 分屏出图与透明前景遮挡交接包 | 仅用于艺术感官网/落地页视觉稿，不用于后台工作台或直接写业务代码 |
+| `oil-explorer-annotate` | `~/.agents/skills/oil-explorer-annotate/` | `oil-ui-pro` 对比页非侵入式后处理：精准高亮框、Before/After Tooltip、跨方案同区联动、`1–9` 导览 | 仅做对比页标注增强，不参与设计策略决策；严禁改动 `oil-ui-pro` 源码 |
+| `prototype` | `~/.agents/skills/prototype/` | 单一高杠杆 UI 部件发散：按命名轴线构建 3–5 个真差异可交互变体 + 零动画切换器（`PICKER.md`） | 每次只聚焦一个组件/局部，不处理全站信息架构或整页改版 |
 
 ### C. 专项领域与大师视角顾问
 
@@ -44,9 +44,9 @@
 
 | Skill | 真源位置 | 核心专长（上桌价值） | 已知盲区（供 Round 2 互捉） |
 | :--- | :--- | :--- | :--- |
-| `oil-motion-effect` | `~/.config/magpie/library/skills/oil-motion-effect/` | 原生 CSS 定制 `cubic-bezier`（防零初速弹簧发闷）、6 条工程避坑配方、`motion_check.mjs` 自动体检（`✗ = 0`）与 10× 慢放逐帧核查 | 不负责静态视觉排版与产品减法 |
-| `web-design-guidelines` | `~/.config/magpie/library/skills/web-design-guidelines/` | Web Interface Guidelines 源码级合规检查，输出紧凑 `file:line` 缺陷清单 | 偏代码静态审查，不替代真机看图与业务流程走查 |
-| `shadcn-vue` | `~/.config/magpie/library/skills/shadcn-vue/` | Vue + `shadcn-vue` 组件检索、registry、presets 与样式组合 | 仅在命中 `components.json` / Vue 技术栈时适用 |
+| `oil-motion-effect` | `~/.agents/skills/oil-motion-effect/` | 原生 CSS 定制 `cubic-bezier`（防零初速弹簧发闷）、6 条工程避坑配方、`motion_check.mjs` 自动体检（`✗ = 0`）与 10× 慢放逐帧核查 | 不负责静态视觉排版与产品减法 |
+| `web-design-guidelines` | `~/.agents/skills/web-design-guidelines/` | Web Interface Guidelines 源码级合规检查，输出紧凑 `file:line` 缺陷清单 | 偏代码静态审查，不替代真机看图与业务流程走查 |
+| `shadcn-vue` | `~/.agents/skills/shadcn-vue/` | Vue + `shadcn-vue` 组件检索、registry、presets 与样式组合 | 仅在命中 `components.json` / Vue 技术栈时适用 |
 
 ### E. 前端交付质量与验证（BadGoods 主题框架）
 

@@ -63,7 +63,7 @@ S0 上下文（按需核查环境、记忆与工具）
 为避免在系统提示词或协议正文里平铺数十个第三方技能与大量 MCP Schema：
 
 1. **S0 环境核实**：缺少当前仓库或能力信息时，可使用 `node <agentwork-dir>/scripts/env-probe.mjs --cwd <repo>`。
-2. **外置路由器契约**：任何外部能力路由器（默认探测标准路径 `~/.agents/scripts/skill-catalog/skill-catalog.mjs`，或通过环境变量 `AGENTWORK_ROUTER` 指定）只要提供「按画像检索摘要（不读正文）」与「按名称/路径精确读取单个技能正文」即可无缝接入；S0 按需匹配，S4 核实终版覆盖并补查变化项。配套技能到触发阶段再读。
+2. **外置路由器契约**：任何外部能力路由器（通过环境变量 `AGENTWORK_ROUTER` 指定可执行脚本路径；未配置时自动回退）只要提供「按画像检索摘要（不读正文）」与「按名称/路径精确读取单个技能正文」即可无缝接入；S0 按需匹配，S4 核实终版覆盖并补查变化项。配套技能到触发阶段再读。
 3. **零路由器优雅回退**：在未配置任何外置路由器的全新环境中，协议自动回退至宿主当前暴露清单与项目允许目录完成匹配，绝不死锁。
 
 ---
@@ -99,6 +99,8 @@ node <agentwork-dir>/scripts/doctor.mjs --local
 ```
 
 公开默认规则不内置私有公司/项目名；如需在本地继续校验私有名称，可通过环境变量 `AGENTWORK_PURITY_EXTRA_RULES` 传入 JSON 规则数组（每项含 `category`、`pattern`、`flags`）。
+
+--local 模式的本机镜像、陈旧占位目录、外置路由器与可选 hook 目录分别通过 AGENTWORK_LOCAL_MIRRORS、AGENTWORK_LOCAL_STALE_STUBS、AGENTWORK_ROUTER、AGENTWORK_PONYTAIL_HOOKS_DIR 配置，不内置本机固定路径。
 
 ---
 
