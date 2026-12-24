@@ -1,0 +1,9 @@
+# Local tool caches and runtime state
+.olem-data/
+**/.olem-data/
+node_modules/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.log
