@@ -1,0 +1,570 @@
+Releases · emilkowalski/sonner · GitHub
+Skip to content
+Navigation Menu
+Sign in
+Products
+Platform
+GitHubRepository hosting, code review, and collaboration
+CopilotAI coding agent for tasks, projects, and automated work
+Build & Ship
+ActionsCI/CD and automation
+Code QualityQuality analysis, fixes, and enforcement
+CodespacesCloud development environments
+Secure
+Code SecurityVulnerability detection and remediation
+Secret ProtectionSecret scanning and leak prevention
+All Features
+Developers
+Learn
+Documentation
+Training
+Certifications
+Build
+Build with Copilot
+Customize Copilot
+Integrations
+Explore
+Trending repos
+GitHub Sponsors
+Developer articles
+Changelog
+ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+Businesses
+By Stage
+Enterprises
+Small and medium teams
+Startups
+Nonprofits
+By Industry
+Healthcare
+Financial services
+Manufacturing
+Government
+See all industries
+Evaluate GitHub
+Why GitHub
+Customer Stories
+Business insights
+Trust Center
+Add-ons
+GitHub Advanced SecurityEnterprise-grade code security
+Copilot for businessEnterprise-grade AI features
+Premium SupportEnterprise-grade 24/7 support
+Resources
+Learn & Connect
+Documentation
+Resource center
+Blog
+Events & webinars
+Community Forum
+Customer Stories
+Integrations
+Support
+Customer support
+Training
+GitHub Status
+Company
+About
+Partners
+Changelog
+GitHub Universe
+GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+Pricing
+Search/
+Sign inSign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+{{ message }}
+emilkowalski
+sonner
+Repository navigation
+Code
+Issues48 (48)
+Pull requests49 (49)
+Actions
+Projects
+Security and quality
+Insights
+More items
+Releases
+Tags
+On this page
+v2.0.8
+v2.0.7
+v2.0.6
+v2.0.5
+v2.0.4
+v2.0.3
+v2.0.2
+v2.0.1
+v2.0.0
+v2.0.0-beta.3
+Collapse sidebar
+Releases
+-->
+Releases · emilkowalski/sonner
+v2.0.8
+v2.0.8
+Latest
+Latest
+Compare
+Choose a tag to compare
+Sorry, something went wrong.
+Filter
+Loading
+Sorry, something went wrong.
+Uh oh!
+There was an error while loading. Please reload this page.
+No results found
+View all tags
+emilkowalski
+released this
+09 Aug 19:18
+v2.0.8
+6739aca
+What's Changed
+Added support for custom aria labels by @hirotomoyamada in #704
+Fixed handling when hotkey is an empty array by @hirotomoyamada in #703
+fix: keep the toaster as top layer when react-aria modal is open by @sadeghbarati in #699
+fix: format by @WuMingDao in #707
+fix: add missing  safari prefix by @emilkowalski in #710
+Fix event listener removal in hooks.tsx by @VishwaGauravIn in #711
+Fix dismiss for custom toast by @reegodev in #717
+Use variables in close button colors instead of hardcoded values by @faroukfaiz10 in #726
+Fix a batch of reported issues by @emilkowalski in #777
+New Contributors
+@hirotomoyamada made their first contribution in #704
+@sadeghbarati made their first contribution in #699
+@WuMingDao made their first contribution in #707
+@VishwaGauravIn made their first contribution in #711
+@reegodev made their first contribution in #717
+@faroukfaiz10 made their first contribution in #726
+Full Changelog: v2.0.7...v2.0.8
+Contributors
+sadeghbarati, reegodev, and 5 other contributors
+Assets
+2
+Loading
+Uh oh!
+There was an error while loading. Please reload this page.
+-->
+👍
+3
+raky291, NetLancer, and sadeghbarati reacted with thumbs up emoji
+🚀
+4
+bolechen, sadeghbarati, mateusz-owczarek, and TotomInc reacted with rocket emoji
+All reactions
+👍
+3 reactions
+🚀
+4 reactions
+6 people reacted
+v2.0.7
+v2.0.7
+Compare
+Choose a tag to compare
+Sorry, something went wrong.
+Filter
+Loading
+Sorry, something went wrong.
+Uh oh!
+There was an error while loading. Please reload this page.
+No results found
+View all tags
+emilkowalski
+released this
+02 Aug 19:51
+v2.0.7
+3ba7aa1
+Sonner now supports multiple <Toaster /> components, see more here.
+What's Changed
+feat: add testId prop for individual toast components by @b-like-bahar in #660
+feat(toaster): add support for multiple toasters with unique identifiers by @taroj1205 in #665
+fix: tests by @emilkowalski in #677
+New Contributors
+@b-like-bahar made their first contribution in #660
+@taroj1205 made their first contribution in #665
+Full Changelog: v2.0.6...v2.0.7
+Contributors
+emilkowalski, taroj1205, and b-like-bahar
+Assets
+2
+Loading
+Uh oh!
+There was an error while loading. Please reload this page.
+-->
+👍
+14
+dyd4dsh7, tsotimus, hakilee, NetLancer, SameerJS6, sadeghbarati, keyboy21, patrykszwed, n1203, taroj1205, and 4 more reacted with thumbs up emoji
+😄
+3
+eaibmz, danemily996-lang, and kaihenthorniwane reacted with laugh emoji
+🎉
+5
+cygullem, sadeghbarati, taroj1205, danemily996-lang, and kaihenthorniwane reacted with hooray emoji
+All reactions
+👍
+14 reactions
+😄
+3 reactions
+🎉
+5 reactions
+16 people reacted
+v2.0.6
+v2.0.6
+Compare
+Choose a tag to compare
+Sorry, something went wrong.
+Filter
+Loading
+Sorry, something went wrong.
+Uh oh!
+There was an error while loading. Please reload this page.
+No results found
+View all tags
+emilkowalski
+released this
+04 Jul 09:20
+v2.0.6
+05af865
+What's Changed
+chore: upgrade pnpm to v9 to fix lockfileVersion mismatch by @metacode22 in #658
+fix: right click event swallowing by @emilkowalski in #661
+New Contributors
+@metacode22 made their first contribution in #658
+Full Changelog: v2.0.5...v2.0.6
+Contributors
+emilkowalski and metacode22
+Assets
+2
+Loading
+Uh oh!
+There was an error while loading. Please reload this page.
+-->
+❤️
+3
+CanRau, sadeghbarati, and xu-chris reacted with heart emoji
+🚀
+8
+cygullem, NayamAmarshe, AbhiVarde, NetLancer, hong-tm, iCanbolat, CanRau, and sadeghbarati reacted with rocket emoji
+All reactions
+❤️
+3 reactions
+🚀
+8 reactions
+9 people reacted
+v2.0.5
+v2.0.5
+Compare
+Choose a tag to compare
+Sorry, something went wrong.
+Filter
+Loading
+Sorry, something went wrong.
+Uh oh!
+There was an error while loading. Please reload this page.
+No results found
+View all tags
+emilkowalski
+released this
+02 Jun 14:33
+v2.0.5
+2a13b93
+Main goal of this update is to fix css import.
+What's Changed
+update bunchee by @emilkowalski in #650
+Full Changelog: v2.0.4...v2.0.5
+Contributors
+emilkowalski
+Assets
+2
+Loading
+Uh oh!
+There was an error while loading. Please reload this page.
+-->
+🎉
+5
+ncdai, xiaoluoboding, NayamAmarshe, sadeghbarati, and Gruak reacted with hooray emoji
+❤️
+7
+sambecker, NetLancer, sadeghbarati, oguzhantufenk, NayamAmarshe, chaninlaw, and xu-chris reacted with heart emoji
+All reactions
+🎉
+5 reactions
+❤️
+7 reactions
+10 people reacted
+v2.0.4
+v2.0.4
+Compare
+Choose a tag to compare
+Sorry, something went wrong.
+Filter
+Loading
+Sorry, something went wrong.
+Uh oh!
+There was an error while loading. Please reload this page.
+No results found
+View all tags
+emilkowalski
+released this
+30 May 20:40
+v2.0.4
+0270127
+What's Changed
+chore: remove lift interaction by @emilkowalski in #644
+fix: ensure onDismiss fires correctly by @emilkowalski in #645
+fix: react to custom toast height changes by @emilkowalski in #646
+Full Changelog: v2.0.3...v2.0.4
+Contributors
+emilkowalski
+Assets
+2
+Loading
+Uh oh!
+There was an error while loading. Please reload this page.
+-->
+👍
+7
+yghaderi, sambecker, NetLancer, hakilee, yuxxeun, rick-hup, and Gruak reacted with thumbs up emoji
+🎉
+1
+ncdai reacted with hooray emoji
+All reactions
+👍
+7 reactions
+🎉
+1 reaction
+8 people reacted
+v2.0.3
+v2.0.3
+Compare
+Choose a tag to compare
+Sorry, something went wrong.
+Filter
+Loading
+Sorry, something went wrong.
+Uh oh!
+There was an error while loading. Please reload this page.
+No results found
+View all tags
+emilkowalski
+released this
+01 Apr 08:55
+v2.0.3
+7967502
+What's Changed
+chore: Don't show toast buffers when not expanded. by @emilkowalski in #614
+feat: inherit color for description when rich colors is true by @emilkowalski in #615
+Full Changelog: v2.0.2...v2.0.3
+Contributors
+emilkowalski
+Assets
+2
+Loading
+Uh oh!
+There was an error while loading. Please reload this page.
+-->
+❤️
+5
+agamycode, fredle09, sambecker, luidmidev, and SaviruFr reacted with heart emoji
+All reactions
+❤️
+5 reactions
+5 people reacted
+v2.0.2
+v2.0.2
+Compare
+Choose a tag to compare
+Sorry, something went wrong.
+Filter
+Loading
+Sorry, something went wrong.
+Uh oh!
+There was an error while loading. Please reload this page.
+No results found
+View all tags
+emilkowalski
+released this
+27 Mar 08:05
+v2.0.2
+45daacd
+What's Changed
+fix: isExtendedResult. Check if promiseData is an object and not a valid React Element by @diegotraid in #595
+fix: toast.dismiss without an id doesn't dismiss by @emilkowalski in #609
+feat: allow to fully hide icons with null by @emilkowalski in #610
+Full Changelog: v2.0.1...v2.0.2
+Contributors
+diegotraid and emilkowalski
+Assets
+2
+Loading
+Uh oh!
+There was an error while loading. Please reload this page.
+-->
+👍
+5
+NetLancer, speyar, sekeidesign, ken-code-wq, and LeulAria reacted with thumbs up emoji
+All reactions
+👍
+5 reactions
+5 people reacted
+v2.0.1
+v2.0.1
+Compare
+Choose a tag to compare
+Sorry, something went wrong.
+Filter
+Loading
+Sorry, something went wrong.
+Uh oh!
+There was an error while loading. Please reload this page.
+No results found
+View all tags
+emilkowalski
+released this
+20 Feb 11:24
+v2.0.1
+aefc120
+What's Changed
+fix: flush sync error by @emilkowalski in #586
+fix: allow users to select text after swipe gesture by @emilkowalski in #587
+Full Changelog: v2.0.0...v2.0.1
+Contributors
+emilkowalski
+Assets
+2
+Loading
+Uh oh!
+There was an error while loading. Please reload this page.
+-->
+👍
+2
+NetLancer and mlgonzagabiofy reacted with thumbs up emoji
+All reactions
+👍
+2 reactions
+2 people reacted
+v2.0.0
+v2.0.0
+Compare
+Choose a tag to compare
+Sorry, something went wrong.
+Filter
+Loading
+Sorry, something went wrong.
+Uh oh!
+There was an error while loading. Please reload this page.
+No results found
+View all tags
+emilkowalski
+released this
+18 Feb 22:29
+v2.0.0
+d66388d
+This commit was created on GitHub.com and signed with GitHub’s verified signature.
+GPG key ID: B5690EEEBB952194
+Verified
+Learn about vigilant mode.
+Mostly bug fixes, see more at https://sonner.emilkowal.ski/getting-started.
+What's Changed
+sonner v2.0 by @emilkowalski in #558
+Full Changelog: v.2.0.0-beta.1...v2.0.0
+Contributors
+emilkowalski
+Assets
+2
+Loading
+Uh oh!
+There was an error while loading. Please reload this page.
+-->
+👍
+6
+zaaakher, albertms10, patrykszwed, sadeghbarati, alexwork1611, and problem reacted with thumbs up emoji
+❤️
+14
+sambecker, ynng3, bgaleotti, agamycode, jonz94, rchasman, wottpal, NetLancer, vvvvvvvector, albertms10, and 4 more reacted with heart emoji
+👀
+1
+plettmax reacted with eyes emoji
+All reactions
+👍
+6 reactions
+❤️
+14 reactions
+👀
+1 reaction
+19 people reacted
+v2.0.0-beta.3
+v2.0.0-beta.3
+Pre-release
+Pre-release
+Compare
+Choose a tag to compare
+Sorry, something went wrong.
+Filter
+Loading
+Sorry, something went wrong.
+Uh oh!
+There was an error while loading. Please reload this page.
+No results found
+View all tags
+emilkowalski
+released this
+16 Feb 11:21
+v2.0.0-beta.3
+63dec8a
+You can try the beta version by installing Sonner like this:
+pnpm add sonner@2.0.0-beta.3
+What's Changed
+chore: remove deprecated props by @emilkowalski in #577
+feat: drag damping by @emilkowalski in #578
+Enhance Promise to support ExternalToast propertiesfeat: Promise enhancement to allow ExternalToast props by @diegotraid in #547
+fix: make promises work with new Error by @emilkowalski in #579
+chore: Hide the close button when toastType is loading by @ynng3 in #516
+fix close button aria labels by @mirorauhala in #490
+fix: error promise test by @emilkowalski in #580
+New Contributors
+@diegotraid made their first contribution in #547
+@ynng3 made their first contribution in #516
+@mirorauhala made their first contribution in #490
+Full Changelog: v2.0.0-beta.2...v2.0.0-beta.3
+Contributors
+mirorauhala, diegotraid, and 2 other contributors
+Assets
+2
+Loading
+Uh oh!
+There was an error while loading. Please reload this page.
+-->
+👍
+3
+lin72h, sadeghbarati, and ynng3 reacted with thumbs up emoji
+❤️
+1
+diegotraid reacted with heart emoji
+All reactions
+👍
+3 reactions
+❤️
+1 reaction
+4 people reacted
+Previous 1 2 3 4 Next
+Previous Next
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+You can’t perform that action at this time.

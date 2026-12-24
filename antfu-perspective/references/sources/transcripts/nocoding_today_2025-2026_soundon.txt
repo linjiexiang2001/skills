@@ -1,0 +1,299 @@
+SOURCE: https://feeds.soundon.fm/podcasts/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae.xml
+
+
+
+## S1E21 - 從 Vibe Coding 到退休生活! (Mon, 24 Aug 2026 00:39:17 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/52091184-abda-482e-8fee-2be7d6dbddee
+我們久違的聊聊現在各自對於 AI Coding 的心得，以及現在 AI 造成的焦慮讓我們萌生退休的生活 !?
+v-conf 官網 :
+https://v-conf.vue.tw/
+v-conf 購票 :
+https://www.accupass.com/event/2608061222041992146998
+結帳時輸入 **MIKE100 **即可享有優惠 !
+nostics :
+https://nostics.dev/
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E20 - 住在東京之後就不知道大家想去哪裡觀光了！ (Mon, 09 Mar 2026 21:30:00 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/25fab257-32d9-43e1-8162-72791cfd1af1
+本集節目中，我們分享了在滑雪過程中遇到的受傷經歷、恢復過程以及滑雪技巧的提升。同時討論了如何將AI技術應用於程式設計和個人技能的提升。 還一起探討了在日本旅行的各種經歷，包括語言障礙、餐廳的服務、旅行地點的推薦、神社的文化氛圍、京都和東京的著名景點，以及賽馬文化和上野公園的散步體驗。 這次對話圍繞著早晨拉麵、旅行中的特產與購物心態的變化展開，探討了心理健康與情感交流的重要性，以及對話交流帶來的成長。
+參考資料
+https://www.europe-kikaku.com/river/
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E19 - 半年了 ! Vibe Coding 現在怎麼了 ? (Fri, 16 Jan 2026 10:52:25 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/728cce5d-5efc-4238-a2d4-34e7f783b35c
+這一集 podcast 我們聊 AI 工具怎麼真的走進工程師的日常工作。
+分享自己用各種 AI 工具的體感，尤其是 Cursor 的優缺點，也會談我們對 Vibe Coding 的看法：它能加速，但不代表什麼都交給它。
+另外也聊到 AI 在重構、專案升級、開源與教學上的影響，還有「期待跟現實」之間的落差。整集就是用很務實的角度，帶你看清楚 AI 到底能幫到哪、又該怎麼用才不會失控。
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E18 - 2025 年度回顧 ! (Mon, 29 Dec 2025 13:32:04 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/32b90013-b8df-4014-953e-a09e13036117
+本集是 2025 年度回顧篇 ! 一起來回首看看 2025 年的我們各自完成了那些事情 ~
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E17 - 你從幾歲開始不需要最佳實踐？ (Mon, 15 Dec 2025 23:00:00 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/fa9aa313-757d-4ef7-861f-7553da0d0924
+讓我們一起來聊一聊每個人心目中的最佳實踐是什麼? 最佳實踐是讓你無往不利的解藥還是畫地自限的毒藥呢 ?
+我們的各種傳送門
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E16 - 工程師也是會倦怠的 ! (Tue, 30 Sep 2025 09:11:16 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/3e2daa96-e671-47d2-b697-58f83696b62f
+本來是要聊如何時間管理的，結果變成心理諮商XD
+我們的各種傳送門
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E15 - 好漢不提當年勇 ! 但是當年真的勇 ! (Thu, 07 Aug 2025 14:04:36 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/110189fc-06ea-4615-a81c-df826003054f
+你很勇嗎 ?
+我們的各種傳送門
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E14 - 差一點這個 podcast 就要全劇終！ (Thu, 31 Jul 2025 22:30:00 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/a30cd17e-e91e-4bdb-a6a0-827b9e69d35e
+這集可能是很多觀眾很期待，因為我們有段時間沒更新了，所以這集講了一下為什麼我們最近更新速度變慢，還有聊了一下深圳的 Vue Conf 2025 有哪些有趣的主題，以及最近很紅的 NuxtLab 被 Vercel 收購的事情，對這類主題有興趣的朋友不要錯過了 !
+參考資料
+https://www.youtube.com/watch?v=ZRdPeiXtuEc
+https://www.youtube.com/watch?v=IIpYvc4lDKc
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E13 - 靠開源養活自己的男人 ft.尤雨溪 (Mon, 07 Jul 2025 02:56:00 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/c118027e-7947-434e-8a5f-33b234d17d5f
+本次邀請了前端界的國際巨星尤雨溪大大來跟我們分享 VoidZero 的創業故事及理念 !
+本集乾貨滿滿，不要錯過了 !
+參考資料
+https://www.youtube.com/channel/UCdO7L_kUAm5TTEz1-aRXIHA
+https://x.com/mike_cheng1208/status/1692900128498348040
+https://x.com/kurotanshi/status/1692861944024436815
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E12 - 一個成功的失敗請求 ! ft. Neil (Sun, 01 Jun 2025 22:30:00 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/a7cde9a9-8b40-4adb-abf3-e2f43a55f22b
+你們公司的前端或後端也這麼討人厭嗎 ?
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E11 - 為什麼法國人這麼沒有效率 ? (Sun, 25 May 2025 22:12:48 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/c1972638-3678-4bc1-95f7-9b73f28e7302
+本集是偽法國生活指南 !
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E10 - 有時候離職與被開除就像分手一樣 ! (Mon, 12 May 2025 00:06:18 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/85e8b9ac-9044-4955-a109-4ef600439c56
+什麼 !!! 我被開除了 !?
+Vibe Coding 工作坊
+https://thecodingpro.com/courses/vibe-coding
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E9 - 關於搬去日本的那些事! ft. Han (Sun, 04 May 2025 22:00:00 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/28a67c72-3ba5-4f8e-a80c-1388aa07ebe3
+今天要來聊聊 Anthony 搬去日本中間遇到的那些事情，也給想去日本工作的朋友一些建議 !
+參考資料
+https://antfu.me/posts/hello-tokyo
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E8.5 - 寫部落格是一件很酷的事情 ! (Mon, 28 Apr 2025 10:49:24 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/460cbf6b-80cb-467b-8535-2a42ead88c7f
+本集參考資料
+https://antfu.me/
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E8 - 去 Conf 是追新 ? 還是追星? ft. 高見龍 (Mon, 21 Apr 2025 10:23:00 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/077c30df-97aa-412c-b0e2-1fd65413e27e
+今年的 Web Conf 一定很精彩!!!
+本集參考資料
+Web Conf threads
+https://www.threads.net/@webconftw
+Web Conf instagram
+https://www.instagram.com/webconftw/
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E7 - 友情、努力、勝利 (Sun, 13 Apr 2025 22:00:00 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/49817353-4469-4125-a8bc-9c70ab16097e
+本次來淺談一下 Mike 跟 Anthony 各自喜歡的作品，內容有部分暴雷，還請小心服用 !
+本集參考資料
+https://antfu.me/media?type=anime
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E6 - 十年磨一劍，錢端變前端 ft. Alex宅幹嘛 (Sun, 06 Apr 2025 22:00:00 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/5cba723c-5a82-4d4b-825e-93ff8600eff3
+從前後端緊密結合到如今的前後端分離，過去十年，前端工程發展迅速，吸引大量人才投入。然而，技術日新月異，特別是近年 AI 崛起，加速了軟體工程的變革，也帶來知識焦慮：技術不等人，我們真的跟得上嗎 ？今天，我們很高興邀請到一位在技術轉變中擁有豐富經驗的能人 ，來跟我們分享如何面對技術轉變的焦慮 !
+Alex 宅幹嘛
+https://www.youtube.com/@AlexOtakuWhat
+關於我們
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S1E5 - 人人都可以 Vibe coding ! 到底是良藥還是毒藥 ？ (Sun, 30 Mar 2025 01:00:00 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/dc73f9a3-2f8e-43c6-b96d-b33ed5e58e23
+Anthony 覺得 vibe coding 壞壞，Mike 覺得 vibe coding 棒棒!
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+本期參考資料
+https://www.youtube.com/watch?v=F68COu2nm3k
+--
+Hosting provided by
+SoundOn
+
+## S1E4 - 每個工程師都有個創業夢 !? ft. 林沅霖 (Mon, 24 Mar 2025 12:17:13 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/e639073c-50b8-4a86-95d3-c92edfc897bc
+本次邀請了年輕的創業家「林沅霖」來跟我們分享創業故事，希望給即將要創業或是正在創業的聽眾一點啟發 !
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+本期參考資料
+https://zeabur.com/zh-TW
+https://meet.bnext.com.tw/articles/view/52158
+--
+Hosting provided by
+SoundOn
+
+## S1E3 - 不要再更新了 (Sun, 16 Mar 2025 22:00:00 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/e8f13c93-98a3-4926-89b7-f375a7e9f040
+不要再更新了，一更新完專案就爆炸了 !!!
+這次要來聊聊公司還有開源專案對於升級版本的策略與規劃，以及現在常見的版本號系統的一些問題，本集乾貨滿滿，有興趣的朋友千萬不要錯過!
+關於我們的其他連結
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+本期參考資料
+https://antfu.me/posts/epoch-semver
+--
+Hosting provided by
+SoundOn
+
+## S1E2 - 絕對不會錯的面試指南 (Mon, 10 Mar 2025 22:44:26 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/a49e7c30-6e99-490f-99cf-2898479e0818
+這次要來聊聊一般公司面試中常見的問題，還有一些應對的手段，以及開源專案中是如何透過面試來找到適合的貢獻者，本集主持人 Mike 跟 Anthony 將會用自身的經驗來告訴大家除了技術以外還有哪一些加分項目是做了也不會錯的 !
+關於我們的其他連結
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+本期參考資料
+https://zh.wikipedia.org/zh-tw/STAR原则
+https://startupspells.com/p/leetcode-marketing-stunt-viral-interview-coder
+https://github.com/vuejs/governance
+https://github.com/vuejs/composition-api/issues/343
+--
+Hosting provided by
+SoundOn
+
+## S1E1 - 學校應該要有一堂課教你如何參與開源 (Mon, 03 Mar 2025 09:34:17 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/cce6c6ad-944a-4ec7-a0f5-d99b464fbc71
+開源專案不只是寫程式，更是一種合作與共享的文化。本集我們聊聊 開源的基本概念、常見誤解、如何有效貢獻，以及 台灣與國外開源生態的差異。如果你曾想參與開源，卻不知從何開始，這集會給你一些實用的建議！
+本集的參考連結
+https://opensource.guide/
+https://antfu.me/posts/sponsorship-forwarding
+關於我們的其他連結
+https://bento.me/nocodingtoday
+聽眾回饋表單
+https://forms.gle/SQ3ZiVtEFix9gEs4A
+--
+Hosting provided by
+SoundOn
+
+## S0E0 - 今天不想寫Code了 (Sat, 22 Feb 2025 05:14:17 GMT)
+URL: https://player.soundon.fm/p/e32aaa79-16d6-45a5-accf-1b9c4b6b4aae/episodes/f3d7ac0a-48ee-45f1-9240-04d69ce74c19
+這是「尖不想寫扣」的第 0 集，由 Anthony 跟 Mike 一起主持，希望能夠讓開發者們有共鳴，不管你是 剛入門的新手，還是已經在這行多年的資深工程師，都能從中找到樂趣。
+關於我們的其他連結
+https://bento.me/nocodingtoday
+--
+Hosting provided by
+SoundOn

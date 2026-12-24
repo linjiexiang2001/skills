@@ -1,0 +1,10 @@
+URL: https://emilkowal.ski/
+
+Emil Kowalski
+Emil KowalskiDesign EngineerToday
+Currently working on AI for UI. In the past, I’ve worked at Linear and Vercel where I helped build the visual side of the product and marketing surfaces.
+Projects
+aiforui.devAI for Designers and Engineers.SonnerAn opinionated toast component for React.animations.devA course on web animations.VaulA drawer component for React.
+Writing
+You Don’t Need AnimationsWhy you are animating more often than you should.Agents with TasteHow to transfer taste into an AI.Building a Toast ComponentMy experience building Sonner, a toast library.Developing TasteWhy taste matters and how to develop it.The Magic of Clip PathOne of the most underrated CSS properties.7 Practical Animation TipsSimple ideas you can use to improve your animations.Building a Drawer ComponentMy experience building a drawer component for React.
+MoreYou can see more of my work on Twitter and more of my code on GitHub.

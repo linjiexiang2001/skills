@@ -1,0 +1,946 @@
+animations.dev
+Login
+Notify me
+How do you craft animations
+that feel right?
+Learn the theory and practice behind great animations with this interactive learning experience.
+Taught by
+Emil Kowalski
+Enrollment is closed
+13,000+ designers and engineers
+have improved their animation skills with this course.
+The next enrollment opens sometime in
+2027
+, for 10 days.
+Join the waitlist to get
+two free preview lessons
+and behind-the-scenes content every two weeks. No spam, no nonsense.
+Email
+Send me the course preview
+Coding great animations is hard.
+Unfortunately, many tutorials follow a happy path. They cover simple animations that are great for beginners, but aren’t that helpful once you go past the basics.
+But it’s not just the code that makes an animation work. A bad easing or duration can ruin an otherwise great animation. But how do you know whether you made the right choices?
+You don’t because animations are tricky.
+It just doesn’t feel right and you can’t tell why.
+Can you
+clearly
+explain why the animation on the right feels better?
+Can you explain why the animation on the right is better?
+What if you knew exactly how to craft great animations?
+If you knew what a great animation consists of, you would know which easing to use, what the duration should be, what properties to animate to keep it performant.
+You could stop guessing, “Does this easing work?” or “Is this enter transition too long?”, because you would know you chose the right ingredients.
+And most importantly,
+you would be able to craft animations that your users love
+.
+A skill in short supply, but high demand.
+The interactive learning experience where you’ll learn
+the theory and practice behind great animations
+animations.dev is a course where you’ll learn how to choose the right easing and timing, how to improve your taste, what spring animations are, and so much more.
+You’ll finally be confident in your choices instead of guessing what might work.
+All of that on a custom-built platform tailored to this course.
+After learning the theory we’ll put it into practice.
+We’ll build a lot, and there will be tons of exercises as that’s how you learn the most. After these lessons,
+you will know exactly how to code great and performant animations
+using CSS Animations and Framer Motion.
+Trusted by developers and designers at
+I say this every time, but this is the course you want
+. Real lessons, and the kind of stuff you can use right away.
+shadcn
+Design Engineer, Vercel
+This is a great course!
+Every engineer who touches frontend at Delphi has to go through it
+, fully covered
+by the company.
+Dara Ladjevardian
+Founder, Delphi
+Highly recommend this course.
+The single biggest force multiplier of recent years in the quality of my design execution
+.
+Emil’s continued support in improving the course’s content and resources for all subscribers is much appreciated as well!
+Hannu Oksa
+Engineer, Reaktor
+Emil’s course
+taught me everything I know about UI animation
+.
+Max Barvian
+Creator of NumberFlow
+This is an amazing course on animation, very easy to follow and with immediate applicability if you need it.
+I was able to purchase it, watch it and apply it in a PR in the same day
+. Highly recommend!
+Guilherme Castro
+Building Telechy
+One of the few courses I bought that I still continuously refer back to
+.
+Even if you don’t plan on building these in code, the theory & resources alone really help you understand how to get your work from “good” to “great”
+Leo Fernandez
+Product Designer, Wealthsimple
+Don’t sleep on this course -
+learning from Emil is worth much more than this price tag
+.
+Mariana Castilho
+Product Designer, poolside
+Currently in progress for Emil’s course on animations.
+I’ve never used Framer Motion, but it’s so easy with the right guidance!
+10/10 course, would recommend for beginners like me
+.
+Nikita Drokin
+Engineer
+Having only just started my design and dev career,
+Emil’s course opened my eyes to the level of quality and detail that I want to reach one day
+.
+Jenson Wong
+Design Engineer / Student UCLA
+As a rule of thumb,
+every front-end developer should purchase Emil’s animations course
+.
+Anthony Rubio
+Founder, Hexium
+I just finished the first module of animations.dev in one sitting –
+great content
+.
+Luke Shiels
+Founder, Interfere
+Gotta say
+Emil’s animation course is really proving to be helpful
+!
+Ansub Khan
+Engineer and Designer, SyntaxUI
+Emil is extremely talented at what he does,
+you don’t want to miss his course
+!
+James McDonald
+Staff Designer, Clerk
+Signed up for this and the course is amazing!
+Learnt so much and I’m only 50% done 😅
+Already implemented some basic animations on Raven’s sidebar for toggling the channel list.
+Nikhil
+Engineer, The Commit Company
+I bought Emil’s course on web animations last month and it is great! Happy to learn from the best!
+This is a great way level-up your design/frontend skills!
+Carlos Galarza
+Engineer, CodePortal
+Emil,
+LOVED
+the animation course!
+Ishmam
+Engineer, Founders Inc.
+This course is sick
+. Would recommend.
+Karl Koch
+Design Engineer, DuckDuckGo
+I’ve taken Emil’s animation course and
+it’s phenomenal
+. It teaches not just how to animate - but how to design with feeling. I learned so much building alongside it. Can’t recommend it enough.
+Ishan
+Engineer, HackerRank
+I just picked up Emil’s course and it is fantastic! With a video overview of the lesson, breakdowns, and interactive elements,
+you have everything you need to create fluid, natural, and stunning animations on the web
+.
+Phil Nelson
+English Teacher / Frontend Hobbyist
+I deeply regret not discovering Framer Motion sooner. I build the behavior of the iPhone’s dynamic island with this tool. Emil,
+what a course! It really helped me a lot!
+Gabriel Batista
+Front-End Developer, IESDE LTDA
+Can confirm, this course is inspiring, well constructed, and an amazing value!
+Micah Rich
+Founder, The League
+It has been useful to
+be able to pull snippets from examples from this course to make my site feel nicer
+!
+Jacob Frantz
+Founder, Holdsensible
+10/10 Material. I
+learned a lot of handy stuff and using them at work as well
+.
+Biki
+Developer
+Thanks to Emil for an amazing course,
+really well made!
+Alex Dalene
+Frontend dev
+Can’t recommend this animation course enough.
+The theory and thinking about animations is a gem info you will find
+.
+Vaibhav Khulbe
+Template Reviewer, Framer
+This week I’ve bought animation.dev course from Emil. I’ve already went through the first lesson. So far, so amazing.
+Having no background in animations and more technical stuff - I feel like it will take me to another level
+.
+Jacob Treb
+Independent Designer
+Enrolled in Emil’s course.
+The insights on each animation are incredible
+!
+Montek
+Engineer, VSD
+Thanks Emil - the
+animating auto height tip in your course was a life saver
+:)
+Benjamin Glickenhaus
+Senior Engineer, Patreon
+Shoutout to Emil for his amazing "Animations on the Web" course—
+it’s been a game-changer in my learning process
+!
+Emre Turan
+Engineer
+I’m currently using this course, and
+I highly recommend it for frontend developers
+. If you’re into frontend development, you should definitely give it a try!
+Udit Kapoor
+Student
+The best in the market is Emil’s course
+! Learnt a lot from him.
+Akshith Vyas
+Product Designer, Ventriks
+Really great course
+. Recommend enrolling if you want to improve your animation skills!
+Joel Ipper
+Engineer
+Highly recommend Emil’s animation course
+when it comes to understanding motion that feels right.
+Jeff Min
+Founder, Peek
+Lately I have been thinking a lot about learning animations, and that’s sick opportunity, Emil is the goat.
+I already started the course and
+it’s really well-made
+.
+Vlad Savruk
+Independent Designer
+Great teaching! Also, Emil is responsive in the discord for help.
+Very nice experience
+.
+Alessio Tortora
+Engineer
+Best money I ever spent on a course
+! If you’re a front end dev, this is a must!
+Jitendra Nirnejak
+Engineer and Designer
+Get animations.dev by Emil. Thank me later.
+Adam
+Founder, 0email
+animations.dev by Emil is worth it because theres a ton of resources to deep dive into. It’s like a textbook but you only get the entire value by diving deep and going thoroughly through all articles/resources, exercises, reimplementing everything.
+Very eye opening course and will translate to all work i do in future
+.
+Berry Brazza
+Building CodeSpaced
+I also took the animation course, which changed my perspective toward animations.
+It is more about animations than animation tools, unlike other courses
+.
+Harsh
+Frontend developer
+So good,
+one of the few courses I’ve found have been worth every penny
+.
+Tyler Pashigian
+Engineer
+Amazing course. Super intuitive and easy to follow.
+And your apps will look soooo much nicer!
+Garzito
+Engineer
+One of the greatest courses on modern web animation available
+, with plenty to learn whether you’re new to crafting animations or a seasoned expert.
+Brandon McConnell
+Software Engineer
+Went through Emil’s animation course and
+it was game-changing
+!
+William Phan
+Engineer
+Hard to find a better one
+. Money well spent.
+Miki
+Web designer
+One of the BEST courses I’ve enrolled to by far
+. Everyone should check it out. Even the basic stuff has lessons that most of us wouldn’t notice. 100% recommended.
+Omicrxn
+Building Yūi
+Top notch stuff here
+. I learnt a lot from this course.
+Amar Prasad
+Software Engineer
+I’ve just started!
+Every piece of the course is beautiful
+:)
+Yuta Kawasaki
+Founder, Knaut
+Absolutely recommended
+for anyone who wants to advance their animation skills!
+Ido S
+Full stack dev
+Can’t believe how much I was missing about web animations
+. I wasn’t animating, just moving stuff around and getting lucky sometimes. But but but Emil dropped that god-level detailing—now it all makes sense. I finally get it. The web feels alive now.
+Gurvinder Singh
+Building Skiper
+Made it to the Framer Motion section of animations.dev today and
+my mind is blown
+. Learning a ton, thanks Emil!
+Julius Gehrig
+Product Designer, FlexaHQ
+I just finished module 1 with theory and mindsets and
+it really helps me understand how animation can change how people feel about the app
+.
+Eric Lee
+Software Engineer, Rivian
+The web will become a better place because of this.
+John Phamous
+Design Engineer, Vercel
+Emil’s course is amazing. It’s filled with cool tricks that help you develop the reflex to notice where, why, and how an animation should be added to your app.
+The knowledge translates really well to mobile too.
+Charles Vinette
+Founder, App&Flow
+Just like I’d learned so much from Emil over the years, this animation course
+taught me a lot of cool things on how to finesse animations, to make them "feel right"
+. Would totally recommend.
+Nejat Can Ünlü
+Engineer, Coolblue
+No one demonstrates uncommon care better than Emil when it comes to crafting animations. This is
+a treasure trove to learn from
+.
+Josh Puckett
+Creator of interfacecraft.dev
+I’m certainly not the first to and I won’t be the last to praise how good this course is.
+The level of detail, clarity, and wisdom is actually insane
+. This truly is the bar for design education.
+Scotty Matthewman
+Senior Designer, SpruceID
+I’ve been really enjoying the course so far! Even after using these tools for so long,
+it feels like I’ve been holding the hammer wrong the whole time
+.
+Umar Ahmed
+Maintainer of Poimandres
+I love how Emil explains
+why some animations feel good and how to choose the best animation for a situation
+, weighing the pros and cons of different approaches. Highly recommend!
+Devanshi Brower
+Product Designer
+Emil’s course is one of the best resources I’ve seen on pushing great & practical animations/interactions to production.
+I’m not personally using (Framer) Motion but I still got a LOT of insights and tips
+.
+Juan Ferreras
+Founder, LabelRadar
+Emil’s course
+has made me a much, much stronger engineer
+. May have even solidified my career.
+Kier Borromeo
+Engineer, Stride
+For people who have been asking me a lot about the design engineering path: this is
+one of the best starts you can get if you really want to stick to this path
+.
+Dmytro
+Design Engineer, Mintlify
+Goes without saying this will level up your web animation skills
+. Emil consistently shares beautifully crafted components with the community, and his work always delivers quality.
+Brotzky
+Software Engineer, Fey
+Just finished Emil’s course and WOW.
+This is a must for anyone who wants to take their web animations to the next level!
+Highly recommended!
+Julio Palencia
+Design Engineer
+I HIGHLY recommend Emil’s course
+, I’ve taken it myself and learned so many things on tasteful designing and motion for react.
+Manu Arora
+Creator, Aceternity Labs
+I was shocked by the clarity of Emil’s course
+and the extra value of interactivity in his explanations. His demos have been an important inspiration in the process.
+Enzo Manuel Mangano
+Reactiive on YouTube
+"How do I code animations" is pound for pound the best course section I’ve ever engaged with
+. It involves so much Framer Motion goodness and unlocks so much. Like that section alone can take you so far in your animation journey.
+Timothy Ogbemudia
+Web Engineer
+Emil’s course goes beyond the tools you need to build animations on the web. There’s a
+resounding focus on taste and quality in every lesson
+.
+Preet Mishra
+Engineer, WisdomCircle
+I feel like CSS wizard
+, CSS module in Emil’s course is so good!
+Almas Sapar
+Developer & Designer
+It’s been amazing to work on my web animation skills with the help of this course
+. The content itself is great and Emil is constantly updating and making changes according to feedback. Truly next level.
+Laura Sinisterra
+Design Lead, Lagrange Labs
+Knew some stuff about framer motion and animations before but
+Emil’s course has stepped up my game to a new level already
+. Highly recommend!
+Soul Reaper
+Engineer
+I love so many things about animations.dev
+. My fav are: amazing pace and vibes, lot of great resources, focus on why and when animations enrich UX, vs showing the "how" in code.
+Jonathan Gardn
+Engineer
+Huge thanks to Emil for his course.
+It is pure gold
+.
+Harsh Sharma
+Software Engineer, Airbus
+Just grabbed Emil’s course!
+Love the pace, and care taken on each section
+. 👑
+Ed Wardo
+Engineer, Pipe
+Big thanks to Emil for animations.dev.
+Loving every bit!
+Sushan
+Product Engineer, Airfoil Studio
+Vue, sorry, but there is no Framer Motion alternative and
+Emil’s course is 🔥
+Roman Hrynevych
+Frontend Engineer
+Emil’s course was monumental in my interaction design journey
+. Seriously couldn’t recommend it more!
+Vaun Blue
+Full-stack dev, Mochi Circle
+Just finished the first module.
+Awesome course!
+Chayut Chunsamphran
+Engineer
+The best investment you will make
+if you’re serious about learning animations.
+Aditya Raj
+Builder
+Great course that takes your skills to the next level
+when it comes to animating content for your apps!
+Rafael Pato
+Sr. Engineering Manager, StuDocu
+Best investment you’ll make
+in 2025.
+Vikrant Bhat
+Design Engineer
+Learning a lot
+from Emil’s animations course
+Dani Jimenez
+CTO at Teloputodije
+Best course I’ve ever bought!
+LegiN
+Frontend Engineer
+There are a few courses that I would definitely recommend. This is one of them!
+Kamil
+Engineer
+Can’t wait for the updates,
+been an absolute masterclass so far
+. I *thought* I knew UI before, nope. Emil plays a different game
+LostHero5
+Engineer
+I love the course 😍 And I’ve already used the trick with useMeasure to smoothly resize the component, I’ve been working on.
+Dima Veremchuk
+Software Designer, Sentio
+Emil’s course is really great!
+Zachary
+Engineer at MoneyLion
+Awesome course!
+Must take if you want to create exceptional and well animated UI.
+Arpit Dalal
+Web Engineer, PointsLoyalty
+Emil’s course
+is a must
+.
+Hours
+Running a creative studio
+I’ve done Emil’s course and
+it’s excellent
+!
+Dev Neill
+Building know.finance
+I am currently looking through Emil‘s course.
+10/10, would recommend
+.
+Sanmid Anavkar
+Software Designer, Citrix
+This course is a great resource for learning and for inspiration,
+being able not only to craft but to understand great design and animations is a game changer
+.
+Edu Reyes
+Engineer
+This was a really great one! It really helped me pay attention to these details more, which is
+exactly what I wanted to get out of the course!
+Una
+Web UI DevRel Lead, Google
+Very well done course on Framer Motion and foundational animation principles! I vouch for this, it’s worth joining.
+Emil is a magician!
+Abhinav Sharma
+Building OMCL
+Emil cooked with his course!
+I like the interactive part, it really keeps you immersed
+and I find my self even deliver more than the exercises ask for.
+Saidu Senpai
+Frontend Engineer
+Hands down
+the most no-brainer investment I’ve made
+to learn web animation.
+Mehduu
+Product Designer, Kovalee
+Before this course,
+I had no idea CSS animations were this powerful
+and you don’t really need an external library to create fancy effects.
+Keshav Bagaade
+Building Gradii
+Emil truly is a great teacher
+, I am truly enjoying learning from him. Keep up the great work and keep the updates coming!
+Tabish Khaqan
+Engineer
+It was thanks to this course that I was able to launch ui.lndev.me.
+Don’t hesitate for a second if you want to level up your web animation skills.
+Leonel Ngoya
+Engineer
+Emils course is truly great and
+you will fill some cracks even when you think you already know a lot about animations
+!
+Chris Stöckl
+Founding Designer, Hetzner Cloud
+This course changed the way I approach implementing animation and micro interactions with React Native.
+It’s thought using web(CSS and Motion), but at its core,
+it shares transferrable fundamentals regardless of the platform you’re building for
+. I highly recommend it.
+The Artist
+Engineer, ExpenseAI
+I’ve learned a lot from this course and it has so much finesse
+. I’ve been able to take learnings from Motion (formerly Framer Motion) and apply them daily with a little web app I’m building.
+Dan Denney
+Front-end Dev, Datacamp
+One of the best courses I’ve bought
+. Don’t miss this opportunity.
+Rafi Wirana
+Design Engineer
+I recently bought Emil’s course to level up my game with animations for our clients.
+I really love the simplicity of the course, and beyond the knowledge,
+Emil is just a really kind person
+. Highly recommend!
+Kamil
+Engineer, betterside
+Honestly...
+The best course out there to learn anything or everything about new age web animations!
+Thank you Emil for curating something this awesome!
+Sai Sreenivas Sonthena
+Tech Lead, Intripid
+If you’re hesitating about buying this, don’t. Just buy it.
+It’s worth every penny
+.
+Pradip Chaudhary
+Engineer, buildwayai
+Emil’s course is
+hands down one of the best animation courses out there
+. It has changed my perspective a lot, on creating animations that feel truly natural.
+Anusandhan
+Product Designer
+Emil’s animation course is a great investment if you’re Design Eng, Frontend, or anyone curious about
+crafting delightful and polished web experiences
+. Highly recommend!
+Moody
+Design Engineer, Mintshot
+If you want to level up your animation skills, this course is all you need. I took it last year and couldn’t recommend it more!
+You’ll get lifetime access, and Emil keeps adding new lectures over time.
+David McBacon
+Founder, Bachoff Studio
+Show
+more
+reviews
+Hey, I’m Emil
+I’m currently working at
+Linear
+as a design engineer. In the past, I’ve worked on the design team at
+Vercel
+where I developed the design system, dashboard, and more.
+I also created
+Sonner
+and
+Vaul
+, two open source React libraries that rely on animations. These packages are
+downloaded over 90,000,000 times per week
+from npm.
+Render a toast
+Sonner
+, a toast component for React.
+Open Drawer
+Vaul
+, a drawer component for React.
+I see animations on the web as a form of art, and care deeply about how they look, feel, and behave. I want people to have a moment of joy when they use the things I create.
+“
+Emil consistently creates the highest quality animations on the web.
+His course is a must-have for anyone looking to craft world-class interfaces
+.
+”
+Benji Taylor
+Head of Design, X
+What you’ll learn
+Starting with the 4 base modules all the way through walkthroughs, you’ll
+learn everything you need to know to build great animations on the web.
+Module 1
+Animation Theory
+We’ll dive deep into the theory behind great animations in 8 lessons. We’ll talk about easing, spring animations, timing, purpose, taste, and more.
+This module will teach you why an animation feels off, and how to make it better.
+Each theory lesson is full of interactive examples like the one below, because I really want you to “touch” and experience the animations yourself.
+Paste
+Paste
+After this module, you’ll know:
+Why some animations feel better than others.
+How to choose the right easing and duration.
+When to use spring animations.
+When you shouldn’t animate.
+How to use AI to help you with animations.
+You’ll also get a set of custom easing curves that I use in my work and 15 AI skills based on the course’s content to help you build great animations.
+They can review your animations, suggest improvements, improve performance, and basically help you with all your motion-related questions based on my experience gathered over the years.
+/
+animate
+/
+animation-performance
+/
+review-animations
+/
+prototype
+/
+animation-vocabulary
+/
+animate
+/
+animation-performance
+/
+review-animations
+/
+prototype
+/
+animation-vocabulary
+/
+animate
+/
+animation-performance
+/
+review-animations
+/
+prototype
+/
+animation-vocabulary
+/
+css-animations
+/
+find-animation-opportunities
+/
+gesture-ui
+/
+motion-brief
+/
+pick-ui-library
+/
+css-animations
+/
+find-animation-opportunities
+/
+gesture-ui
+/
+motion-brief
+/
+pick-ui-library
+/
+css-animations
+/
+find-animation-opportunities
+/
+gesture-ui
+/
+motion-brief
+/
+pick-ui-library
+/
+improve-animations
+/
+scroll-animations
+/
+animation-accessibility
+/
+debug-animation
+/
+motion-react
+/
+improve-animations
+/
+scroll-animations
+/
+animation-accessibility
+/
+debug-animation
+/
+motion-react
+/
+improve-animations
+/
+scroll-animations
+/
+animation-accessibility
+/
+debug-animation
+/
+motion-react
+Module 2
+CSS animations
+We’ll make sure that you get the basics of CSS animations right and know when and how to use them. This way you’ll be able to transition into Framer Motion with ease.
+You’ll learn about transforms, transitions, keyframe animations, and more.
+Not just the basics, but real-world examples and exercises that will actually help you
+.
+Add toast
+One of the animations we’ll build. Click on the button to see it animate.
+While this module involves a lot of coding, we will still talk about the theory. In the solution of exercises, I often talk about which easing and duration I chose and why. This is oftentimes more important than the code itself.
+Module 3
+Framer Motion (now Motion)
+Framer Motion’s documentation often times follows a happy path. It covers simple animations, which are great for beginners, but don’t give you a lot of insight on how to craft more complex ones or what to do when something breaks.
+That’s why, in this part, we’ll build a lot. We’ll cover the basics, then quickly move to more complex animations like the Feedback popover below. We’ll run into issues and solve them, so that
+you’ll know what to do when you run into similar problems yourself
+.
+Feedback
+This component consists of 3 separate exercises.
+Module 4
+Good vs Great animations
+At this point in the course we know what differentiates a good animation from a bad one, and we know how to code them. In this module we’ll explore both the theory and practice on a deeper level.
+The Oddysey
+Explore unknown galaxies.
+Get
+Angry Rabbits
+They are coming for you.
+Get
+Ghost town
+Scarry ghosts.
+Get
+Pirates in the jungle
+Find the treasure.
+Get
+Lost in the mountains
+Be careful.
+Get
+You’ll build this one in the form of an exercise.
+We’ll talk about how you can transfer feelings with animations, the importance of orchestration, accessibility, performance, and more.
+After this module you’ll know how to take your animations from good to great.
+“
+This was a really great one! It really helped me pay attention to these details more, which is
+exactly what I wanted to get out of the course!
+”
+Una
+Web UI DevRel Lead, Google
+Walkthroughs
+This is the second part of the course in which you’ll get to see how I create animations from scratch, including the reasons behind my decisions.
+The difference between components we build here and the ones in previous modules is that here, I show you
+my exact thought process
+. We’ll start by just thinking and talking about the animation we want to make, then move to the code, improve it and iterate.
+There are 4 walkthroughs in total, Family Drawer, Dynamic Island, Navigation Menu and SVG Animations (illustration on top of this page). Combined, they consist of
+15 lessons
+.
+Family’s drawer
+We’ll build a drawer for mobile devices used in the Family’s iOS app.
+Try it out
+Visual components by
+Family
+.
+For educational purposes only.
+Dynamic Island
+The focus here will be on the spring animation, how to make it feel organic and natural.
+Idle
+Ring
+Timer
+You’ll also get…
+After enrolling in this course you’ll also get access to some bonus
+features that will help you in your animation journey.
+An exclusive
+Discord community
+where you can learn with others.
+7
+Animations on the Web
+A curated selection of
+videos
+,
+articles
+, and other animation resources.
+Interviews
+with experts about animations, design, and more.
+Fey
+@
+brotzky
+poolside
+@
+mrncst
+Vercel
+@
+henryheffernan
+Family
+@
+lochieaxon
+15 AI skills
+based on the course’s content to help you build animations.
+/
+scroll-animations
+/
+find-animation-opportunities
+/
+animate
+/
+motion-react
+/
+scroll-animations
+/
+find-animation-opportunities
+/
+animate
+/
+motion-react
+/
+scroll-animations
+/
+find-animation-opportunities
+/
+animate
+/
+motion-react
+/
+debug-animation
+/
+animation-vocabulary
+/
+review-animations
+/
+motion-brief
+/
+debug-animation
+/
+animation-vocabulary
+/
+review-animations
+/
+motion-brief
+/
+debug-animation
+/
+animation-vocabulary
+/
+review-animations
+/
+motion-brief
+/
+animation-performance
+/
+css-animations
+/
+pick-ui-library
+/
+animation-performance
+/
+css-animations
+/
+pick-ui-library
+/
+animation-performance
+/
+css-animations
+/
+pick-ui-library
+/
+gesture-ui
+/
+animation-accessibility
+/
+improve-animations
+/
+prototype
+/
+gesture-ui
+/
+animation-accessibility
+/
+improve-animations
+/
+prototype
+/
+gesture-ui
+/
+animation-accessibility
+/
+improve-animations
+/
+prototype
+“
+This is
+genuinely the best animation course on the web
+that covers both theory and practice. Literally anyone can learn something from Emil’s course - myself included!
+”
+Matt Perry
+Creator of Framer Motion (motion/react)
+Join
+1
+3
+0
+0
+0
++ designers and engineers learning animation.
+Join the waitlist to get
+two free preview lessons
+and behind-the-scenes content every two weeks.
+Enrollment reopens in 2027
+Email
+Get two free chapters
+Course
+Is this course for designers or engineers?
+Both. If you want to build great animations, you’ll benefit from this course. The animation theory can be applied to your prototypes, designs, code, or anywhere else really. The technical part is of course a bit technical, but with the course’s skill file you’ll get far even with no coding experience.
+Is there an online community for the course?
+Yes! You’ll have access to an exclusive Discord community where people share their work, talk about the course, and much more! I’ll be there too, sharing my work and answering questions. There are also channels for feedback on your work, job postings, and more.
+What’s the format of the course?
+Most lessons will have a video on top, followed by some written content that contains exercises, videos with explanations and solutions of those exercises, interactive examples, code snippets etc. Everything on a custom-built platform.
+Will this course stay up to date?
+Yes! Each enrollment period gets new, free content. There are 4 enrollment periods in a year which means you get 4 updates a year. You can see all the updates in the
+changelog
+. It’s important to me that this course stays up to date, students also appreciate it:
+Hannu Oksa
+@
+hannuoksa
+Highly recommend this course. The single biggest force multiplier of recent years in the quality of my design execution. Emil’s continued support in improving the course’s content and resources for all subscribers is much appreciated as well!
+1:50 PM · Jan 21, 2026
+· Twitter Web App
+8
+Copy link
+Will the coding parts be using Framer Motion only?
+No, there is a module about CSS Animations and another one about Framer Motion, so you’ll learn how to use both.
+Do you provide a certificate of completion?
+Yes! After completing at least 70% of the course you will be able to save a pdf certificate with your name on it, showing that you’ve completed the course. This certificate can also be verified, as each one has a unique URL that you can share.
+Purchasing
+Do I need to pay for future updates?
+No! Each enrollment period means new content, free of charge. There are 4 enrollment periods in a year which means you get 4 updates a year. For example, the CSS Animations module wasn’t in the initial release, but it’s now part of the course. You can see what has been added so far on the
+changelog
+page.
+It’s important to me that this course stays up to date, students also really appreciate it:
+Valentin Hervieu
+@
+ValentinHervieu
+I really recommend this course. Even more than a year later, Emil keeps enriching this course, always with free updates for customers.
+8:21 PM · Jan 20, 2026
+· Twitter Web App
+8
+Copy link
+Can I purchase multiple licenses, for my team or group?
+Yes, you can purchase multiple licenses through the
+Team Checkout page
+. You’ll receive a 10-20% discount, depending on the number of licenses purchased.
+Does the skill file require an additional payment?
+No! The skill file is included in the “Animations and AI” lesson as part of the course.
+What if I don’t like it?
+If you are not happy with the course, whatever the reason is, you can get a refund
+at any time
+by sending an email at
+e@emilkowal.ski
+.
+Can I get an invoice?
+Yes! After purchasing you’ll get an email with a link to generate a customized invoice.
+Do you support Purchasing Power Parity (PPP)?
+Yes! If you are from a country that qualifies for a discount, you’ll see an banner below the purchase card with the discount code. Keep in mind that if you use the PPP code, you’ll only be able to access the course from the same country you purchased it from.
+Is there a student discount?
+Yes! To get a 20% discount code, send me an email at
+e@emilkowal.ski
+with proof of enrollment. This can be anything from a student ID card, to registration paperwork. Sending me an email from an “.edu” email address is also sufficient proof.
+Help
+What if I get stuck? Can I ask questions?
+Totally! You’ll have access to an exclusive Discord community where you can ask for help.
+Can’t find the answer you’re looking for?
+Shoot me an email at
+e@emilkowal.ski
+.
+animations
+.dev
+by
+Emil Kowalski

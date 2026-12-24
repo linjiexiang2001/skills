@@ -1,0 +1,2527 @@
+{
+  "emilkowal.ski": [
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "brixie"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "This looks it's describing the same technique as the last example in <a href=\"https://emilkowal.ski/ui/you-dont-need-animations\" rel=\"nofollow\">https://<em>emilkowal.ski</em>/ui/you-dont-need-animations</a> (and that whole post is worth a read, I think, if you found this interesting).<p>It's such a small detail that I wouldn't have otherwise noticed (because I don't build animations, so it doesn't cross my mind), but now that I know about it, I think about it all the time."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Tooltips need a delay, and then they need to skip it"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://blog.master.dev/tooltips-need-a-delay-and-then-they-need-to-skip-it/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_brixie",
+        "story_49436786"
+      ],
+      "author": "brixie",
+      "comment_text": "This looks it&#x27;s describing the same technique as the last example in <a href=\"https:&#x2F;&#x2F;emilkowal.ski&#x2F;ui&#x2F;you-dont-need-animations\" rel=\"nofollow\">https:&#x2F;&#x2F;emilkowal.ski&#x2F;ui&#x2F;you-dont-need-animations</a> (and that whole post is worth a read, I think, if you found this interesting).<p>It&#x27;s such a small detail that I wouldn&#x27;t have otherwise noticed (because I don&#x27;t build animations, so it doesn&#x27;t cross my mind), but now that I know about it, I think about it all the time.",
+      "created_at": "2026-08-25T20:18:32Z",
+      "created_at_i": 1787689112,
+      "objectID": "49440032",
+      "parent_id": 49436786,
+      "story_id": 49436786,
+      "story_title": "Tooltips need a delay, and then they need to skip it",
+      "story_url": "https://blog.master.dev/tooltips-need-a-delay-and-then-they-need-to-skip-it/",
+      "updated_at": "2026-08-28T03:42:26Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "outlore"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "Toasts as an audit trail of actions taken across the UI seems nice to me though, otherwise the alternative affordances disappear as you click around.<p>Sonner does it quite well (<a href=\"https://sonner.emilkowal.ski/\" rel=\"nofollow\">https://sonner.<em>emilkowal.ski</em>/</a>)"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "GitHub no longer uses Toasts"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://primer.style/accessibility/toasts/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_outlore",
+        "story_46196831"
+      ],
+      "author": "outlore",
+      "comment_text": "Toasts as an audit trail of actions taken across the UI seems nice to me though, otherwise the alternative affordances disappear as you click around.<p>Sonner does it quite well (<a href=\"https:&#x2F;&#x2F;sonner.emilkowal.ski&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;sonner.emilkowal.ski&#x2F;</a>)",
+      "created_at": "2025-12-09T00:58:55Z",
+      "created_at_i": 1765241935,
+      "objectID": "46200004",
+      "parent_id": 46196831,
+      "story_id": 46196831,
+      "story_title": "GitHub no longer uses Toasts",
+      "story_url": "https://primer.style/accessibility/toasts/",
+      "updated_at": "2026-03-05T23:06:36Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "jakelazaroff"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Purposeful animations"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/you-dont-need-animations"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_jakelazaroff",
+        "story_45139088"
+      ],
+      "author": "jakelazaroff",
+      "children": [
+        45140428,
+        45140448,
+        45140502,
+        45140569,
+        45140571,
+        45140619,
+        45140666,
+        45140670,
+        45140685,
+        45140733,
+        45141139,
+        45141168,
+        45141186,
+        45141271,
+        45141320,
+        45141435,
+        45141483,
+        45141529,
+        45141589,
+        45141795,
+        45141947,
+        45142013,
+        45142494,
+        45142657,
+        45142947,
+        45143181,
+        45143416,
+        45143534,
+        45144043,
+        45144380,
+        45145451,
+        45146595,
+        45146958,
+        45148023,
+        45148151,
+        45150460,
+        45151544,
+        45152754,
+        45154313,
+        45154668,
+        45154675,
+        45159048
+      ],
+      "created_at": "2025-09-05T14:34:57Z",
+      "created_at_i": 1757082897,
+      "num_comments": 134,
+      "objectID": "45139088",
+      "points": 546,
+      "story_id": 45139088,
+      "title": "Purposeful animations",
+      "updated_at": "2026-11-30T16:26:13Z",
+      "url": "https://emilkowal.ski/ui/you-dont-need-animations"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "FragrantRiver"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Building a Toast Component"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/building-a-toast-component"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_FragrantRiver",
+        "story_46135145"
+      ],
+      "author": "FragrantRiver",
+      "children": [
+        46182335,
+        46182756,
+        46182835,
+        46183047,
+        46183219,
+        46183520,
+        46183537,
+        46183903,
+        46183910,
+        46184406,
+        46192722,
+        46198891,
+        46200781
+      ],
+      "created_at": "2025-12-03T14:51:54Z",
+      "created_at_i": 1764773514,
+      "num_comments": 42,
+      "objectID": "46135145",
+      "points": 119,
+      "story_id": 46135145,
+      "title": "Building a Toast Component",
+      "updated_at": "2026-03-05T23:06:29Z",
+      "url": "https://emilkowal.ski/ui/building-a-toast-component"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "cat-whisperer"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Developing Taste"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/developing-taste"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_cat-whisperer",
+        "story_50160135"
+      ],
+      "author": "cat-whisperer",
+      "children": [
+        50160552,
+        50160595,
+        50160678,
+        50160736,
+        50160860,
+        50161317,
+        50161542,
+        50161625,
+        50161652,
+        50161659,
+        50161776,
+        50161938,
+        50161939,
+        50161973,
+        50161995
+      ],
+      "created_at": "2026-10-20T01:12:03Z",
+      "created_at_i": 1792458723,
+      "num_comments": 51,
+      "objectID": "50160135",
+      "points": 52,
+      "story_id": 50160135,
+      "title": "Developing Taste",
+      "updated_at": "2026-11-16T01:40:42Z",
+      "url": "https://emilkowal.ski/ui/developing-taste"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "vinhnx"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "You Don't Need Animations"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/you-dont-need-animations"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_vinhnx",
+        "story_45127514"
+      ],
+      "author": "vinhnx",
+      "children": [
+        45165828
+      ],
+      "created_at": "2025-09-04T14:14:19Z",
+      "created_at_i": 1756995259,
+      "num_comments": 0,
+      "objectID": "45127514",
+      "points": 5,
+      "story_id": 45127514,
+      "title": "You Don't Need Animations",
+      "updated_at": "2026-03-05T22:38:36Z",
+      "url": "https://emilkowal.ski/ui/you-dont-need-animations"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "cristinacordova"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Train Your Judgement"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/train-your-judgement"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_cristinacordova",
+        "story_47711528"
+      ],
+      "author": "cristinacordova",
+      "created_at": "2026-04-09T23:14:57Z",
+      "created_at_i": 1775776497,
+      "num_comments": 0,
+      "objectID": "47711528",
+      "points": 4,
+      "story_id": 47711528,
+      "title": "Train Your Judgement",
+      "updated_at": "2026-04-10T04:27:34Z",
+      "url": "https://emilkowal.ski/ui/train-your-judgement"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "adityavinodh"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Good vs. Great Animations"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/good-vs-great-animations"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_adityavinodh",
+        "story_43834667"
+      ],
+      "author": "adityavinodh",
+      "created_at": "2025-04-29T16:18:33Z",
+      "created_at_i": 1745943513,
+      "num_comments": 0,
+      "objectID": "43834667",
+      "points": 4,
+      "story_id": 43834667,
+      "title": "Good vs. Great Animations",
+      "updated_at": "2025-05-03T19:11:32Z",
+      "url": "https://emilkowal.ski/ui/good-vs-great-animations"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "emilkowalski"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Agents with Taste – How to transfer taste into an AI"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/agents-with-taste"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_emilkowalski",
+        "story_47868196"
+      ],
+      "author": "emilkowalski",
+      "created_at": "2026-04-22T19:33:11Z",
+      "created_at_i": 1776886391,
+      "num_comments": 0,
+      "objectID": "47868196",
+      "points": 3,
+      "story_id": 47868196,
+      "title": "Agents with Taste – How to transfer taste into an AI",
+      "updated_at": "2026-04-22T19:58:28Z",
+      "url": "https://emilkowal.ski/ui/agents-with-taste"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "dglzab"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Agents with Taste – How to transfer taste into an AI"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/agents-with-taste"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_dglzab",
+        "story_47859692"
+      ],
+      "author": "dglzab",
+      "created_at": "2026-04-22T06:09:23Z",
+      "created_at_i": 1776838163,
+      "num_comments": 0,
+      "objectID": "47859692",
+      "points": 3,
+      "story_id": 47859692,
+      "title": "Agents with Taste – How to transfer taste into an AI",
+      "updated_at": "2026-04-22T07:34:21Z",
+      "url": "https://emilkowal.ski/ui/agents-with-taste"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "alazsengul"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "The Magic of Clip Path"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/the-magic-of-clip-path"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_alazsengul",
+        "story_40916513"
+      ],
+      "author": "alazsengul",
+      "created_at": "2024-07-09T14:23:05Z",
+      "created_at_i": 1720534985,
+      "num_comments": 0,
+      "objectID": "40916513",
+      "points": 3,
+      "story_id": 40916513,
+      "title": "The Magic of Clip Path",
+      "updated_at": "2024-09-20T17:23:09Z",
+      "url": "https://emilkowal.ski/ui/the-magic-of-clip-path"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "handfuloflight"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Good vs. Great Animations"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/good-vs-great-animations"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_handfuloflight",
+        "story_43848564"
+      ],
+      "author": "handfuloflight",
+      "children": [
+        43848944
+      ],
+      "created_at": "2025-04-30T17:48:20Z",
+      "created_at_i": 1746035300,
+      "num_comments": 1,
+      "objectID": "43848564",
+      "points": 2,
+      "story_id": 43848564,
+      "title": "Good vs. Great Animations",
+      "updated_at": "2025-04-30T18:18:54Z",
+      "url": "https://emilkowal.ski/ui/good-vs-great-animations"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "janpio"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Building a Toast Component"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/building-a-toast-component"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_janpio",
+        "story_46121711"
+      ],
+      "author": "janpio",
+      "created_at": "2025-12-02T14:45:59Z",
+      "created_at_i": 1764686759,
+      "num_comments": 0,
+      "objectID": "46121711",
+      "points": 2,
+      "story_id": 46121711,
+      "title": "Building a Toast Component",
+      "updated_at": "2026-03-05T23:05:31Z",
+      "url": "https://emilkowal.ski/ui/building-a-toast-component"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "jiten99"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Good vs. Great Animations"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/good-vs-great-animations"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_jiten99",
+        "story_44043915"
+      ],
+      "author": "jiten99",
+      "created_at": "2025-05-20T17:33:01Z",
+      "created_at_i": 1747762381,
+      "num_comments": 0,
+      "objectID": "44043915",
+      "points": 2,
+      "story_id": 44043915,
+      "title": "Good vs. Great Animations",
+      "updated_at": "2025-05-20T19:19:21Z",
+      "url": "https://emilkowal.ski/ui/good-vs-great-animations"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "julian_digital"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "CSS Transforms"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/css-transforms"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_julian_digital",
+        "story_44041077"
+      ],
+      "author": "julian_digital",
+      "children": [
+        44041093
+      ],
+      "created_at": "2025-05-20T13:00:09Z",
+      "created_at_i": 1747746009,
+      "num_comments": 0,
+      "objectID": "44041077",
+      "points": 2,
+      "story_id": 44041077,
+      "title": "CSS Transforms",
+      "updated_at": "2025-05-20T17:17:38Z",
+      "url": "https://emilkowal.ski/ui/css-transforms"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "todsacerdoti"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Building a Toast Component"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/building-a-toast-component"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_todsacerdoti",
+        "story_42844708"
+      ],
+      "author": "todsacerdoti",
+      "created_at": "2025-01-27T19:31:02Z",
+      "created_at_i": 1738006262,
+      "num_comments": 0,
+      "objectID": "42844708",
+      "points": 2,
+      "story_id": 42844708,
+      "title": "Building a Toast Component",
+      "updated_at": "2025-01-31T19:34:28Z",
+      "url": "https://emilkowal.ski/ui/building-a-toast-component"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "emilkowalski"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Vaul – An unstyled drawer primitive for React"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://vaul.<em>emilkowal.ski</em>/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_emilkowalski",
+        "story_36864210",
+        "show_hn"
+      ],
+      "author": "emilkowalski",
+      "created_at": "2023-07-25T15:54:44Z",
+      "created_at_i": 1690300484,
+      "num_comments": 0,
+      "objectID": "36864210",
+      "points": 2,
+      "story_id": 36864210,
+      "title": "Show HN: Vaul – An unstyled drawer primitive for React",
+      "updated_at": "2024-09-20T14:40:05Z",
+      "url": "https://vaul.emilkowal.ski/"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "phartenfeller"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Friction as a Feature"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/friction-as-a-feature"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_phartenfeller",
+        "story_50161743"
+      ],
+      "author": "phartenfeller",
+      "created_at": "2026-10-20T05:35:30Z",
+      "created_at_i": 1792474530,
+      "num_comments": 0,
+      "objectID": "50161743",
+      "points": 1,
+      "story_id": 50161743,
+      "title": "Friction as a Feature",
+      "updated_at": "2026-10-20T05:40:44Z",
+      "url": "https://emilkowal.ski/ui/friction-as-a-feature"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "doener"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Vaul: Drawer Component for React"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://vaul.<em>emilkowal.ski</em>/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_doener",
+        "story_48149268"
+      ],
+      "author": "doener",
+      "created_at": "2026-05-15T14:40:40Z",
+      "created_at_i": 1778856040,
+      "num_comments": 0,
+      "objectID": "48149268",
+      "points": 1,
+      "story_id": 48149268,
+      "title": "Vaul: Drawer Component for React",
+      "updated_at": "2026-05-15T14:41:42Z",
+      "url": "https://vaul.emilkowal.ski/"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "jiten99"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Practical Animation Tips"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowal",
+            ".",
+            "ski"
+          ],
+          "value": "https://<em>emilkowal.ski</em>/ui/7-practical-animation-tips"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_jiten99",
+        "story_45427462"
+      ],
+      "author": "jiten99",
+      "created_at": "2025-09-30T16:20:06Z",
+      "created_at_i": 1759249206,
+      "num_comments": 0,
+      "objectID": "45427462",
+      "points": 1,
+      "story_id": 45427462,
+      "title": "Practical Animation Tips",
+      "updated_at": "2026-03-05T22:47:12Z",
+      "url": "https://emilkowal.ski/ui/7-practical-animation-tips"
+    }
+  ],
+  "emilkowalski": [
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "techedlaksh"
+        },
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowalski"
+          ],
+          "value": "I run YourEventKit, an independent directory of event technology tools.<p>Over the past few months I collected and enriched 271 tool profiles with structured data, and once that was done, I wanted to do something fun with it.<p>So event tech wrapped is the result of my fun curiosity while playing with the dataset. Its a scoll-driven data story where one SVG constellation of 271 dots morph through 10 different states as you scroll.<p>Each dot is a tool. Each state is a different lens shining upon the dataset.<p>Built with Astro and D3. The 10 layouts are precomputed with D3 force simulations at build time, stored as JSON. Scroll position interpolates between states via requestAnimationFrame -- no runtime simulation.<p>Some findings that surprised me:<p>- Only 54% of tools publish a real starting price. The rest require a sales call.<p>- 150 out of 271 tools say they are not built for small or one-off events.<p>Some of you might be able to see the influence of Shirley wu, <em>Emil Kowalski</em> and FiveThirtyEight<p>All observations and questions are welcome. The experience is enjoyed over desktop as I could not figure out a good experience for mobile yet."
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: I reviewed 271 event tech tools and turned the data into a visual story"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://youreventkit.com/event-tech-wrapped/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_techedlaksh",
+        "story_48197138",
+        "show_hn"
+      ],
+      "author": "techedlaksh",
+      "created_at": "2026-05-19T18:19:04Z",
+      "created_at_i": 1779214744,
+      "num_comments": 0,
+      "objectID": "48197138",
+      "points": 1,
+      "story_id": 48197138,
+      "story_text": "I run YourEventKit, an independent directory of event technology tools.<p>Over the past few months I collected and enriched 271 tool profiles with structured data, and once that was done, I wanted to do something fun with it.<p>So event tech wrapped is the result of my fun curiosity while playing with the dataset. Its a scoll-driven data story where one SVG constellation of 271 dots morph through 10 different states as you scroll.<p>Each dot is a tool. Each state is a different lens shining upon the dataset.<p>Built with Astro and D3. The 10 layouts are precomputed with D3 force simulations at build time, stored as JSON. Scroll position interpolates between states via requestAnimationFrame -- no runtime simulation.<p>Some findings that surprised me:<p>- Only 54% of tools publish a real starting price. The rest require a sales call.<p>- 150 out of 271 tools say they are not built for small or one-off events.<p>Some of you might be able to see the influence of Shirley wu, Emil Kowalski and FiveThirtyEight<p>All observations and questions are welcome. The experience is enjoyed over desktop as I could not figure out a good experience for mobile yet.",
+      "title": "Show HN: I reviewed 271 event tech tools and turned the data into a visual story",
+      "updated_at": "2026-05-19T18:22:28Z",
+      "url": "https://youreventkit.com/event-tech-wrapped/"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "maruan21"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowalski"
+          ],
+          "value": "The product &amp; your landing page are pretty cool but for small sites, the free Umami tier is quite generous to pass up on.<p>I do really like your animations on the &quot;Fair questions, straight answers&quot; section - it reminds me of the animations lessons that I learnt in the <em>Emil Kowalski</em> animations course (<a href=\"https://animations.dev/\" rel=\"nofollow\">https://animations.dev/</a>).<p>If you're into animations then check it out, I'm sure you can introduce them in more places in your product. It defo makes it stand out."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Modern Alternative to Plausible"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://getopen.so"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_maruan21",
+        "story_49286115"
+      ],
+      "author": "maruan21",
+      "children": [
+        49289127
+      ],
+      "comment_text": "The product &amp; your landing page are pretty cool but for small sites, the free Umami tier is quite generous to pass up on.<p>I do really like your animations on the &quot;Fair questions, straight answers&quot; section - it reminds me of the animations lessons that I learnt in the Emil Kowalski animations course (<a href=\"https:&#x2F;&#x2F;animations.dev&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;animations.dev&#x2F;</a>).<p>If you&#x27;re into animations then check it out, I&#x27;m sure you can introduce them in more places in your product. It defo makes it stand out.",
+      "created_at": "2026-08-13T16:09:19Z",
+      "created_at_i": 1786637359,
+      "objectID": "49288094",
+      "parent_id": 49286115,
+      "story_id": 49286115,
+      "story_title": "Show HN: Modern Alternative to Plausible",
+      "story_url": "https://getopen.so",
+      "updated_at": "2026-08-13T17:25:19Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "cocoflunchy"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowalski"
+          ],
+          "value": "I think 383toast is talking about your landing page design which has very strong AI-generated design vibes (blue-green gradients, rounded rectangles with a colored border on the left...)\nThere are a bunch of skills you can find online to improve on this if you want to keep designing with Claude, and the latest generation of models are better (Fable/GPT5.6).<p>Check <a href=\"https://github.com/jakubkrehel/skills\" rel=\"nofollow\">https://github.com/jakubkrehel/skills</a> or <a href=\"https://github.com/emilkowalski/skills\" rel=\"nofollow\">https://github.com/<em>emilkowalski</em>/skills</a> (more around animations), maybe <a href=\"https://github.com/leonxlnx/taste-skill\" rel=\"nofollow\">https://github.com/leonxlnx/taste-skill</a> (didn't try it)"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Launch HN: Bloomy (YC S26) – AI-powered mastery learning for K-12"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_cocoflunchy",
+        "story_48981136"
+      ],
+      "author": "cocoflunchy",
+      "children": [
+        48985575,
+        48990830
+      ],
+      "comment_text": "I think 383toast is talking about your landing page design which has very strong AI-generated design vibes (blue-green gradients, rounded rectangles with a colored border on the left...)\nThere are a bunch of skills you can find online to improve on this if you want to keep designing with Claude, and the latest generation of models are better (Fable&#x2F;GPT5.6).<p>Check <a href=\"https:&#x2F;&#x2F;github.com&#x2F;jakubkrehel&#x2F;skills\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;jakubkrehel&#x2F;skills</a> or <a href=\"https:&#x2F;&#x2F;github.com&#x2F;emilkowalski&#x2F;skills\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;emilkowalski&#x2F;skills</a> (more around animations), maybe <a href=\"https:&#x2F;&#x2F;github.com&#x2F;leonxlnx&#x2F;taste-skill\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;leonxlnx&#x2F;taste-skill</a> (didn&#x27;t try it)",
+      "created_at": "2026-07-20T20:59:36Z",
+      "created_at_i": 1784581176,
+      "objectID": "48984818",
+      "parent_id": 48983547,
+      "story_id": 48981136,
+      "story_title": "Launch HN: Bloomy (YC S26) – AI-powered mastery learning for K-12",
+      "updated_at": "2026-07-21T11:29:11Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "sixtyj"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowalski"
+          ],
+          "value": "Issue is LLM itself. For design and typography it needs precise instructions otherwise you get output that it is information-heavy but churn rate is high as ppl can’t use (read) it.<p>I have to control output everytime but after 25 years in magazine layout I know what has to be controlled.<p>Tailwindcss has typography plugin named prose. And shadcn/ui recently published typeset package as well.<p><em>Emilkowalski</em>/skills is good too.<p>Just add something more specific into prompt and the result will be much better. Cheers."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Networking and the Internet, from First Principles"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://fazamhd.com/mental-models/networking/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_sixtyj",
+        "story_48871470"
+      ],
+      "author": "sixtyj",
+      "children": [
+        48877585
+      ],
+      "comment_text": "Issue is LLM itself. For design and typography it needs precise instructions otherwise you get output that it is information-heavy but churn rate is high as ppl can’t use (read) it.<p>I have to control output everytime but after 25 years in magazine layout I know what has to be controlled.<p>Tailwindcss has typography plugin named prose. And shadcn&#x2F;ui recently published typeset package as well.<p>Emilkowalski&#x2F;skills is good too.<p>Just add something more specific into prompt and the result will be much better. Cheers.",
+      "created_at": "2026-07-11T16:45:24Z",
+      "created_at_i": 1783788324,
+      "objectID": "48873546",
+      "parent_id": 48871787,
+      "story_id": 48871470,
+      "story_title": "Networking and the Internet, from First Principles",
+      "story_url": "https://fazamhd.com/mental-models/networking/",
+      "updated_at": "2026-07-12T01:54:08Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "sixtyj"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowalski"
+          ],
+          "value": "&gt; What's actually the best?\nCommunity-ranked products, services, and places. No ads, no paid placements. Just real opinions from real people.<p>Opinions from REAL people. No ads, no paid placements. - that is what I care.<p>Remove all metrics (numbers) for now. It looks like scam. You can add them later after initial phase of project.<p>Design: use base-ui and <em>emilkowalski</em> skills set for redesign. The user interface screams AI and ppl are starting to leave such sites quickly. (Churn rate is high.)<p>Domain: I would use something else. Io tld and missing “e” in peaked make it hard to remember/memorate.<p>Good luck with the project."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "I've been building this alone for months. Roast it before I lose any more time"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://peakd.io"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_sixtyj",
+        "story_48867364"
+      ],
+      "author": "sixtyj",
+      "children": [
+        48880838
+      ],
+      "comment_text": "&gt; What&#x27;s actually the best?\nCommunity-ranked products, services, and places. No ads, no paid placements. Just real opinions from real people.<p>Opinions from REAL people. No ads, no paid placements. - that is what I care.<p>Remove all metrics (numbers) for now. It looks like scam. You can add them later after initial phase of project.<p>Design: use base-ui and emilkowalski skills set for redesign. The user interface screams AI and ppl are starting to leave such sites quickly. (Churn rate is high.)<p>Domain: I would use something else. Io tld and missing “e” in peaked make it hard to remember&#x2F;memorate.<p>Good luck with the project.",
+      "created_at": "2026-07-11T07:04:01Z",
+      "created_at_i": 1783753441,
+      "objectID": "48869512",
+      "parent_id": 48867364,
+      "story_id": 48867364,
+      "story_title": "I've been building this alone for months. Roast it before I lose any more time",
+      "story_url": "https://peakd.io",
+      "updated_at": "2026-07-12T12:59:55Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "dokar"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowalski"
+          ],
+          "value": "A Compose clone of <em>emilkowalski</em>'s sonner library."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Compose Sonner, an opinionated toast component for Compose Multiplatform"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/dokar3/compose-sonner"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_dokar",
+        "story_38953736"
+      ],
+      "author": "dokar",
+      "comment_text": "A Compose clone of emilkowalski&#x27;s sonner library.",
+      "created_at": "2024-01-11T15:43:39Z",
+      "created_at_i": 1704987819,
+      "objectID": "38953737",
+      "parent_id": 38953736,
+      "story_id": 38953736,
+      "story_title": "Compose Sonner, an opinionated toast component for Compose Multiplatform",
+      "story_url": "https://github.com/dokar3/compose-sonner",
+      "updated_at": "2024-09-20T16:05:29Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "hedora"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowalski"
+          ],
+          "value": "Yeah; I'd want to visit every  one of these proposals on vacation.<p>The only exception is the one from <em>Emil Kowalski</em>.  That proposal would make it so difficult to excavate the site that the civilization performing the excavation would likely have radiation detectors.<p>Step one in that is probably burying it sufficiently deep that it can't be found without advanced seismology."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "After 50 years, Michael Heizer is finally ready to unveil City, his life's work"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://news.artnet.com/art-world/city-michael-heizers-desert-masterpiece-2162720"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_hedora",
+        "story_32529260"
+      ],
+      "author": "hedora",
+      "comment_text": "Yeah; I&#x27;d want to visit every  one of these proposals on vacation.<p>The only exception is the one from Emil Kowalski.  That proposal would make it so difficult to excavate the site that the civilization performing the excavation would likely have radiation detectors.<p>Step one in that is probably burying it sufficiently deep that it can&#x27;t be found without advanced seismology.",
+      "created_at": "2022-08-20T19:22:23Z",
+      "created_at_i": 1661023343,
+      "objectID": "32534519",
+      "parent_id": 32532853,
+      "story_id": 32529260,
+      "story_title": "After 50 years, Michael Heizer is finally ready to unveil City, his life's work",
+      "story_url": "https://news.artnet.com/art-world/city-michael-heizers-desert-masterpiece-2162720",
+      "updated_at": "2024-09-20T11:50:11Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "fullyHighlighted": true,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowalski"
+          ],
+          "value": "<em>emilkowalski</em>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Sonner – an opinionated toast component for React"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowalski"
+          ],
+          "value": "https://github.com/<em>emilkowalski</em>/sonner"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_emilkowalski",
+        "story_34923625",
+        "show_hn"
+      ],
+      "author": "emilkowalski",
+      "created_at": "2023-02-24T12:00:12Z",
+      "created_at_i": 1677240012,
+      "num_comments": 0,
+      "objectID": "34923625",
+      "points": 2,
+      "story_id": 34923625,
+      "title": "Show HN: Sonner – an opinionated toast component for React",
+      "updated_at": "2024-09-20T13:24:06Z",
+      "url": "https://github.com/emilkowalski/sonner"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "steventey"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Vaul: A draggable drawer component for React"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowalski"
+          ],
+          "value": "https://github.com/<em>emilkowalski</em>/vaul"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_steventey",
+        "story_36884635"
+      ],
+      "author": "steventey",
+      "created_at": "2023-07-26T20:38:26Z",
+      "created_at_i": 1690403906,
+      "num_comments": 0,
+      "objectID": "36884635",
+      "points": 1,
+      "story_id": 36884635,
+      "title": "Vaul: A draggable drawer component for React",
+      "updated_at": "2024-09-20T14:42:11Z",
+      "url": "https://github.com/emilkowalski/vaul"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "fullyHighlighted": true,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowalski"
+          ],
+          "value": "<em>emilkowalski</em>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Agents with Taste – How to transfer taste into an AI"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://emilkowal.ski/ui/agents-with-taste"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_emilkowalski",
+        "story_47868196"
+      ],
+      "author": "emilkowalski",
+      "created_at": "2026-04-22T19:33:11Z",
+      "created_at_i": 1776886391,
+      "num_comments": 0,
+      "objectID": "47868196",
+      "points": 3,
+      "story_id": 47868196,
+      "title": "Agents with Taste – How to transfer taste into an AI",
+      "updated_at": "2026-04-22T19:58:28Z",
+      "url": "https://emilkowal.ski/ui/agents-with-taste"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "fullyHighlighted": true,
+          "matchLevel": "full",
+          "matchedWords": [
+            "emilkowalski"
+          ],
+          "value": "<em>emilkowalski</em>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Vaul – An unstyled drawer primitive for React"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://vaul.emilkowal.ski/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_emilkowalski",
+        "story_36864210",
+        "show_hn"
+      ],
+      "author": "emilkowalski",
+      "created_at": "2023-07-25T15:54:44Z",
+      "created_at_i": 1690300484,
+      "num_comments": 0,
+      "objectID": "36864210",
+      "points": 2,
+      "story_id": 36864210,
+      "title": "Show HN: Vaul – An unstyled drawer primitive for React",
+      "updated_at": "2024-09-20T14:40:05Z",
+      "url": "https://vaul.emilkowal.ski/"
+    }
+  ],
+  "sonner toast": [
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "dokar"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "Compose <em>Sonner</em>, an opinionated <em>toast</em> component for Compose Multiplatform"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "sonner"
+          ],
+          "value": "https://github.com/dokar3/compose-<em>sonner</em>"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_dokar",
+        "story_38953736"
+      ],
+      "author": "dokar",
+      "children": [
+        38953737
+      ],
+      "created_at": "2024-01-11T15:43:39Z",
+      "created_at_i": 1704987819,
+      "num_comments": 1,
+      "objectID": "38953736",
+      "points": 2,
+      "story_id": 38953736,
+      "title": "Compose Sonner, an opinionated toast component for Compose Multiplatform",
+      "updated_at": "2024-09-20T16:05:29Z",
+      "url": "https://github.com/dokar3/compose-sonner"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "emilkowalski"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "Show HN: <em>Sonner</em> – an opinionated <em>toast</em> component for React"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "sonner"
+          ],
+          "value": "https://github.com/emilkowalski/<em>sonner</em>"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_emilkowalski",
+        "story_34923625",
+        "show_hn"
+      ],
+      "author": "emilkowalski",
+      "created_at": "2023-02-24T12:00:12Z",
+      "created_at_i": 1677240012,
+      "num_comments": 0,
+      "objectID": "34923625",
+      "points": 2,
+      "story_id": 34923625,
+      "title": "Show HN: Sonner – an opinionated toast component for React",
+      "updated_at": "2024-09-20T13:24:06Z",
+      "url": "https://github.com/emilkowalski/sonner"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "7sidedmarble"
+        },
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "Hey all: here's a little thing I've been cooking up in Phoenix LiveView. A beautiful (in my opinion) <em>toast</em> component heavily inspired by <em>Sonner</em>. Let me know what you think!"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: LiveToast, a drop-in replacement for Phoenix LiveView flash messages"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "toast"
+          ],
+          "value": "https://<em>toast</em>.src.rip"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_7sidedmarble",
+        "story_40398291",
+        "show_hn"
+      ],
+      "author": "7sidedmarble",
+      "created_at": "2024-05-18T12:04:49Z",
+      "created_at_i": 1716033889,
+      "num_comments": 0,
+      "objectID": "40398291",
+      "points": 1,
+      "story_id": 40398291,
+      "story_text": "Hey all: here&#x27;s a little thing I&#x27;ve been cooking up in Phoenix LiveView. A beautiful (in my opinion) toast component heavily inspired by Sonner. Let me know what you think!",
+      "title": "Show HN: LiveToast, a drop-in replacement for Phoenix LiveView flash messages",
+      "updated_at": "2024-09-20T17:08:32Z",
+      "url": "https://toast.src.rip"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "outlore"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "<em>Toasts</em> as an audit trail of actions taken across the UI seems nice to me though, otherwise the alternative affordances disappear as you click around.<p><em>Sonner</em> does it quite well (<a href=\"https://sonner.emilkowal.ski/\" rel=\"nofollow\">https://<em>sonner</em>.emilkowal.ski/</a>)"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "toast"
+          ],
+          "value": "GitHub no longer uses <em>Toasts</em>"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "toast"
+          ],
+          "value": "https://primer.style/accessibility/<em>toasts</em>/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_outlore",
+        "story_46196831"
+      ],
+      "author": "outlore",
+      "comment_text": "Toasts as an audit trail of actions taken across the UI seems nice to me though, otherwise the alternative affordances disappear as you click around.<p>Sonner does it quite well (<a href=\"https:&#x2F;&#x2F;sonner.emilkowal.ski&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;sonner.emilkowal.ski&#x2F;</a>)",
+      "created_at": "2025-12-09T00:58:55Z",
+      "created_at_i": 1765241935,
+      "objectID": "46200004",
+      "parent_id": 46196831,
+      "story_id": 46196831,
+      "story_title": "GitHub no longer uses Toasts",
+      "story_url": "https://primer.style/accessibility/toasts/",
+      "updated_at": "2026-03-05T23:06:36Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "adventured"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "There's a trillion plus dollars (per year) of ad business up for grabs in the LLM era.<p>Facebook is <em>toast</em>, <em>sooner</em> than later, as a business. Whatever gradually replaces/upgrades that quasi dead friends network, will be premised on AI (Zuck apparently thinks it's at least in part personal agents). In the present Meta still has a $228 billion ad business that is hyper profitable.<p>Google + Meta = ~$650 billion hyper margin ad business. OpenAI, aka LLM as a service for the masses, is going to want to take as much of that as they can. OpenAI's active user base comes at an attention cost to the other mega services like FB or Google Search, and ultimately that attention is worth ad dollars. The question is only whether OpenAI can take it, not whether it's there at all or high value. And of course there's no guarantee that it'll be ChatGPT upon which the next great ad network is built, it will be some AI-centric business however, and likely heavily involving LLMs.<p>Google's operating income last quarter was $40 billion. If OpenAI fails to take the mass market + ad tandem, then Google will more likely retain their position. The solution to the cost is already well understood by eg Google: the masses don't need tip of the frontier AI capabilities, and relying on Nvidia's extremely over-priced GPUs is a dumb business model. The biggest threat to OpenAI right now is Nvidia's margins, not China. Google's focus has been on high quality cheaper AI systems for a reason: they're looking to serve billions of people that have no use for what the bleeding edge offers vs a fast + good mid-tier. Google can do that in a highly profitable way."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "DeepInfer: High-performance inference framework for DeepSeek models"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/deepseek-ai/DeepInfer"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_adventured",
+        "story_50163277"
+      ],
+      "author": "adventured",
+      "comment_text": "There&#x27;s a trillion plus dollars (per year) of ad business up for grabs in the LLM era.<p>Facebook is toast, sooner than later, as a business. Whatever gradually replaces&#x2F;upgrades that quasi dead friends network, will be premised on AI (Zuck apparently thinks it&#x27;s at least in part personal agents). In the present Meta still has a $228 billion ad business that is hyper profitable.<p>Google + Meta = ~$650 billion hyper margin ad business. OpenAI, aka LLM as a service for the masses, is going to want to take as much of that as they can. OpenAI&#x27;s active user base comes at an attention cost to the other mega services like FB or Google Search, and ultimately that attention is worth ad dollars. The question is only whether OpenAI can take it, not whether it&#x27;s there at all or high value. And of course there&#x27;s no guarantee that it&#x27;ll be ChatGPT upon which the next great ad network is built, it will be some AI-centric business however, and likely heavily involving LLMs.<p>Google&#x27;s operating income last quarter was $40 billion. If OpenAI fails to take the mass market + ad tandem, then Google will more likely retain their position. The solution to the cost is already well understood by eg Google: the masses don&#x27;t need tip of the frontier AI capabilities, and relying on Nvidia&#x27;s extremely over-priced GPUs is a dumb business model. The biggest threat to OpenAI right now is Nvidia&#x27;s margins, not China. Google&#x27;s focus has been on high quality cheaper AI systems for a reason: they&#x27;re looking to serve billions of people that have no use for what the bleeding edge offers vs a fast + good mid-tier. Google can do that in a highly profitable way.",
+      "created_at": "2026-10-20T13:39:09Z",
+      "created_at_i": 1792503549,
+      "objectID": "50166253",
+      "parent_id": 50165729,
+      "story_id": 50163277,
+      "story_title": "DeepInfer: High-performance inference framework for DeepSeek models",
+      "story_url": "https://github.com/deepseek-ai/DeepInfer",
+      "updated_at": "2026-10-23T08:33:39Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "bartoindahouse"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "Hey there HN, Rofi here ,<p>Expo AI Chatbot is live, and it's the fastest way to build React Native AI chatbot apps. Whether you're a solo dev or a team, this codebase gets you up and running with AI-powered conversations on iOS, Android, and the web (thanks to the the integration with the Next.js AI Chatbot codebase).<p>Some Features You’ll Love:<p>Universal Authentication – Works seamlessly across mobile and web. Has a custom form component, Zod validation, <em>Sooner</em> <em>toasts</em> and uses react-hook-form under the hood.<p>Suggested Actions &amp; Tool Calling – UI of action cards with smooth scrolling, snap functionality and tool calling that returns generative UI back.<p>Image Attachments – Upload, preview, and chat with images.<p>Chat History Drawer – Navigate previous conversations easily with a native mobile drawer.<p>Markdown Support – Rich text formatting for enhanced chat streaming.<p>New Chat Functionality – Integrated with Expo Router navigation, Next.js chatbot API and the useChat API from the AI SDK.<p>Next.js AI Chatbot Compatibility\nExpo AI Chatbot is built to work out of the box with Next.js AI Chatbot. This means you can have a fully functional web AI chatbot that integrates smoothly with your mobile app. Whether you're extending an existing web AI chatbot or starting from scratch, you get a seamless connection between your web and mobile experiences (Auth, DB, API &amp; AI SDK integration).<p>Free &amp; Paid Versions\nWe’re offering a free open-source (OSS) version for those who want to explore and experiment. And for developers and companies who need auth, history, image uploads, and pro-level integrations, we’ve got Plus and Pro Teams plans packed with all these features and more to come.<p>Check it out now: <a href=\"https://www.expoaichatbot.com\" rel=\"nofollow\">https://www.expoaichatbot.com</a><p>Cheers,\nRodrigo Figueroa (<a href=\"https://www.x.com/bidah\" rel=\"nofollow\">https://www.x.com/bidah</a>)"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Expo AI Chatbot: Fastest Way to Create React Native AI Chatbot Apps"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.expoaichatbot.com"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_bartoindahouse",
+        "story_43028268"
+      ],
+      "author": "bartoindahouse",
+      "comment_text": "Hey there HN, Rofi here ,<p>Expo AI Chatbot is live, and it&#x27;s the fastest way to build React Native AI chatbot apps. Whether you&#x27;re a solo dev or a team, this codebase gets you up and running with AI-powered conversations on iOS, Android, and the web (thanks to the the integration with the Next.js AI Chatbot codebase).<p>Some Features You’ll Love:<p>Universal Authentication – Works seamlessly across mobile and web. Has a custom form component, Zod validation, Sooner toasts and uses react-hook-form under the hood.<p>Suggested Actions &amp; Tool Calling – UI of action cards with smooth scrolling, snap functionality and tool calling that returns generative UI back.<p>Image Attachments – Upload, preview, and chat with images.<p>Chat History Drawer – Navigate previous conversations easily with a native mobile drawer.<p>Markdown Support – Rich text formatting for enhanced chat streaming.<p>New Chat Functionality – Integrated with Expo Router navigation, Next.js chatbot API and the useChat API from the AI SDK.<p>Next.js AI Chatbot Compatibility\nExpo AI Chatbot is built to work out of the box with Next.js AI Chatbot. This means you can have a fully functional web AI chatbot that integrates smoothly with your mobile app. Whether you&#x27;re extending an existing web AI chatbot or starting from scratch, you get a seamless connection between your web and mobile experiences (Auth, DB, API &amp; AI SDK integration).<p>Free &amp; Paid Versions\nWe’re offering a free open-source (OSS) version for those who want to explore and experiment. And for developers and companies who need auth, history, image uploads, and pro-level integrations, we’ve got Plus and Pro Teams plans packed with all these features and more to come.<p>Check it out now: <a href=\"https:&#x2F;&#x2F;www.expoaichatbot.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.expoaichatbot.com</a><p>Cheers,\nRodrigo Figueroa (<a href=\"https:&#x2F;&#x2F;www.x.com&#x2F;bidah\" rel=\"nofollow\">https:&#x2F;&#x2F;www.x.com&#x2F;bidah</a>)",
+      "created_at": "2025-02-12T18:34:54Z",
+      "created_at_i": 1739385294,
+      "objectID": "43028269",
+      "parent_id": 43028268,
+      "story_id": 43028268,
+      "story_title": "Expo AI Chatbot: Fastest Way to Create React Native AI Chatbot Apps",
+      "story_url": "https://www.expoaichatbot.com",
+      "updated_at": "2025-02-13T18:31:31Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "mytailorisrich"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "According to Wikipedia: &quot;<i>The DF-21D has a range estimated between 1,035 to 1,726 mi (899 to 1,500 nmi; 1,666 to 2,778 km),</i>&quot;<p>So, anyway, to me this sounds like Taiwan invasion scenarios where the US might send aircraft carriers off the coast of China. If so, they would be in range for so many attack scenarios so that they'd be <em>toast</em> <em>sooner</em> than later anyway. So far since WWII the US have successfully deployed aircraft carriers because they always have control of both air and sea so their carriers are relatively safe.<p>But that's academic since the overwhelming probability is that the US would not engage China directly and that China would not engage the US directly either because that would be catastrophic for <i>both</i> sides. If anything all those latest developments is China sending that message again, if needed be."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "China builds mockups of U.S. Navy ships in the desert"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.reuters.com/world/china/china-builds-mockups-us-navy-ships-area-used-missile-target-practice-2021-11-08/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_mytailorisrich",
+        "story_29149184"
+      ],
+      "author": "mytailorisrich",
+      "children": [
+        29150733
+      ],
+      "comment_text": "According to Wikipedia: &quot;<i>The DF-21D has a range estimated between 1,035 to 1,726 mi (899 to 1,500 nmi; 1,666 to 2,778 km),</i>&quot;<p>So, anyway, to me this sounds like Taiwan invasion scenarios where the US might send aircraft carriers off the coast of China. If so, they would be in range for so many attack scenarios so that they&#x27;d be toast sooner than later anyway. So far since WWII the US have successfully deployed aircraft carriers because they always have control of both air and sea so their carriers are relatively safe.<p>But that&#x27;s academic since the overwhelming probability is that the US would not engage China directly and that China would not engage the US directly either because that would be catastrophic for <i>both</i> sides. If anything all those latest developments is China sending that message again, if needed be.",
+      "created_at": "2021-11-08T15:23:54Z",
+      "created_at_i": 1636385034,
+      "objectID": "29150171",
+      "parent_id": 29149969,
+      "story_id": 29149184,
+      "story_title": "China builds mockups of U.S. Navy ships in the desert",
+      "story_url": "https://www.reuters.com/world/china/china-builds-mockups-us-navy-ships-area-used-missile-target-practice-2021-11-08/",
+      "updated_at": "2024-09-20T09:48:10Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "yason"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "Then don't interpret it as a dichotomy :-)<p>While fast learning per se is an asset in any field, however, in many occupations learning seems to be taken as a necessary evil that merely makes you wish you could do things like you used to and go on like that. You get trained to be something and when your field changes, you're forced to learn something new and you only do it then.<p>Programmers on the other hand—well, their job is to learn new stuff. Sometimes it's a new codebase, sometimes it's a new framework or library or language or protocol or a set of tools but there's always something new. The ultimate new thing is writing a program that hasn't existed before: everything is new. And even that new stuff doesn't have value per se, it's just a prerequisite for a programmer to \"get things done\". Stuff gets into the fashion and stuff becomes obsolete, but the programmer is riding on the front wave.<p>Not only good programmers have to be able to learn, they have to be able to learn fast. Programmers can't afford to take a six-month course to learn something new. If you can't learn new stuff and successfully map out the diffs of how it relates to stuff you already know, you're out soon.<p>As someone pointed out, while being able to learn also means that the programmer has undoubtedly learned a lot, I still argue that the value is indeed in the ability itself. A junior guy with the good programmer aptitude and ability to learn can bump himself into shape in a few years of time. Another programmer who has already learned a lot but who has lost the willingness to learn anything new is <em>toast</em> <em>sooner</em> than that.<p>Learning is implicit in the job of a programmer. When your job is to circle around the boundaries of unknown, it is something that you can't avoid."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Reddit IAMA. An ex Google programmer switched to a job in the lumbering industry"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://www.reddit.com/r/IAmA/comments/c1rcu/iama_person_with_a_cs_degree_that_decided_to_work/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_yason",
+        "story_1332513"
+      ],
+      "author": "yason",
+      "children": [
+        1334058
+      ],
+      "comment_text": "Then don't interpret it as a dichotomy :-)<p>While fast learning per se is an asset in any field, however, in many occupations learning seems to be taken as a necessary evil that merely makes you wish you could do things like you used to and go on like that. You get trained to be something and when your field changes, you're forced to learn something new and you only do it then.<p>Programmers on the other hand—well, their job is to learn new stuff. Sometimes it's a new codebase, sometimes it's a new framework or library or language or protocol or a set of tools but there's always something new. The ultimate new thing is writing a program that hasn't existed before: everything is new. And even that new stuff doesn't have value per se, it's just a prerequisite for a programmer to \"get things done\". Stuff gets into the fashion and stuff becomes obsolete, but the programmer is riding on the front wave.<p>Not only good programmers have to be able to learn, they have to be able to learn fast. Programmers can't afford to take a six-month course to learn something new. If you can't learn new stuff and successfully map out the diffs of how it relates to stuff you already know, you're out soon.<p>As someone pointed out, while being able to learn also means that the programmer has undoubtedly learned a lot, I still argue that the value is indeed in the ability itself. A junior guy with the good programmer aptitude and ability to learn can bump himself into shape in a few years of time. Another programmer who has already learned a lot but who has lost the willingness to learn anything new is toast sooner than that.<p>Learning is implicit in the job of a programmer. When your job is to circle around the boundaries of unknown, it is something that you can't avoid.",
+      "created_at": "2010-05-10T07:52:53Z",
+      "created_at_i": 1273477973,
+      "objectID": "1333831",
+      "parent_id": 1332805,
+      "story_id": 1332513,
+      "story_title": "Reddit IAMA. An ex Google programmer switched to a job in the lumbering industry",
+      "story_url": "http://www.reddit.com/r/IAmA/comments/c1rcu/iama_person_with_a_cs_degree_that_decided_to_work/",
+      "updated_at": "2024-09-19T16:59:39Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "MrDrMcCoy"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "Repairability is not necessarily a factor here. A better <em>toast</em>er may need less repair over its lifetime, and thus be more cost effective over its lifetime than a cheaper <em>toast</em>er that will break <em>sooner</em> and probably make worse <em>toast</em> while it works.<p>Tangentially related: <a href=\"https://en.wikipedia.org/wiki/Boots_theory\" rel=\"nofollow\">https://en.wikipedia.org/wiki/Boots_theory</a>"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "toast"
+          ],
+          "value": "Repairable Flatpack <em>Toast</em>er"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "toast"
+          ],
+          "value": "https://www.kaseyhou.com/#/repairable-flatpack-<em>toast</em>er/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_MrDrMcCoy",
+        "story_43246892"
+      ],
+      "author": "MrDrMcCoy",
+      "comment_text": "Repairability is not necessarily a factor here. A better toaster may need less repair over its lifetime, and thus be more cost effective over its lifetime than a cheaper toaster that will break sooner and probably make worse toast while it works.<p>Tangentially related: <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Boots_theory\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Boots_theory</a>",
+      "created_at": "2025-03-05T00:54:31Z",
+      "created_at_i": 1741136071,
+      "objectID": "43261387",
+      "parent_id": 43261201,
+      "story_id": 43246892,
+      "story_title": "Repairable Flatpack Toaster",
+      "story_url": "https://www.kaseyhou.com/#/repairable-flatpack-toaster/",
+      "updated_at": "2025-03-05T01:14:46Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "taylodl"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "There's a time and a place for everything.<p>AI-generated jingles? Absolutely! Nothing says &quot;buy now&quot; like a robot with perfect pitch.<p>AI-generated ad copy? You bet! Soulless selling from a soulless source.<p>AI-generated news synopsis? Sure! So long as it’s labeled clearly and doesn’t start quoting Nietzsche.<p>But when it comes to music, poetry, fiction, or art-I draw the line.\nI don’t ask my hammer to write me a <em>sonnet</em>, and I don’t need my <em>toast</em>er composing symphonies.<p>Let the machines handle the mundane. The messy, beautiful, human stuff? That’s ours."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "18% of all new music uploaded to streaming is fully AI-generated"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://newsroom-deezer.com/2025/04/deezer-reveals-18-of-all-new-music-uploaded-to-streaming-is-fully-ai-generated/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_taylodl",
+        "story_44174174"
+      ],
+      "author": "taylodl",
+      "children": [
+        44175422
+      ],
+      "comment_text": "There&#x27;s a time and a place for everything.<p>AI-generated jingles? Absolutely! Nothing says &quot;buy now&quot; like a robot with perfect pitch.<p>AI-generated ad copy? You bet! Soulless selling from a soulless source.<p>AI-generated news synopsis? Sure! So long as it’s labeled clearly and doesn’t start quoting Nietzsche.<p>But when it comes to music, poetry, fiction, or art-I draw the line.\nI don’t ask my hammer to write me a sonnet, and I don’t need my toaster composing symphonies.<p>Let the machines handle the mundane. The messy, beautiful, human stuff? That’s ours.",
+      "created_at": "2025-06-03T20:34:25Z",
+      "created_at_i": 1748982865,
+      "objectID": "44174418",
+      "parent_id": 44174174,
+      "story_id": 44174174,
+      "story_title": "18% of all new music uploaded to streaming is fully AI-generated",
+      "story_url": "https://newsroom-deezer.com/2025/04/deezer-reveals-18-of-all-new-music-uploaded-to-streaming-is-fully-ai-generated/",
+      "updated_at": "2025-06-04T03:40:02Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "toast"
+          ],
+          "value": "<em>Toast</em>yMallows"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "sonner"
+          ],
+          "value": "Good on you.  I would refuse to work at any company that places such ridiculous standards on its employees.  I'm surprised you even stayed for 4 months I would have been out of there much <em>sooner</em>."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Why Some Men Pretend to Work 80-Hour Weeks"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://hbr.org/2015/04/why-some-men-pretend-to-work-80-hour-weeks"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_ToastyMallows",
+        "story_9456190"
+      ],
+      "author": "ToastyMallows",
+      "children": [
+        9462327
+      ],
+      "comment_text": "Good on you.  I would refuse to work at any company that places such ridiculous standards on its employees.  I&#x27;m surprised you even stayed for 4 months I would have been out of there much sooner.",
+      "created_at": "2015-04-29T15:37:13Z",
+      "created_at_i": 1430321833,
+      "objectID": "9459055",
+      "parent_id": 9458266,
+      "points": null,
+      "story_id": 9456190,
+      "story_title": "Why Some Men Pretend to Work 80-Hour Weeks",
+      "story_url": "https://hbr.org/2015/04/why-some-men-pretend-to-work-80-hour-weeks",
+      "updated_at": "2023-09-07T02:37:54Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "sytelus"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "There are claims that Google indexes 150B pages today. Even if you settle with 1/3rd of this and take in to account that average page size for HTML <i>alone</i> is 200KB, it would be evident that you need 10s of millions of dollars to pay towards hardware. Remember fetching pages costs, storing them, processing them etc costs lots of money and building even semi-scalable index which have in-memory, SSD based layers is super expensive. And we haven't even started the major cost factor i.e. human employees.<p>Today's search engines are not just indexes of web pages. They give direct answers for &quot;when did Lincoln died&quot;, they show detailed street and satellite maps with StreetViews in search results, they act as business directory, they act as people finder, they have elaborate image search (again super expensive to do), they recognize objects in images, they have freshest news search for thousands of sources, they can do video search, they have scans of 100s of thousands of books, they catalog millions of products and so on. Even getting some of this high quality data such as satellite maps, books, business listings, product catalogues etc would cost ~100 million dollars in licensing deals.<p>Even if you decided to get world's most productive programmers you will need at least 300 people in my most minimal estimation and more than 2-4 years before you can build anything that has non-negligible chance of competing. That's about $75M of cost per year right there at the ultra-minimal end. Of course, this is assuming you already had bigger breakthrough than that of PageRank and that you can beat state of the art machine learning and natural language processing techniques. Hopefully you can now see, for all intent and purposes, search business is closed to attack via startups. I can imagine Facebook and Apple would <em>sooner</em> or later get in to this business but it would be uphill battle for them primarily because of lack of talent that search engine business requires and more importantly lack of data that only Google has for billions of queries and users doing them. You can build AirBnB with smart college hires but building search engines needs truly the cream of the crop who are perfect rare blend of Computer Scientists and part time mathematicians while also being an exceptionally productive applied programmers. Google has been working for years to sweep away pretty much all talent in this area and it would take most competitors significant effort to build this kind of army.<p>PS: DuckDuckGo is not a &quot;real&quot; search engine. It has a very little of its own index and for most queries they just rearrange results fetched mostly from Bing while inserting links from their own little index. If Bing shuts them out for leaching off of them, they would be <em>toast</em>."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "IBM Watson Acquires Technology from Blekko"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://asmarterplanet.com/blog/2015/03/better-way-tap-big-data-gusher.html"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_sytelus",
+        "story_9286695"
+      ],
+      "author": "sytelus",
+      "children": [
+        9288733,
+        9289728
+      ],
+      "comment_text": "There are claims that Google indexes 150B pages today. Even if you settle with 1&#x2F;3rd of this and take in to account that average page size for HTML <i>alone</i> is 200KB, it would be evident that you need 10s of millions of dollars to pay towards hardware. Remember fetching pages costs, storing them, processing them etc costs lots of money and building even semi-scalable index which have in-memory, SSD based layers is super expensive. And we haven&#x27;t even started the major cost factor i.e. human employees.<p>Today&#x27;s search engines are not just indexes of web pages. They give direct answers for &quot;when did Lincoln died&quot;, they show detailed street and satellite maps with StreetViews in search results, they act as business directory, they act as people finder, they have elaborate image search (again super expensive to do), they recognize objects in images, they have freshest news search for thousands of sources, they can do video search, they have scans of 100s of thousands of books, they catalog millions of products and so on. Even getting some of this high quality data such as satellite maps, books, business listings, product catalogues etc would cost ~100 million dollars in licensing deals.<p>Even if you decided to get world&#x27;s most productive programmers you will need at least 300 people in my most minimal estimation and more than 2-4 years before you can build anything that has non-negligible chance of competing. That&#x27;s about $75M of cost per year right there at the ultra-minimal end. Of course, this is assuming you already had bigger breakthrough than that of PageRank and that you can beat state of the art machine learning and natural language processing techniques. Hopefully you can now see, for all intent and purposes, search business is closed to attack via startups. I can imagine Facebook and Apple would sooner or later get in to this business but it would be uphill battle for them primarily because of lack of talent that search engine business requires and more importantly lack of data that only Google has for billions of queries and users doing them. You can build AirBnB with smart college hires but building search engines needs truly the cream of the crop who are perfect rare blend of Computer Scientists and part time mathematicians while also being an exceptionally productive applied programmers. Google has been working for years to sweep away pretty much all talent in this area and it would take most competitors significant effort to build this kind of army.<p>PS: DuckDuckGo is not a &quot;real&quot; search engine. It has a very little of its own index and for most queries they just rearrange results fetched mostly from Bing while inserting links from their own little index. If Bing shuts them out for leaching off of them, they would be toast.",
+      "created_at": "2015-03-30T06:02:02Z",
+      "created_at_i": 1427695322,
+      "objectID": "9287892",
+      "parent_id": 9287169,
+      "points": null,
+      "story_id": 9286695,
+      "story_title": "IBM Watson Acquires Technology from Blekko",
+      "story_url": "http://asmarterplanet.com/blog/2015/03/better-way-tap-big-data-gusher.html",
+      "updated_at": "2023-09-07T02:24:39Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "jacquesm"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "Operating in googles ecosystem is a very scary business model. One day you're making money, the next you are begging for scraps. It's like the farmers of old that had to deal with the weather without forecasts or even a basic understanding of the driving mechanisms.<p>If your business depends on ONE source of income only, and that source of income goes down the drain you are <em>toast</em>. If you currently have a good income stream from a single source then use all the spare time you've got to build a second one, <em>sooner</em> or later you will need it.<p>And yes, google support sucks. I've yet to get a real and to the point answer to any questions I've ever sent them. Customer service is definitely not their strong suit."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "My Adwords Are Turned Off"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://www.kalzumeus.com/2009/08/01/my-adwords-are-turned-off-scary-stuff/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_jacquesm",
+        "story_737477"
+      ],
+      "author": "jacquesm",
+      "children": [
+        737505
+      ],
+      "comment_text": "Operating in googles ecosystem is a very scary business model. One day you're making money, the next you are begging for scraps. It's like the farmers of old that had to deal with the weather without forecasts or even a basic understanding of the driving mechanisms.<p>If your business depends on ONE source of income only, and that source of income goes down the drain you are toast. If you currently have a good income stream from a single source then use all the spare time you've got to build a second one, sooner or later you will need it.<p>And yes, google support sucks. I've yet to get a real and to the point answer to any questions I've ever sent them. Customer service is definitely not their strong suit.",
+      "created_at": "2009-08-02T14:56:55Z",
+      "created_at_i": 1249225015,
+      "objectID": "737489",
+      "parent_id": 737477,
+      "story_id": 737477,
+      "story_title": "My Adwords Are Turned Off",
+      "story_url": "http://www.kalzumeus.com/2009/08/01/my-adwords-are-turned-off-scary-stuff/",
+      "updated_at": "2024-09-19T16:40:01Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "robin2"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "If you are going to bow out, it would be much better to do it <em>sooner</em> rather than later - so as not to leave the organisers in the lurch. Giving a public speech would be a big deal even if you were fine with other &quot;regular-life&quot; activities - so I don't think you should beat yourself up over it.<p>If you think you can do it, then I'd strongly recommend getting the talk together well in advance, and practice it a number of times - the more often, the better.<p>I'd second the comment about <em>Toast</em>masters, although that might be more useful for preparing for similar events in the future, rather than for the immediate one."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: I've been asked to give a speech: I am terrified."
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": ""
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_robin2",
+        "story_6527225"
+      ],
+      "author": "robin2",
+      "comment_text": "If you are going to bow out, it would be much better to do it sooner rather than later - so as not to leave the organisers in the lurch. Giving a public speech would be a big deal even if you were fine with other &quot;regular-life&quot; activities - so I don&#x27;t think you should beat yourself up over it.<p>If you think you can do it, then I&#x27;d strongly recommend getting the talk together well in advance, and practice it a number of times - the more often, the better.<p>I&#x27;d second the comment about Toastmasters, although that might be more useful for preparing for similar events in the future, rather than for the immediate one.",
+      "created_at": "2013-10-10T13:23:54Z",
+      "created_at_i": 1381411434,
+      "objectID": "6527457",
+      "parent_id": 6527225,
+      "story_id": 6527225,
+      "story_title": "Ask HN: I've been asked to give a speech: I am terrified.",
+      "story_url": "",
+      "updated_at": "2024-09-19T20:00:46Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "j_col"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "sonner",
+            "toast"
+          ],
+          "value": "&gt; And what I still don't see is anything saying they are taking their performance problems seriously.<p>Hmmm, you have heard about PHP-FPM right? And the built-in APC cache? And HipHop?<p>Besides, in my experience performance problems will arise with other parts of your architecture a lot <em>sooner</em> that your application code (e.g. database if you're not clever about load balancing and caching), regardless of what language you are using.  Network calls and disc I/O are a lot more expensive than CPU cycles in your app code.<p>&gt; Still nothing saying they are fixing their documentation.<p>Define fixing.  It works fine for me as-is.<p>&gt; Nothing addressing their hodgepodge of legacy code and mixed methods of implementing features.<p>Again, define addressing.  Deprecating? They're doing that. What else do you suggest, breaking existing popular applications by removing legacy code that you find offensive? Let me know how that works out (see Perl 6, Python 3...).<p>&gt; Its like their upset that people have moved on,<p>Define people. Seriously.<p>&gt; but instead of providing a better core for people to build products on they keep adding chrome to the fringes of the language hoping to get more people sucked into developing for it only to realize that once they do anything of significant size in PHP they will need to do a full rewrite into a language that can actually scale or turn to a PHP to C++ lexer to actually get a product that doesn't also server as a Data center <em>toast</em>er oven.<p>Wow, that needs a comma.<p>I hate these ranty posts attacking open source projects.  Have you any idea how many hours of dev time went into PHP 5.5, free of charge?  If they work that hard to build something this significant for the community <i>free of charge</i>, the least they deserve is your respect.  In the meantime, feel free to go use Scala/Ruby/Node/whatever excites you."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "PHP 5.5"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/php/php-src/blob/php-5.5.0/NEWS"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_j_col",
+        "story_5911053"
+      ],
+      "author": "j_col",
+      "children": [
+        5912210
+      ],
+      "comment_text": "&gt; And what I still don&#x27;t see is anything saying they are taking their performance problems seriously.<p>Hmmm, you have heard about PHP-FPM right? And the built-in APC cache? And HipHop?<p>Besides, in my experience performance problems will arise with other parts of your architecture a lot sooner that your application code (e.g. database if you&#x27;re not clever about load balancing and caching), regardless of what language you are using.  Network calls and disc I&#x2F;O are a lot more expensive than CPU cycles in your app code.<p>&gt; Still nothing saying they are fixing their documentation.<p>Define fixing.  It works fine for me as-is.<p>&gt; Nothing addressing their hodgepodge of legacy code and mixed methods of implementing features.<p>Again, define addressing.  Deprecating? They&#x27;re doing that. What else do you suggest, breaking existing popular applications by removing legacy code that you find offensive? Let me know how that works out (see Perl 6, Python 3...).<p>&gt; Its like their upset that people have moved on,<p>Define people. Seriously.<p>&gt; but instead of providing a better core for people to build products on they keep adding chrome to the fringes of the language hoping to get more people sucked into developing for it only to realize that once they do anything of significant size in PHP they will need to do a full rewrite into a language that can actually scale or turn to a PHP to C++ lexer to actually get a product that doesn&#x27;t also server as a Data center toaster oven.<p>Wow, that needs a comma.<p>I hate these ranty posts attacking open source projects.  Have you any idea how many hours of dev time went into PHP 5.5, free of charge?  If they work that hard to build something this significant for the community <i>free of charge</i>, the least they deserve is your respect.  In the meantime, feel free to go use Scala&#x2F;Ruby&#x2F;Node&#x2F;whatever excites you.",
+      "created_at": "2013-06-20T13:47:28Z",
+      "created_at_i": 1371736048,
+      "objectID": "5912000",
+      "parent_id": 5911711,
+      "story_id": 5911053,
+      "story_title": "PHP 5.5",
+      "story_url": "https://github.com/php/php-src/blob/php-5.5.0/NEWS",
+      "updated_at": "2024-09-19T19:38:19Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "toast"
+          ],
+          "value": "globular-<em>toast</em>"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "sonner"
+          ],
+          "value": "I wouldn't say driving in the rain is fun, it's just slightly less bad than cycling maybe. I look around and don't see many people having fun in cars, it's mostly just anger, frustration and an inability to break the cycle. The only ones having fun are the fictional characters in the adverts. I think the <em>sooner</em> we stop pretending it's still fun and start treating it like the chore it is the better."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "'It's just vape, nail, charity shops': Can anything save UK high street?"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.theguardian.com/business/2026/nov/04/what-can-save-the-british-high-street-rotherham"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_globular-toast",
+        "story_50367653"
+      ],
+      "author": "globular-toast",
+      "children": [
+        50377026
+      ],
+      "comment_text": "I wouldn&#x27;t say driving in the rain is fun, it&#x27;s just slightly less bad than cycling maybe. I look around and don&#x27;t see many people having fun in cars, it&#x27;s mostly just anger, frustration and an inability to break the cycle. The only ones having fun are the fictional characters in the adverts. I think the sooner we stop pretending it&#x27;s still fun and start treating it like the chore it is the better.",
+      "created_at": "2026-11-05T09:03:06Z",
+      "created_at_i": 1793869386,
+      "objectID": "50376901",
+      "parent_id": 50375732,
+      "story_id": 50367653,
+      "story_title": "'It's just vape, nail, charity shops': Can anything save UK high street?",
+      "story_url": "https://www.theguardian.com/business/2026/nov/04/what-can-save-the-british-high-street-rotherham",
+      "updated_at": "2026-11-06T07:04:11Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "toast"
+          ],
+          "value": "<em>toast</em>0"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "sonner"
+          ],
+          "value": "It's certainly <i>an</i> indicator. But, just like airplane orders, the backlog is long enough that you have to put orders in on a speculative basis.<p>If everything goes as planed, we'll need new equipment in a couple years, so order now. If things don't work out as planned, you might be able to sell your slot, or push it back a few months, or cancel it.<p>In a frothy market, you don't really know from order backlogs how many orders are based on firm plans and how many are we might want to build chips, so let's order a machine and see if we want it when it comes up.  Or the middle ground of we definitely need these machines in the next ten year, and if sales are still strong, <em>sooner</em> is better."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "ASML's strong orders ease fears AI spending boom is running out of steam"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.reuters.com/business/asml-forecasts-q4-sales-above-expectations-ai-chip-demand-2026-10-14/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_toast0",
+        "story_50088430"
+      ],
+      "author": "toast0",
+      "comment_text": "It&#x27;s certainly <i>an</i> indicator. But, just like airplane orders, the backlog is long enough that you have to put orders in on a speculative basis.<p>If everything goes as planed, we&#x27;ll need new equipment in a couple years, so order now. If things don&#x27;t work out as planned, you might be able to sell your slot, or push it back a few months, or cancel it.<p>In a frothy market, you don&#x27;t really know from order backlogs how many orders are based on firm plans and how many are we might want to build chips, so let&#x27;s order a machine and see if we want it when it comes up.  Or the middle ground of we definitely need these machines in the next ten year, and if sales are still strong, sooner is better.",
+      "created_at": "2026-10-14T15:42:47Z",
+      "created_at_i": 1791992567,
+      "objectID": "50089456",
+      "parent_id": 50088781,
+      "story_id": 50088430,
+      "story_title": "ASML's strong orders ease fears AI spending boom is running out of steam",
+      "story_url": "https://www.reuters.com/business/asml-forecasts-q4-sales-above-expectations-ai-chip-demand-2026-10-14/",
+      "updated_at": "2026-10-15T03:59:00Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "toast"
+          ],
+          "value": "<em>toast</em>0"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "sonner"
+          ],
+          "value": "Well, we already installed the system, so it's too late to change :P<p>Our utility is still offering 1 for 1 net metering for new installs (accumulated credit expires at the end of March every year) and have not proposed a new rate schedule. They say that existing connected systems will be able to remain on the current schedule indefinitely. That's the best I can do for the future at this point.<p>If it does change for us in a negative way, I'll have to bite the bullet and buy an electric car and charge when the sun is up. :P Hopefully negative changes happen later rather than <em>sooner</em>."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Solar panels that plug into your wall"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.nationalgeographic.com/environment/article/balcony-plug-in-solar-panels-renewable-energy"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_toast0",
+        "story_50056822"
+      ],
+      "author": "toast0",
+      "comment_text": "Well, we already installed the system, so it&#x27;s too late to change :P<p>Our utility is still offering 1 for 1 net metering for new installs (accumulated credit expires at the end of March every year) and have not proposed a new rate schedule. They say that existing connected systems will be able to remain on the current schedule indefinitely. That&#x27;s the best I can do for the future at this point.<p>If it does change for us in a negative way, I&#x27;ll have to bite the bullet and buy an electric car and charge when the sun is up. :P Hopefully negative changes happen later rather than sooner.",
+      "created_at": "2026-10-12T23:47:41Z",
+      "created_at_i": 1791848861,
+      "objectID": "50064627",
+      "parent_id": 50064473,
+      "story_id": 50056822,
+      "story_title": "Solar panels that plug into your wall",
+      "story_url": "https://www.nationalgeographic.com/environment/article/balcony-plug-in-solar-panels-renewable-energy",
+      "updated_at": "2026-10-12T23:48:41Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "toast"
+          ],
+          "value": "<em>toast</em>y228"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "sonner"
+          ],
+          "value": "I can guarantee you 80% of people will call any llm &quot;a chatgpt&quot;, most have never heard of claude, even less of opus, or <em>sonnet</em>, &quot;deepseek&quot; probably reminds them of a brand of toothpaste or something like that, &quot;GLM&quot; might make them think of the new mercedes SUV perhaps. 99.9% will never self host, nor send a single sent to a chinese model provider."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "sonner"
+          ],
+          "value": "<em>Sonnet</em> 5.5"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "sonner"
+          ],
+          "value": "https://www.anthropic.com/claude-<em>sonnet</em>-5-5"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_toasty228",
+        "story_49881850"
+      ],
+      "author": "toasty228",
+      "children": [
+        49883882
+      ],
+      "comment_text": "I can guarantee you 80% of people will call any llm &quot;a chatgpt&quot;, most have never heard of claude, even less of opus, or sonnet, &quot;deepseek&quot; probably reminds them of a brand of toothpaste or something like that, &quot;GLM&quot; might make them think of the new mercedes SUV perhaps. 99.9% will never self host, nor send a single sent to a chinese model provider.",
+      "created_at": "2026-09-28T20:20:24Z",
+      "created_at_i": 1790626824,
+      "objectID": "49883802",
+      "parent_id": 49883670,
+      "story_id": 49881850,
+      "story_title": "Sonnet 5.5",
+      "story_url": "https://www.anthropic.com/claude-sonnet-5-5",
+      "updated_at": "2026-09-29T04:50:52Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "toast"
+          ],
+          "value": "globular-<em>toast</em>"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "sonner"
+          ],
+          "value": "There are many ways to play a hand in poker, just as in life. Doesn't mean you don't have one.<p>I'd love for everyone to start out with the same hand. But this is not a gender issue. This is a human issue. The <em>sooner</em> we realise we're just duking it out in the gutter while the real winning hands are laughing in the street the better."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "I Want a Wife (1971) [pdf]"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.sevanoland.com/uploads/1/1/8/0/118081022/_brady_i_want_a_wife.pdf"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_globular-toast",
+        "story_49529179"
+      ],
+      "author": "globular-toast",
+      "comment_text": "There are many ways to play a hand in poker, just as in life. Doesn&#x27;t mean you don&#x27;t have one.<p>I&#x27;d love for everyone to start out with the same hand. But this is not a gender issue. This is a human issue. The sooner we realise we&#x27;re just duking it out in the gutter while the real winning hands are laughing in the street the better.",
+      "created_at": "2026-09-05T13:17:57Z",
+      "created_at_i": 1788614277,
+      "objectID": "49576251",
+      "parent_id": 49575350,
+      "story_id": 49529179,
+      "story_title": "I Want a Wife (1971) [pdf]",
+      "story_url": "https://www.sevanoland.com/uploads/1/1/8/0/118081022/_brady_i_want_a_wife.pdf",
+      "updated_at": "2026-09-05T14:42:23Z"
+    }
+  ],
+  "vaul drawer": [
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "doener"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "vaul",
+            "drawer"
+          ],
+          "value": "<em>Vaul</em>: <em>Drawer</em> Component for React"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "vaul"
+          ],
+          "value": "https://<em>vaul</em>.emilkowal.ski/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_doener",
+        "story_48149268"
+      ],
+      "author": "doener",
+      "created_at": "2026-05-15T14:40:40Z",
+      "created_at_i": 1778856040,
+      "num_comments": 0,
+      "objectID": "48149268",
+      "points": 1,
+      "story_id": 48149268,
+      "title": "Vaul: Drawer Component for React",
+      "updated_at": "2026-05-15T14:41:42Z",
+      "url": "https://vaul.emilkowal.ski/"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "emilkowalski"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "vaul",
+            "drawer"
+          ],
+          "value": "Show HN: <em>Vaul</em> – An unstyled <em>drawer</em> primitive for React"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "vaul"
+          ],
+          "value": "https://<em>vaul</em>.emilkowal.ski/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_emilkowalski",
+        "story_36864210",
+        "show_hn"
+      ],
+      "author": "emilkowalski",
+      "created_at": "2023-07-25T15:54:44Z",
+      "created_at_i": 1690300484,
+      "num_comments": 0,
+      "objectID": "36864210",
+      "points": 2,
+      "story_id": 36864210,
+      "title": "Show HN: Vaul – An unstyled drawer primitive for React",
+      "updated_at": "2024-09-20T14:40:05Z",
+      "url": "https://vaul.emilkowal.ski/"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "steventey"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "vaul",
+            "drawer"
+          ],
+          "value": "<em>Vaul</em>: A draggable <em>drawer</em> component for React"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "vaul"
+          ],
+          "value": "https://github.com/emilkowalski/<em>vaul</em>"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_steventey",
+        "story_36884635"
+      ],
+      "author": "steventey",
+      "created_at": "2023-07-26T20:38:26Z",
+      "created_at_i": 1690403906,
+      "num_comments": 0,
+      "objectID": "36884635",
+      "points": 1,
+      "story_id": 36884635,
+      "title": "Vaul: A draggable drawer component for React",
+      "updated_at": "2024-09-20T14:42:11Z",
+      "url": "https://github.com/emilkowalski/vaul"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "sreekanth850"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "vaul",
+            "drawer"
+          ],
+          "value": "Not related to this directly, but shadcn <em>drawer</em> is built on the top of <em>vaul</em> which is unmintained, so who ever use this in production, keep this in your mind."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Shadcn/UI theme editor – Design and share Shadcn themes"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://shadcnthemer.com"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_sreekanth850",
+        "story_45706487"
+      ],
+      "author": "sreekanth850",
+      "children": [
+        45709295
+      ],
+      "comment_text": "Not related to this directly, but shadcn drawer is built on the top of vaul which is unmintained, so who ever use this in production, keep this in your mind.",
+      "created_at": "2025-10-26T04:28:20Z",
+      "created_at_i": 1761452900,
+      "objectID": "45709139",
+      "parent_id": 45706487,
+      "story_id": 45706487,
+      "story_title": "Show HN: Shadcn/UI theme editor – Design and share Shadcn themes",
+      "story_url": "https://shadcnthemer.com",
+      "updated_at": "2026-03-05T22:55:12Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "kibwen"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "vaul",
+            "drawer"
+          ],
+          "value": "<i>the only Objective-C feature I miss when coding in other languages is named arguments(e.g. [self <em>drawRe</em>ctOfSize:size atPoint:point inColour:colour]). Doxygen, rdoc, javadoc and similar tools do a great job of generating API documentation from source, but I prefer the self-documenting nature of Objective-C method calls.</i><p>This sentiment seems to be at odds with the preference of<p><pre><code>  abs(<em>val</em>) {\n</code></pre>\nover<p><pre><code>  int abs(int <em>val</em>) {\n</code></pre>\nI'm all for type inference, I think it's wonderful. But if there's anywhere where I <i>do</i> want types to be explicit, it's in function signatures."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "The genesis of the perfect programming language"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://slidetocode.com/2012/05/06/the-perfect-programming-language/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_kibwen",
+        "story_3935150"
+      ],
+      "author": "kibwen",
+      "children": [
+        3935945,
+        3937048
+      ],
+      "comment_text": "<i>the only Objective-C feature I miss when coding in other languages is named arguments(e.g. [self drawRectOfSize:size atPoint:point inColour:colour]). Doxygen, rdoc, javadoc and similar tools do a great job of generating API documentation from source, but I prefer the self-documenting nature of Objective-C method calls.</i><p>This sentiment seems to be at odds with the preference of<p><pre><code>  abs(val) {\n</code></pre>\nover<p><pre><code>  int abs(int val) {\n</code></pre>\nI'm all for type inference, I think it's wonderful. But if there's anywhere where I <i>do</i> want types to be explicit, it's in function signatures.",
+      "created_at": "2012-05-06T18:33:57Z",
+      "created_at_i": 1336329237,
+      "objectID": "3935863",
+      "parent_id": 3935150,
+      "story_id": 3935150,
+      "story_title": "The genesis of the perfect programming language",
+      "story_url": "http://slidetocode.com/2012/05/06/the-perfect-programming-language/",
+      "updated_at": "2024-09-19T18:34:11Z"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "mgdlbp"
+        },
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "vaul",
+            "drawer"
+          ],
+          "value": "Doh! there's a better filter for this: photosensitivity. It detects local brightness changes that sum to 0, unlike deflicker and apparently the Apple algorithm.<p><em>drawgr</em>aph can be bodged to convert metadata to frames, and signalstats the opposite. This enables silly things like a self-contained filtergraph mimicking Apple's demo with plots and usable in mpv.<p><pre><code>  frames=5\n  sensitivity=1.5\n  dim_range=2\n  dim_intercept=-0.4\n  smoothing=10\n  smoothtype=am\n  decay=0.9\n  min_contrast=0.0\n  min_brightness=0.0\n  min_saturation=0.0\n  \n  ffplay -vf &quot;split[original],  crop=640:360:0:0,\n  split=5[i1][i2][i3][i4][i5];\n  [i1]photosensitivity=$frames :$sensitivity,\n    <em>drawgr</em>aph='bg=black@0 :r=60 :s=1x1 :m1=lavfi.photosensitivity.factor\n        :fg1=0x010101*round(0xff*clip(<em>VAL</em>*$dim_range+$dim_intercept,0,1))',\n split[sensedat],  deflicker=$smoothing :$smoothtype,\n negate,  lagfun=$decay,  negate,  split[mit1][mit2];\n      [mit1][i2]scale2ref[mask][i2];  [i2][mask]alphamerge[m];\n      [mit2]signalstats[mitdat];\n  [i3]eq=$min_contrast :$min_brightness :${min_saturation}[a];\n    [a][m]overlay,  split[output1][output2];\n  [sensedat]<em>drawgr</em>aph=lavfi.photosensitivity.badness :0xffff0000\n      :bg=white :r=60 :slide=scroll :size=512x256 :min=0 :max=7[bad];\n    [bad][i5]scale2ref[badout][reuse];\n      [badout]drawtext=fontcolor=2222dd:text='frame     %{metadata\\:lavfi.photosensitivity.frame-badness}'[badout];\n      [badout]drawtext=fontcolor=0000ff:y=1.2*lh:text='badness %{metadata\\:lavfi.photosensitivity.badness}'[badout];\n      [badout]drawtext=fontcolor=777700:y=2.4*lh:text='factor      %{metadata\\:lavfi.photosensitivity.factor}'[badout];\n    [mitdat]<em>drawgr</em>aph=lavfi.signalstats.YAVG :0xff00ccdd\n        :bg=00000000 :r=60 :slide=scroll :size=512x256 :min=0 :max=255,  vflip[factor];\n    [factor][badout]scale2ref[factorout][badout];\n      [factorout]drawtext=fontcolor=999900:y=3.6*lh:text='smoothed %{metadata\\:lavfi.signalstats.YAVG}'[factorout];\n    [badout][factorout]overlay[rplot];\n  [i4]signalstats,  <em>drawgr</em>aph=lavfi.signalstats.YAVG :0xffff0000\n      :bg=white :r=60 :slide=scroll :size=512x256 :min=0 :max=255[lum];\n    [lum][reuse]scale2ref[lumout][reuse];\n      [lumout]drawtext=fontcolor=ff0000:text='%{pts\\:hms} %{pts} %{eif\\:n\\:d\\:5}'[lumout];\n      [lumout]drawtext=fontcolor=0000ff:y=1.2*lh:text='avg luma %{metadata\\:lavfi.signalstats.YAVG}'[lumout];\n  [output1]signalstats,  <em>drawgr</em>aph=lavfi.signalstats.YAVG :0xff00ccdd\n      :bg=00000000 :r=60 :slide=scroll :size=512x256 :min=0 :max=255[mlum];\n    [mlum][lumout]scale2ref[mlumout][lumout];\n      [mlumout]drawtext=fontcolor=999900:y=2.4*lh:text='mitigated %{metadata\\:lavfi.signalstats.YAVG}'[mlumout];\n    [lumout][mlumout]overlay[lplot];\n  [reuse][output2][rplot][lplot]xstack=4 :0_0|w0+30_0|w0+30_h0+20|0_h0+20,  [original]hstack&quot; \\\n  'https://web.archive.org/web/0id_/https://developer.apple.com/accessibility/downloads/video-flashing-reduction-fig12.mp4'</code></pre>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Apple Detection of Flashing Lights"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/apple/VideoFlashingReduction"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_mgdlbp",
+        "story_35332531"
+      ],
+      "author": "mgdlbp",
+      "comment_text": "Doh! there&#x27;s a better filter for this: photosensitivity. It detects local brightness changes that sum to 0, unlike deflicker and apparently the Apple algorithm.<p>drawgraph can be bodged to convert metadata to frames, and signalstats the opposite. This enables silly things like a self-contained filtergraph mimicking Apple&#x27;s demo with plots and usable in mpv.<p><pre><code>  frames=5\n  sensitivity=1.5\n  dim_range=2\n  dim_intercept=-0.4\n  smoothing=10\n  smoothtype=am\n  decay=0.9\n  min_contrast=0.0\n  min_brightness=0.0\n  min_saturation=0.0\n  \n  ffplay -vf &quot;split[original],  crop=640:360:0:0,\n  split=5[i1][i2][i3][i4][i5];\n  [i1]photosensitivity=$frames :$sensitivity,\n    drawgraph=&#x27;bg=black@0 :r=60 :s=1x1 :m1=lavfi.photosensitivity.factor\n        :fg1=0x010101*round(0xff*clip(VAL*$dim_range+$dim_intercept,0,1))&#x27;,\n split[sensedat],  deflicker=$smoothing :$smoothtype,\n negate,  lagfun=$decay,  negate,  split[mit1][mit2];\n      [mit1][i2]scale2ref[mask][i2];  [i2][mask]alphamerge[m];\n      [mit2]signalstats[mitdat];\n  [i3]eq=$min_contrast :$min_brightness :${min_saturation}[a];\n    [a][m]overlay,  split[output1][output2];\n  [sensedat]drawgraph=lavfi.photosensitivity.badness :0xffff0000\n      :bg=white :r=60 :slide=scroll :size=512x256 :min=0 :max=7[bad];\n    [bad][i5]scale2ref[badout][reuse];\n      [badout]drawtext=fontcolor=2222dd:text=&#x27;frame     %{metadata\\:lavfi.photosensitivity.frame-badness}&#x27;[badout];\n      [badout]drawtext=fontcolor=0000ff:y=1.2*lh:text=&#x27;badness %{metadata\\:lavfi.photosensitivity.badness}&#x27;[badout];\n      [badout]drawtext=fontcolor=777700:y=2.4*lh:text=&#x27;factor      %{metadata\\:lavfi.photosensitivity.factor}&#x27;[badout];\n    [mitdat]drawgraph=lavfi.signalstats.YAVG :0xff00ccdd\n        :bg=00000000 :r=60 :slide=scroll :size=512x256 :min=0 :max=255,  vflip[factor];\n    [factor][badout]scale2ref[factorout][badout];\n      [factorout]drawtext=fontcolor=999900:y=3.6*lh:text=&#x27;smoothed %{metadata\\:lavfi.signalstats.YAVG}&#x27;[factorout];\n    [badout][factorout]overlay[rplot];\n  [i4]signalstats,  drawgraph=lavfi.signalstats.YAVG :0xffff0000\n      :bg=white :r=60 :slide=scroll :size=512x256 :min=0 :max=255[lum];\n    [lum][reuse]scale2ref[lumout][reuse];\n      [lumout]drawtext=fontcolor=ff0000:text=&#x27;%{pts\\:hms} %{pts} %{eif\\:n\\:d\\:5}&#x27;[lumout];\n      [lumout]drawtext=fontcolor=0000ff:y=1.2*lh:text=&#x27;avg luma %{metadata\\:lavfi.signalstats.YAVG}&#x27;[lumout];\n  [output1]signalstats,  drawgraph=lavfi.signalstats.YAVG :0xff00ccdd\n      :bg=00000000 :r=60 :slide=scroll :size=512x256 :min=0 :max=255[mlum];\n    [mlum][lumout]scale2ref[mlumout][lumout];\n      [mlumout]drawtext=fontcolor=999900:y=2.4*lh:text=&#x27;mitigated %{metadata\\:lavfi.signalstats.YAVG}&#x27;[mlumout];\n    [lumout][mlumout]overlay[lplot];\n  [reuse][output2][rplot][lplot]xstack=4 :0_0|w0+30_0|w0+30_h0+20|0_h0+20,  [original]hstack&quot; \\\n  &#x27;https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;0id_&#x2F;https:&#x2F;&#x2F;developer.apple.com&#x2F;accessibility&#x2F;downloads&#x2F;video-flashing-reduction-fig12.mp4&#x27;</code></pre>",
+      "created_at": "2023-03-29T22:28:50Z",
+      "created_at_i": 1680128930,
+      "objectID": "35364754",
+      "parent_id": 35334783,
+      "story_id": 35332531,
+      "story_title": "Apple Detection of Flashing Lights",
+      "story_url": "https://github.com/apple/VideoFlashingReduction",
+      "updated_at": "2024-09-20T13:40:26Z"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+From ecce1841c55e4a72dfe139a8992b56498660125e Mon Sep 17 00:00:00 2001
+From: Emil Kowalski <36730035+emilkowalski@users.noreply.github.com>
+Date: Sat, 8 Aug 2026 11:28:58 +0200
+Subject: [PATCH] Fix a batch of reported issues (#777)
+
+* Fix a batch of reported issues
+
+- classNames.default is no longer applied to every toast (#744)
+- Custom icons are no longer rendered twice in promise toasts (#718)
+- A fast flick no longer dismisses a toast in a direction that is not
+  in swipeDirections (#762)
+- Decorative SVG icons are hidden from assistive technology (#713)
+- Toasts created before the Toaster subscribes are no longer lost (#723)
+- A new toast reusing the id of a dismissed toast no longer inherits its
+  props (#692)
+- ToastState no longer keeps every toast ever created forever (#729)
+
+Also fixes the selector in the "custom toast with empty id" test, which
+was looking for an attribute that does not exist.
+
+* Fix a second batch of reported issues
+
+- toast() with the id of a loading toast now clears the loading state (#401)
+- A toast recreated right after being dismissed is no longer removed by the
+  pending dismissal (#592)
+- Toast content is no longer limited to the width of its text (#683)
+- Declare @types/react as an optional peer dependency (#766)
+
+* Reset the toast type in toast.custom() too
+
+A custom toast replacing a loading toast with the same id kept the loading
+type, so it kept the spinner and never auto-closed (#652).
+
+* Remove website folder
+---
+ package.json                                  |    6 +
+ pnpm-lock.yaml                                | 3858 +----------------
+ src/assets.tsx                                |   37 +-
+ src/index.tsx                                 |   29 +-
+ src/state.ts                                  |  107 +-
+ src/styles.css                                |    4 +
+ test/src/app/page.tsx                         |  114 +
+ test/tests/basic.spec.ts                      |  138 +-
+ website/.eslintrc.json                        |    3 -
+ website/.gitignore                            |   36 -
+ website/.vscode/settings.json                 |    4 -
+ website/README.md                             |   38 -
+ website/next.config.js                        |   15 -
+ website/package.json                          |   35 -
+ website/postcss.config.js                     |    6 -
+ website/public/emil.jpeg                      |  Bin 6268 -> 0 bytes
+ website/public/favicon.ico                    |  Bin 119743 -> 0 bytes
+ website/public/og.png                         |  Bin 214308 -> 0 bytes
+ .../CodeBlock/code-block.module.css           |   63 -
+ website/src/components/CodeBlock/index.tsx    |  128 -
+ website/src/components/ExpandModes/index.tsx  |   46 -
+ .../src/components/Footer/footer.module.css   |   35 -
+ website/src/components/Footer/index.tsx       |   21 -
+ website/src/components/Head/index.tsx         |   37 -
+ website/src/components/Hero/hero.module.css   |  140 -
+ website/src/components/Hero/index.tsx         |   37 -
+ website/src/components/How/How.tsx            |   19 -
+ website/src/components/Installation/index.tsx |   72 -
+ .../Installation/installation.module.css      |   37 -
+ website/src/components/Other/Other.tsx        |  121 -
+ website/src/components/Other/other.module.css |   56 -
+ website/src/components/Position/index.tsx     |   50 -
+ website/src/components/Types/Types.tsx        |  119 -
+ website/src/components/Usage/index.tsx        |   24 -
+ website/src/globals.css                       |  218 -
+ website/src/pages/_app.tsx                    |   15 -
+ website/src/pages/_meta.json                  |   26 -
+ website/src/pages/getting-started.mdx         |   64 -
+ website/src/pages/index.tsx                   |   46 -
+ website/src/pages/styling.mdx                 |  101 -
+ website/src/pages/toast.mdx                   |  254 --
+ website/src/pages/toaster.mdx                 |   94 -
+ website/src/style.css                         |  129 -
+ website/tailwind.config.js                    |   14 -
+ website/theme.config.jsx                      |   27 -
+ website/tsconfig.json                         |   29 -
+ 46 files changed, 540 insertions(+), 5912 deletions(-)
+ delete mode 100644 website/.eslintrc.json
+ delete mode 100644 website/.gitignore
+ delete mode 100644 website/.vscode/settings.json
+ delete mode 100644 website/README.md
+ delete mode 100644 website/next.config.js
+ delete mode 100644 website/package.json
+ delete mode 100644 website/postcss.config.js
+ delete mode 100644 website/public/emil.jpeg
+ delete mode 100644 website/public/favicon.ico
+ delete mode 100644 website/public/og.png
+ delete mode 100644 website/src/components/CodeBlock/code-block.module.css
+ delete mode 100644 website/src/components/CodeBlock/index.tsx
+ delete mode 100644 website/src/components/ExpandModes/index.tsx
+ delete mode 100644 website/src/components/Footer/footer.module.css
+ delete mode 100644 website/src/components/Footer/index.tsx
+ delete mode 100644 website/src/components/Head/index.tsx
+ delete mode 100644 website/src/components/Hero/hero.module.css
+ delete mode 100644 website/src/components/Hero/index.tsx
+ delete mode 100644 website/src/components/How/How.tsx
+ delete mode 100644 website/src/components/Installation/index.tsx
+ delete mode 100644 website/src/components/Installation/installation.module.css
+ delete mode 100644 website/src/components/Other/Other.tsx
+ delete mode 100644 website/src/components/Other/other.module.css
+ delete mode 100644 website/src/components/Position/index.tsx
+ delete mode 100644 website/src/components/Types/Types.tsx
+ delete mode 100644 website/src/components/Usage/index.tsx
+ delete mode 100644 website/src/globals.css
+ delete mode 100644 website/src/pages/_app.tsx
+ delete mode 100644 website/src/pages/_meta.json
+ delete mode 100644 website/src/pages/getting-started.mdx
+ delete mode 100644 website/src/pages/index.tsx
+ delete mode 100644 website/src/pages/styling.mdx
+ delete mode 100644 website/src/pages/toast.mdx
+ delete mode 100644 website/src/pages/toaster.mdx
+ delete mode 100644 website/src/style.css
+ delete mode 100644 website/tailwind.config.js
+ delete mode 100644 website/theme.config.jsx
+ delete mode 100644 website/tsconfig.json
+
+diff --git a/package.json b/package.json
+index 09e12b7d..b4d1326d 100644
+--- a/package.json
++++ b/package.json
+@@ -59,8 +59,14 @@
+     "typescript": "^4.8.4"
+   },
+   "peerDependencies": {
++    "@types/react": "^18.0.0 || ^19.0.0",
+     "react": "^18.0.0 || ^19.0.0 || ^19.0.0-rc",
+     "react-dom": "^18.0.0 || ^19.0.0 || ^19.0.0-rc"
+   },
++  "peerDependenciesMeta": {
++    "@types/react": {
++      "optional": true
++    }
++  },
+   "packageManager": "pnpm@9.15.9"
+ }
+diff --git a/pnpm-lock.yaml b/pnpm-lock.yaml
+index c80d4984..c7495795 100644
+--- a/pnpm-lock.yaml
++++ b/pnpm-lock.yaml
+@@ -49,7 +49,7 @@ importers:
+         version: 18.0.11
+       ai:
+         specifier: ^3.4.9
+-        version: 3.4.33(react@18.3.1)(svelte@5.35.1)(vue@3.5.17)(zod@3.25.71)
++        version: 3.4.33(react@18.3.1)(sswr@2.2.0(svelte@5.35.1))(svelte@5.35.1)(vue@3.5.17(typescript@4.9.5))(zod@3.25.71)
+       eslint:
+         specifier: 8.35.0
+         version: 8.35.0
+@@ -58,7 +58,7 @@ importers:
+         version: 13.2.4(eslint@8.35.0)(typescript@4.9.5)
+       next:
+         specifier: 14.2.15
+-        version: 14.2.15(@playwright/test@1.53.2)(react-dom@18.3.1)(react@18.3.1)
++        version: 14.2.15(@opentelemetry/api@1.9.0)(@playwright/test@1.53.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+       react:
+         specifier: 18.3.1
+         version: 18.3.1
+@@ -72,73 +72,6 @@ importers:
+         specifier: 4.9.5
+         version: 4.9.5
+ 
+-  website:
+-    dependencies:
+-      '@types/node':
+-        specifier: 18.11.18
+-        version: 18.11.18
+-      '@types/react':
+-        specifier: 18.2.0
+-        version: 18.2.0
+-      '@types/react-dom':
+-        specifier: 18.0.10
+-        version: 18.0.10
+-      '@vercel/analytics':
+-        specifier: ^1.1.0
+-        version: 1.5.0(next@13.4.19)(react@18.

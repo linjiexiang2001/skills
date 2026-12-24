@@ -1,0 +1,265 @@
+Commits · emilkowalski/vaul · GitHub
+Skip to content
+Navigation Menu
+Sign in
+Products
+Platform
+GitHubRepository hosting, code review, and collaboration
+CopilotAI coding agent for tasks, projects, and automated work
+Build & Ship
+ActionsCI/CD and automation
+Code QualityQuality analysis, fixes, and enforcement
+CodespacesCloud development environments
+Secure
+Code SecurityVulnerability detection and remediation
+Secret ProtectionSecret scanning and leak prevention
+All Features
+Developers
+Learn
+Documentation
+Training
+Certifications
+Build
+Build with Copilot
+Customize Copilot
+Integrations
+Explore
+Trending repos
+GitHub Sponsors
+Developer articles
+Changelog
+ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+Businesses
+By Stage
+Enterprises
+Small and medium teams
+Startups
+Nonprofits
+By Industry
+Healthcare
+Financial services
+Manufacturing
+Government
+See all industries
+Evaluate GitHub
+Why GitHub
+Customer Stories
+Business insights
+Trust Center
+Add-ons
+GitHub Advanced SecurityEnterprise-grade code security
+Copilot for businessEnterprise-grade AI features
+Premium SupportEnterprise-grade 24/7 support
+Resources
+Learn & Connect
+Documentation
+Resource center
+Blog
+Events & webinars
+Community Forum
+Customer Stories
+Integrations
+Support
+Customer support
+Training
+GitHub Status
+Company
+About
+Partners
+Changelog
+GitHub Universe
+GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+Pricing
+Search/
+Sign inSign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+{{ message }}
+emilkowalski
+vaul
+Repository navigation
+Code
+Issues135 (135)
+Pull requests28 (28)
+Actions
+Projects
+Security and quality
+Insights
+More items
+Commits
+Branch selector
+main
+User selector
+All users
+DatepickerAll time
+Commit history
+Commits on Oct 3, 2025
+Explain maintenance
+emilkowalskiauthored
+3e97aacView commit details
+Copy full SHA for 3e97aacBrowse repository at this point
+Commits on Jul 25, 2025
+fix: Added missing modal prop to Drawer.Root (#580)Show description for ca8ca47
+asos-myronscerriauthored
+ca8ca47View commit details
+Copy full SHA for ca8ca47Browse repository at this point
+Update playwright.yml (#587)
+sglzaauthored
+29d6e66View commit details
+Copy full SHA for 29d6e66Browse repository at this point
+Commits on Mar 17, 2025
+Fix `useCallback` to not be conditionally rendered (#542)
+LordZardeckauthored
+54b099cView commit details
+Copy full SHA for 54b099cBrowse repository at this point
+Commits on Dec 14, 2024
+v1.1.2
+emilkowalskicommitted
+73d06cdView commit details
+Copy full SHA for 73d06cdBrowse repository at this point
+Commits on Dec 13, 2024
+fix: nested drawer onOpenChange issue (#516)Show description for 6ba4c44
+chrismauthored
+6ba4c44View commit details
+Copy full SHA for 6ba4c44Browse repository at this point
+Commits on Nov 4, 2024
+fix: update peer deps for react and react-dom (#504)
+shadcnauthored
+17a60c5View commit details
+Copy full SHA for 17a60c5Browse repository at this point
+Commits on Oct 29, 2024
+v1.1.1
+emilkowalskicommitted
+af47a04View commit details
+Copy full SHA for af47a04Browse repository at this point
+fix: initial nested transform (#491)
+jeremiasjutzauthored
+5bccd2cView commit details
+Copy full SHA for 5bccd2cBrowse repository at this point
+feat: add React 19 to peer deps (#498)
+shadcnauthored
+ef51e9fView commit details
+Copy full SHA for ef51e9fBrowse repository at this point
+Commits on Oct 13, 2024
+v1.1.0
+emilkowalskicommitted
+5041029View commit details
+Copy full SHA for 5041029Browse repository at this point
+fix: mobile firefox inputs (#489)Show description for 636195c
+emilkowalskiauthored
+636195cView commit details
+Copy full SHA for 636195cBrowse repository at this point
+fix: don't animate initially if defaultOpen is set to true (#488)
+emilkowalskiauthored
+777c19eView commit details
+Copy full SHA for 777c19eBrowse repository at this point
+fix: drawer stuck when changing a <select> option on Desktop Safari (#487)Show description for b5f77de
+emilkowalskiauthored
+b5f77deView commit details
+Copy full SHA for b5f77deBrowse repository at this point
+feat: add initial transform css variable (#486)
+emilkowalskiauthored
+56fc33fView commit details
+Copy full SHA for 56fc33fBrowse repository at this point
+fix: long press (#485)Show description for 0261f3d
+emilkowalskiauthored
+0261f3dView commit details
+Copy full SHA for 0261f3dBrowse repository at this point
+Fix: Ensure drawer opens at the specified active snap point on initial render (#473)Show description for e3ba34d
+KhalafAbdiauthored
+e3ba34dView commit details
+Copy full SHA for e3ba34dBrowse repository at this point
+fix: typescript strict on to prevent null calls (#477)Show description for 1a8d000
+maiconcarraroauthored
+1a8d000View commit details
+Copy full SHA for 1a8d000Browse repository at this point
+Commits on Oct 5, 2024
+fix(docs): readme jsx tag (#474)
+Inneiauthored
+2d12d85View commit details
+Copy full SHA for 2d12d85Browse repository at this point
+Commits on Oct 1, 2024
+fix: restore position settings on drawer unmount (#462)Show description for 1142f66
+maiconcarraroauthored
+1142f66View commit details
+Copy full SHA for 1142f66Browse repository at this point
+fix: Fix non-modal drawers without overlay to properly set body pointer events (#460)Show description for 995e36a
+KajSzyauthored
+995e36aView commit details
+Copy full SHA for 995e36aBrowse repository at this point
+Update README.md
+emilkowalskiauthored
+633ba25View commit details
+Copy full SHA for 633ba25Browse repository at this point
+Commits on Sep 26, 2024
+v1.0.0
+emilkowalskicommitted
+5cd388cView commit details
+Copy full SHA for 5cd388cBrowse repository at this point
+feat: Add JSDocs (#459)
+KajSzyauthored
+3acd795View commit details
+Copy full SHA for 3acd795Browse repository at this point
+Commits on Sep 25, 2024
+feat: documentation (#454)
+emilkowalskiauthored
+5af1055View commit details
+Copy full SHA for 5af1055Browse repository at this point
+v0.9.9
+emilkowalskicommitted
+8bf023fView commit details
+Copy full SHA for 8bf023fBrowse repository at this point
+fix: prevent undefined window (#453)
+emilkowalskiauthored
+a60e76aView commit details
+Copy full SHA for a60e76aBrowse repository at this point
+ensure window is not undefined
+emilkowalskicommitted
+59ad745View commit details
+Copy full SHA for 59ad745Browse repository at this point
+fix: undefined window (#452)
+emilkowalskiauthored
+b9e44d5View commit details
+Copy full SHA for b9e44d5Browse repository at this point
+Add (#451)Show description for e541725
+emilkowalskiauthored
+e541725View commit details
+Copy full SHA for e541725Browse repository at this point
+v0.9.7
+emilkowalskicommitted
+c002644View commit details
+Copy full SHA for c002644Browse repository at this point
+fix: prevent nested drawers from scrolling to top (#450)
+emilkowalskiauthored
+a8d49d0View commit details
+Copy full SHA for a8d49d0Browse repository at this point
+fix: pointer events none (#449)Show description for 717a78d
+emilkowalskiauthored
+717a78dView commit details
+Copy full SHA for 717a78dBrowse repository at this point
+Commits on Sep 24, 2024
+fix: opacity calculation (#447)
+emilkowalskiauthored
+32024abView commit details
+Copy full SHA for 32024abBrowse repository at this point
+fix: input repositioning (#446)Show description for 4a4c85a
+emilkowalskiauthored
+4a4c85aView commit details
+Copy full SHA for 4a4c85aBrowse repository at this point
+PreviousNext
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+You can’t perform that action at this time.

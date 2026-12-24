@@ -1,0 +1,274 @@
+Commits · emilkowalski/sonner · GitHub
+Skip to content
+Navigation Menu
+Sign in
+Products
+Platform
+GitHubRepository hosting, code review, and collaboration
+CopilotAI coding agent for tasks, projects, and automated work
+Build & Ship
+ActionsCI/CD and automation
+Code QualityQuality analysis, fixes, and enforcement
+CodespacesCloud development environments
+Secure
+Code SecurityVulnerability detection and remediation
+Secret ProtectionSecret scanning and leak prevention
+All Features
+Developers
+Learn
+Documentation
+Training
+Certifications
+Build
+Build with Copilot
+Customize Copilot
+Integrations
+Explore
+Trending repos
+GitHub Sponsors
+Developer articles
+Changelog
+ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+Businesses
+By Stage
+Enterprises
+Small and medium teams
+Startups
+Nonprofits
+By Industry
+Healthcare
+Financial services
+Manufacturing
+Government
+See all industries
+Evaluate GitHub
+Why GitHub
+Customer Stories
+Business insights
+Trust Center
+Add-ons
+GitHub Advanced SecurityEnterprise-grade code security
+Copilot for businessEnterprise-grade AI features
+Premium SupportEnterprise-grade 24/7 support
+Resources
+Learn & Connect
+Documentation
+Resource center
+Blog
+Events & webinars
+Community Forum
+Customer Stories
+Integrations
+Support
+Customer support
+Training
+GitHub Status
+Company
+About
+Partners
+Changelog
+GitHub Universe
+GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+Pricing
+Search/
+Sign inSign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+{{ message }}
+emilkowalski
+sonner
+Repository navigation
+Code
+Issues48 (48)
+Pull requests49 (49)
+Actions
+Projects
+Security and quality
+Insights
+More items
+Commits
+Branch selector
+main
+User selector
+All users
+DatepickerAll time
+Commit history
+Commits on Aug 10, 2026
+Update README.md (#778)
+emilkowalskiauthored
+8e4662bView commit details
+Copy full SHA for 8e4662bBrowse repository at this point
+Commits on Aug 9, 2026
+v2.0.8
+emilkowalskicommitted
+6739acaView commit details
+Copy full SHA for 6739acaBrowse repository at this point
+Commits on Aug 8, 2026
+Fix a batch of reported issues (#777)Show description for ecce184
+emilkowalskiauthored
+ecce184View commit details
+Copy full SHA for ecce184Browse repository at this point
+Commits on Dec 23, 2025
+Use variables in close button colors instead of hardcoded values (#726)
+faroukfaiz10authored
+45d8940View commit details
+Copy full SHA for 45d8940Browse repository at this point
+Commits on Dec 5, 2025
+Fix dismiss for custom toast (#717)Show description for fe51da1
+reegodevand
+Matteo Rigonauthored
+fe51da1View commit details
+Copy full SHA for fe51da1Browse repository at this point
+Commits on Nov 19, 2025
+fix: event listener removal in hooks.tsx (#711)Show description for c2d6990
+VishwaGauravInauthored
+c2d6990View commit details
+Copy full SHA for c2d6990Browse repository at this point
+Commits on Nov 12, 2025
+Add safari prefix (#710)
+emilkowalskiauthored
+5caadb1View commit details
+Copy full SHA for 5caadb1Browse repository at this point
+fix: format (#707)
+WuMingDaoauthored
+ea3410fView commit details
+Copy full SHA for ea3410fBrowse repository at this point
+fix: keep the toaster as top layer when react-aria modal is open (#699)
+sadeghbaratiauthored
+a685ffcView commit details
+Copy full SHA for a685ffcBrowse repository at this point
+Commits on Oct 26, 2025
+fix(index.tsx): ensure hotkey array is not empty before checking (#703)
+hirotomoyamadaauthored
+7760223View commit details
+Copy full SHA for 7760223Browse repository at this point
+feat(toaster): add support for custom aria labels (#704)
+hirotomoyamadaauthored
+8c0ce1eView commit details
+Copy full SHA for 8c0ce1eBrowse repository at this point
+Commits on Aug 2, 2025
+v2.0.7
+emilkowalskicommitted
+3ba7aa1View commit details
+Copy full SHA for 3ba7aa1Browse repository at this point
+fix: tests (#677)
+emilkowalskiauthored
+0604827View commit details
+Copy full SHA for 0604827Browse repository at this point
+fix tests
+emilkowalskicommitted
+c50fe92View commit details
+Copy full SHA for c50fe92Browse repository at this point
+feat(toaster): add support for multiple toasters with unique identifiers (#665)Show description for 0600a5c
+taroj1205and
+emilkowalskiauthored
+0600a5cView commit details
+Copy full SHA for 0600a5cBrowse repository at this point
+feat: add testId prop for individual toast components (#660)Show description for c14bf44
+b-like-baharauthored
+c14bf44View commit details
+Copy full SHA for c14bf44Browse repository at this point
+Commits on Jul 4, 2025
+v2.0.6
+emilkowalskicommitted
+05af865View commit details
+Copy full SHA for 05af865Browse repository at this point
+Commits on Jul 3, 2025
+fix: right click event swallowing (#661)Show description for eee4228
+emilkowalskiauthored
+eee4228View commit details
+Copy full SHA for eee4228Browse repository at this point
+Commits on Jul 2, 2025
+chore: update pnpm version (#658)
+metacode22authored
+c8caf35View commit details
+Copy full SHA for c8caf35Browse repository at this point
+Commits on Jun 2, 2025
+v2.0.5
+emilkowalskicommitted
+2a13b93View commit details
+Copy full SHA for 2a13b93Browse repository at this point
+Revert Vite PR, update bunchee (#650)Show description for 88105e3
+emilkowalskiauthored
+88105e3View commit details
+Copy full SHA for 88105e3Browse repository at this point
+Commits on Jun 1, 2025
+chore: rename container prop to cssContainer (#649)
+emilkowalskiauthored
+0011974View commit details
+Copy full SHA for 0011974Browse repository at this point
+feat: support shadow dom (#647)Show description for 30d7ef4
+rxliuliauthored
+30d7ef4View commit details
+Copy full SHA for 30d7ef4Browse repository at this point
+Commits on May 30, 2025
+v2.0.4
+emilkowalskicommitted
+0270127View commit details
+Copy full SHA for 0270127Browse repository at this point
+fix: react to custom toast height changes (#646)
+emilkowalskiauthored
+cc9817fView commit details
+Copy full SHA for cc9817fBrowse repository at this point
+Ensure on dismiss callback fires properly (#645)
+emilkowalskiauthored
+3390bfeView commit details
+Copy full SHA for 3390bfeBrowse repository at this point
+Remove lift interaction (#644)
+emilkowalskiauthored
+a40b6f0View commit details
+Copy full SHA for a40b6f0Browse repository at this point
+Commits on Apr 1, 2025
+v2.0.3
+emilkowalskicommitted
+7967502View commit details
+Copy full SHA for 7967502Browse repository at this point
+Inherit color for description when rich colors is true (#615)
+emilkowalskiauthored
+2fcaff7View commit details
+Copy full SHA for 2fcaff7Browse repository at this point
+chore: Don't show toast buffers when not expanded.
+emilkowalskiauthored
+d0541a2View commit details
+Copy full SHA for d0541a2Browse repository at this point
+Commits on Mar 27, 2025
+v2.0.2
+emilkowalskicommitted
+45daacdView commit details
+Copy full SHA for 45daacdBrowse repository at this point
+Commits on Mar 26, 2025
+Allow to hide icons by passing null (#610)
+emilkowalskiauthored
+728e87cView commit details
+Copy full SHA for 728e87cBrowse repository at this point
+Fix toast.dismiss without an id (#609)
+emilkowalskiauthored
+0ae333bView commit details
+Copy full SHA for 0ae333bBrowse repository at this point
+Commits on Mar 2, 2025
+fix: isExtendedResult. Check if promiseData is an object and not a valid react element (#595)
+diegotraidauthored
+4a7afacView commit details
+Copy full SHA for 4a7afacBrowse repository at this point
+Commits on Feb 20, 2025
+v2.0.1
+emilkowalskicommitted
+aefc120View commit details
+Copy full SHA for aefc120Browse repository at this point
+PreviousNext
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+You can’t perform that action at this time.

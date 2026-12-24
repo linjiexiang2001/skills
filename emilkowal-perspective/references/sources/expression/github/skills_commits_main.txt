@@ -1,0 +1,289 @@
+Commits · emilkowalski/skills · GitHub
+Skip to content
+Navigation Menu
+Sign in
+Products
+Platform
+GitHubRepository hosting, code review, and collaboration
+CopilotAI coding agent for tasks, projects, and automated work
+Build & Ship
+ActionsCI/CD and automation
+Code QualityQuality analysis, fixes, and enforcement
+CodespacesCloud development environments
+Secure
+Code SecurityVulnerability detection and remediation
+Secret ProtectionSecret scanning and leak prevention
+All Features
+Developers
+Learn
+Documentation
+Training
+Certifications
+Build
+Build with Copilot
+Customize Copilot
+Integrations
+Explore
+Trending repos
+GitHub Sponsors
+Developer articles
+Changelog
+ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+Businesses
+By Stage
+Enterprises
+Small and medium teams
+Startups
+Nonprofits
+By Industry
+Healthcare
+Financial services
+Manufacturing
+Government
+See all industries
+Evaluate GitHub
+Why GitHub
+Customer Stories
+Business insights
+Trust Center
+Add-ons
+GitHub Advanced SecurityEnterprise-grade code security
+Copilot for businessEnterprise-grade AI features
+Premium SupportEnterprise-grade 24/7 support
+Resources
+Learn & Connect
+Documentation
+Resource center
+Blog
+Events & webinars
+Community Forum
+Customer Stories
+Integrations
+Support
+Customer support
+Training
+GitHub Status
+Company
+About
+Partners
+Changelog
+GitHub Universe
+GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+Pricing
+Search/
+Sign inSign up
+Appearance settings
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+{{ message }}
+emilkowalski
+skills
+Repository navigation
+Code
+Issues5 (5)
+Pull requestsOnly collaborators can create PRs
+Actions
+Projects
+Security and quality
+Insights
+More items
+Commits
+Branch selector
+main
+User selector
+All users
+DatepickerAll time
+Commit history
+Commits on Dec 2, 2026
+Fix Snyk findings in fix-layout-shiftShow description for f2a50de
+emilkowalskiand
+claudecommitted
+f2a50deView commit details
+Copy full SHA for f2a50deBrowse repository at this point
+Add /fix-layout-shift skill (#58)Show description for cbf2854
+emilkowalskiand
+claudeauthored
+cbf2854View commit details
+Copy full SHA for cbf2854Browse repository at this point
+Commits on Nov 29, 2026
+Package skills as a Claude Code plugin (#56)Show description for cdc447a
+emilkowalskiand
+claudeauthored
+cdc447aView commit details
+Copy full SHA for cdc447aBrowse repository at this point
+Recommend Base UI's Drawer for drawers and bottom sheets (#55)Show description for 3fea8f7
+emilkowalskiand
+claudeauthored
+3fea8f7View commit details
+Copy full SHA for 3fea8f7Browse repository at this point
+Commits on Nov 15, 2026
+Add /ask-emil skill to find the right skill for your situation (#52)Show description for 64eb3de
+emilkowalskiand
+claudeauthored
+64eb3deView commit details
+Copy full SHA for 64eb3deBrowse repository at this point
+Commits on Nov 13, 2026
+Fix wrong APIs and cross-skill contradictions in the skills (#51)Show description for 0f2e23b
+emilkowalskiand
+claudeauthored
+0f2e23bView commit details
+Copy full SHA for 0f2e23bBrowse repository at this point
+Point the newsletter link at aiforui.dev/newsletter (#50)Show description for f8ff3b0
+emilkowalskiand
+claudeauthored
+f8ff3b0View commit details
+Copy full SHA for f8ff3b0Browse repository at this point
+Commits on Nov 12, 2026
+Add /learn-taste skill (#48)Show description for f7ce8c0
+emilkowalskiand
+claudeauthored
+f7ce8c0View commit details
+Copy full SHA for f7ce8c0Browse repository at this point
+Commits on Nov 11, 2026
+Update README.md
+emilkowalskiauthored
+4061b67View commit details
+Copy full SHA for 4061b67Browse repository at this point
+Link each skill in the README to its page (#47)Show description for d4ecf1a
+emilkowalskiand
+claudeauthored
+d4ecf1aView commit details
+Copy full SHA for d4ecf1aBrowse repository at this point
+Commits on Nov 9, 2026
+Update README.md
+emilkowalskiauthored
+715c180View commit details
+Copy full SHA for 715c180Browse repository at this point
+Remove dead skill references from /gestures (#45)Show description for 7cdf994
+emilkowalskiand
+claudeauthored
+7cdf994View commit details
+Copy full SHA for 7cdf994Browse repository at this point
+Commits on Nov 8, 2026
+Add /gestures skill (#42)Show description for 5206a95
+emilkowalskiand
+claudeauthored
+5206a95View commit details
+Copy full SHA for 5206a95Browse repository at this point
+Commits on Nov 4, 2026
+add /choreograph skill
+emilkowalskicommitted
+c8a7962View commit details
+Copy full SHA for c8a7962Browse repository at this point
+Commits on Nov 2, 2026
+Update Motion hardware acceleration guidance for motion 14.2 (#40)Show description for f1090be
+3 peopleauthored
+f1090beView commit details
+Copy full SHA for f1090beBrowse repository at this point
+Commits on Oct 28, 2026
+add remove-animations skill
+emilkowalskicommitted
+a81dbcaView commit details
+Copy full SHA for a81dbcaBrowse repository at this point
+Commits on Oct 11, 2026
+update readme
+emilkowalskicommitted
+2d22863View commit details
+Copy full SHA for 2d22863Browse repository at this point
+Add /animation-performance skill
+emilkowalskicommitted
+6465079View commit details
+Copy full SHA for 6465079Browse repository at this point
+Commits on Oct 2, 2026
+Add break ui skill
+emilkowalskicommitted
+e8a175dView commit details
+Copy full SHA for e8a175dBrowse repository at this point
+Commits on Sep 23, 2026
+Update README.md
+emilkowalskiauthored
+d16ebe6View commit details
+Copy full SHA for d16ebe6Browse repository at this point
+Update README.md
+emilkowalskiauthored
+9a5852aView commit details
+Copy full SHA for 9a5852aBrowse repository at this point
+Commits on Sep 15, 2026
+Remove course mention
+emilkowalskicommitted
+85e8e23View commit details
+Copy full SHA for 85e8e23Browse repository at this point
+Add /mobile-native skill
+emilkowalskicommitted
+0b85d4bView commit details
+Copy full SHA for 0b85d4bBrowse repository at this point
+Commits on Aug 21, 2026
+Update README.md
+emilkowalskiauthored
+d23d7f8View commit details
+Copy full SHA for d23d7f8Browse repository at this point
+Add /write-swift skill (#27)Show description for 8e1ec02
+emilkowalskiand
+claudeauthored
+8e1ec02View commit details
+Copy full SHA for 8e1ec02Browse repository at this point
+Commits on Aug 18, 2026
+Add expo skill (#25)Show description for e879241
+emilkowalskiand
+claudeauthored
+e879241View commit details
+Copy full SHA for e879241Browse repository at this point
+Commits on Aug 10, 2026
+Update README.md
+emilkowalskiauthored
+78761e1View commit details
+Copy full SHA for 78761e1Browse repository at this point
+Add /ask-sonner skill
+emilkowalskicommitted
+e48aeeaView commit details
+Copy full SHA for e48aeeaBrowse repository at this point
+Commits on Aug 9, 2026
+chore: add `.gitattributes` for linguist detection (#10)Show description for 9075d17
+cr2007authored
+9075d17View commit details
+Copy full SHA for 9075d17Browse repository at this point
+Commits on Aug 5, 2026
+Add /animate skill
+emilkowalskicommitted
+de33dbeView commit details
+Copy full SHA for de33dbeBrowse repository at this point
+Commits on Aug 2, 2026
+Update README.md
+emilkowalskiauthored
+da80201View commit details
+Copy full SHA for da80201Browse repository at this point
+Commits on Jul 27, 2026
+Add /prototype skill
+emilkowalskicommitted
+70744e3View commit details
+Copy full SHA for 70744e3Browse repository at this point
+Commits on Jul 23, 2026
+Update README.md
+emilkowalskiauthored
+e695d13View commit details
+Copy full SHA for e695d13Browse repository at this point
+Commits on Jul 21, 2026
+Update library links
+emilkowalskicommitted
+f6f79caView commit details
+Copy full SHA for f6f79caBrowse repository at this point
+Add /pick-ui-library skill
+emilkowalskicommitted
+049c92eView commit details
+Copy full SHA for 049c92eBrowse repository at this point
+PreviousNext
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
+You can’t perform that action at this time.

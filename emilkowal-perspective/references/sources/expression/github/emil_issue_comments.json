@@ -1,0 +1,734 @@
+[
+  {
+    "url": "https://github.com/emilkowalski/sonner/issues/168",
+    "repo": "sonner",
+    "issue": "168",
+    "title": "toast does not work in useEffect or useLayoutEffect  · Issue #168 · emilkowalski/sonner · GitHub",
+    "comments": [
+      {
+        "createdAt": "2023-10-05T16:09:20Z",
+        "body": "> I have a multi step registration form , each step has its own page, i have a context to store data for each step and share it. for a better user experience i want to make sure in each step the context has a validate data from previous setp if NOT i shoud send user back to previous step and alert him for not having complete or valid data.\r\n> \r\n> this is a snapshot of the code i have\r\n> \r\n> btw it works when i put it inside a setTimeout\r\n> \r\n> ![toast](https://user-images.githubusercontent.com/100439355/272859094-10f8d978-a776-45f0-bdd5-c880686fc2ad.png)\r\n\r\nWorks fine for me, can you provide a codesandbox demo?"
+      },
+      {
+        "createdAt": "2023-10-06T17:17:53Z",
+        "body": "> This is a codesandbox demo i hope i properly set it up,\r\n> \r\n> https://codesandbox.io/p/github/X-Vneer/mabet-partners-sonner-test/main?import=true&layout=%257B%2522sidebarPanel%2522%253A%2522EXPLORER%2522%252C%2522rootPanelGroup%2522%253A%257B%2522direction%2522%253A%2522horizontal%2522%252C%2522contentType%2522%253A%2522UNKNOWN%2522%252C%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522id%2522%253A%2522ROOT_LAYOUT%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522UNKNOWN%2522%252C%2522direction%2522%253A%2522vertical%2522%252C%2522id%2522%253A%2522clnedt1jh00073n6hlhjy3amc%2522%252C%2522sizes%2522%253A%255B70%252C30%255D%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522EDITOR%2522%252C%2522direction%2522%253A%2522horizontal%2522%252C%2522id%2522%253A%2522EDITOR%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522EDITOR%2522%252C%2522id%2522%253A%2522clnedt1jh00033n6hy9yhee8v%2522%257D%255D%252C%2522sizes%2522%253A%255B100%255D%257D%252C%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522SHELLS%2522%252C%2522direction%2522%253A%2522horizontal%2522%252C%2522id%2522%253A%2522SHELLS%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522SHELLS%2522%252C%2522id%2522%253A%2522clnedt1jh00053n6hc69zdmoz%2522%257D%255D%252C%2522sizes%2522%253A%255B100%255D%257D%255D%257D%252C%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522DEVTOOLS%2522%252C%2522direction%2522%253A%2522vertical%2522%252C%2522id%2522%253A%2522DEVTOOLS%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522DEVTOOLS%2522%252C%2522id%2522%253A%2522clnedt1jh00063n6hqhh3uifw%2522%257D%255D%252C%2522sizes%2522%253A%255B100%255D%257D%255D%252C%2522sizes%2522%253A%255B60%252C40%255D%257D%252C%2522tabbedPanels%2522%253A%257B%2522clnedt1jh00033n6hy9yhee8v%2522%253A%257B%2522id%2522%253A%2522clnedt1jh00033n6hy9yhee8v%2522%252C%2522activeTabId%2522%253A%2522clnedu5kh00c43n6hkk4edqj9%2522%252C%2522tabs%2522%253A%255B%257B%2522id%2522%253A%2522clnedt1jh00023n6hfj54megt%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522type%2522%253A%2522FILE%2522%252C%2522filepath%2522%253A%2522%252FREADME.md%2522%257D%252C%257B%2522type%2522%253A%2522FILE%2522%252C%2522filepath%2522%253A%2522%252F.codesandbox%252Ftasks.json%2522%252C%2522id%2522%253A%2522clnedu5kh00c43n6hkk4edqj9%2522%252C%2522mode%2522%253A%2522permanent%2522%257D%255D%257D%252C%2522clnedt1jh00063n6hqhh3uifw%2522%253A%257B%2522id%2522%253A%2522clnedt1jh00063n6hqhh3uifw%2522%252C%2522activeTabId%2522%253A%2522clnedui7g00dq3n6hekeku87d%2522%252C%2522tabs%2522%253A%255B%257B%2522type%2522%253A%2522TASK_PORT%2522%252C%2522taskId%2522%253A%2522dev%2522%252C%2522port%2522%253A3000%252C%2522id%2522%253A%2522clnedttzf009g3n6hbtlshgw6%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522path%2522%253A%2522%252F%2522%257D%252C%257B%2522type%2522%253A%2522UNASSIGNED_PORT%2522%252C%2522port%2522%253A3001%252C%2522id%2522%253A%2522clnedui7g00dq3n6hekeku87d%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522path%2522%253A%2522%252Fsignup%252Fregister%2522%257D%255D%257D%252C%2522clnedt1jh00053n6hc69zdmoz%2522%253A%257B%2522id%2522%253A%2522clnedt1jh00053n6hc69zdmoz%2522%252C%2522activeTabId%2522%253A%2522clnedt1jh00043n6hl8916xsk%2522%252C%2522tabs%2522%253A%255B%257B%2522id%2522%253A%2522clnedt1jh00043n6hl8916xsk%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522type%2522%253A%2522TERMINAL%2522%252C%2522shellId%2522%253A%2522clnedt4xw001me6ghboq9fg9c%2522%257D%252C%257B%2522type%2522%253A%2522TASK_LOG%2522%252C%2522taskId%2522%253A%2522dev%2522%252C%2522id%2522%253A%2522clnedtrn1007x3n6hh0cf5gwm%2522%252C%2522mode%2522%253A%2522permanent%2522%257D%255D%257D%257D%252C%2522showDevtools%2522%253Atrue%252C%2522showShells%2522%253Atrue%252C%2522showSidebar%2522%253Atrue%252C%2522sidebarPanelSize%2522%253A15%257D\r\n> \r\n> you should go to **/signup/register**\r\n\r\nThis demo is broken."
+      },
+      {
+        "createdAt": "2023-10-08T03:06:48Z",
+        "body": "What are the steps to reproduce? This codesandbox looks like an app, I don't know what to do in order to reproduce the issue you described."
+      },
+      {
+        "createdAt": "2023-10-06T17:17:53Z",
+        "body": "> This is a codesandbox demo i hope i properly set it up,\r\n> \r\n> https://codesandbox.io/p/github/X-Vneer/mabet-partners-sonner-test/main?import=true&layout=%257B%2522sidebarPanel%2522%253A%2522EXPLORER%2522%252C%2522rootPanelGroup%2522%253A%257B%2522direction%2522%253A%2522horizontal%2522%252C%2522contentType%2522%253A%2522UNKNOWN%2522%252C%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522id%2522%253A%2522ROOT_LAYOUT%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522UNKNOWN%2522%252C%2522direction%2522%253A%2522vertical%2522%252C%2522id%2522%253A%2522clnedt1jh00073n6hlhjy3amc%2522%252C%2522sizes%2522%253A%255B70%252C30%255D%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522EDITOR%2522%252C%2522direction%2522%253A%2522horizontal%2522%252C%2522id%2522%253A%2522EDITOR%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522EDITOR%2522%252C%2522id%2522%253A%2522clnedt1jh00033n6hy9yhee8v%2522%257D%255D%252C%2522sizes%2522%253A%255B100%255D%257D%252C%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522SHELLS%2522%252C%2522direction%2522%253A%2522horizontal%2522%252C%2522id%2522%253A%2522SHELLS%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522SHELLS%2522%252C%2522id%2522%253A%2522clnedt1jh00053n6hc69zdmoz%2522%257D%255D%252C%2522sizes%2522%253A%255B100%255D%257D%255D%257D%252C%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522DEVTOOLS%2522%252C%2522direction%2522%253A%2522vertical%2522%252C%2522id%2522%253A%2522DEVTOOLS%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522DEVTOOLS%2522%252C%2522id%2522%253A%2522clnedt1jh00063n6hqhh3uifw%2522%257D%255D%252C%2522sizes%2522%253A%255B100%255D%257D%255D%252C%2522sizes%2522%253A%255B60%252C40%255D%257D%252C%2522tabbedPanels%2522%253A%257B%2522clnedt1jh00033n6hy9yhee8v%2522%253A%257B%2522id%2522%253A%2522clnedt1jh00033n6hy9yhee8v%2522%252C%2522activeTabId%2522%253A%2522clnedu5kh00c43n6hkk4edqj9%2522%252C%2522tabs%2522%253A%255B%257B%2522id%2522%253A%2522clnedt1jh00023n6hfj54megt%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522type%2522%253A%2522FILE%2522%252C%2522filepath%2522%253A%2522%252FREADME.md%2522%257D%252C%257B%2522type%2522%253A%2522FILE%2522%252C%2522filepath%2522%253A%2522%252F.codesandbox%252Ftasks.json%2522%252C%2522id%2522%253A%2522clnedu5kh00c43n6hkk4edqj9%2522%252C%2522mode%2522%253A%2522permanent%2522%257D%255D%257D%252C%2522clnedt1jh00063n6hqhh3uifw%2522%253A%257B%2522id%2522%253A%2522clnedt1jh00063n6hqhh3uifw%2522%252C%2522activeTabId%2522%253A%2522clnedui7g00dq3n6hekeku87d%2522%252C%2522tabs%2522%253A%255B%257B%2522type%2522%253A%2522TASK_PORT%2522%252C%2522taskId%2522%253A%2522dev%2522%252C%2522port%2522%253A3000%252C%2522id%2522%253A%2522clnedttzf009g3n6hbtlshgw6%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522path%2522%253A%2522%252F%2522%257D%252C%257B%2522type%2522%253A%2522UNASSIGNED_PORT%2522%252C%2522port%2522%253A3001%252C%2522id%2522%253A%2522clnedui7g00dq3n6hekeku87d%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522path%2522%253A%2522%252Fsignup%252Fregister%2522%257D%255D%257D%252C%2522clnedt1jh00053n6hc69zdmoz%2522%253A%257B%2522id%2522%253A%2522clnedt1jh00053n6hc69zdmoz%2522%252C%2522activeTabId%2522%253A%2522clnedt1jh00043n6hl8916xsk%2522%252C%2522tabs%2522%253A%255B%257B%2522id%2522%253A%2522clnedt1jh00043n6hl8916xsk%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522type%2522%253A%2522TERMINAL%2522%252C%2522shellId%2522%253A%2522clnedt4xw001me6ghboq9fg9c%2522%257D%252C%257B%2522type%2522%253A%2522TASK_LOG%2522%252C%2522taskId%2522%253A%2522dev%2522%252C%2522id%2522%253A%2522clnedtrn1007x3n6hh0cf5gwm%2522%252C%2522mode%2522%253A%2522permanent%2522%257D%255D%257D%257D%252C%2522showDevtools%2522%253Atrue%252C%2522showShells%2522%253Atrue%252C%2522showSidebar%2522%253Atrue%252C%2522sidebarPanelSize%2522%253A15%257D\r\n> \r\n> you should go to **/signup/register**\r\n\r\nThis demo is broken."
+      },
+      {
+        "createdAt": "2023-10-08T03:06:48Z",
+        "body": "What are the steps to reproduce? This codesandbox looks like an app, I don't know what to do in order to reproduce the issue you described."
+      },
+      {
+        "createdAt": "2023-10-31T02:59:13Z",
+        "body": "@viczaca This is the solution, please use this in case you are expieriencing this problem. I don't think we can do anything about it on the library level atm."
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/sonner/issues/222",
+    "repo": "sonner",
+    "issue": "222",
+    "title": "Feature request : Support multiple Toasters with specifying target toaster per toast · Issue #222 · emilkowalski/sonner · GitHub",
+    "comments": [
+      {
+        "createdAt": "2023-11-10T00:59:58Z",
+        "body": "> Similar to [#132](https://github.com/emilkowalski/sonner/issues/132), but for multi-Toaster support rather than individual toast position.\r\n> \r\n> In my use case, I have a global `Toaster` for most app level notifications. But, I would also like to support a separate notification set just for another key component. For example, notifications for the page vs notifications for a drawing canvas. Would this potentially be a feature?\r\n\r\nCan you clarify why you need a separate one? "
+      },
+      {
+        "createdAt": "2023-11-10T01:01:44Z",
+        "body": "> This is a must-have feature if you want toasts rendered above the top layer with `<dialog />` element. Without it, `sonner` is not worth considering.\r\n\r\nI don't understand your point, can you clarify?"
+      },
+      {
+        "createdAt": "2025-08-02T19:51:57Z",
+        "body": "This has been added thanks to @taroj1205.\n\nSee the docs of it here - https://sonner.emilkowal.ski/toaster#multiple-toasters"
+      },
+      {
+        "createdAt": "2023-11-10T00:59:58Z",
+        "body": "> Similar to [#132](https://github.com/emilkowalski/sonner/issues/132), but for multi-Toaster support rather than individual toast position.\r\n> \r\n> In my use case, I have a global `Toaster` for most app level notifications. But, I would also like to support a separate notification set just for another key component. For example, notifications for the page vs notifications for a drawing canvas. Would this potentially be a feature?\r\n\r\nCan you clarify why you need a separate one? "
+      },
+      {
+        "createdAt": "2023-11-10T01:01:44Z",
+        "body": "> This is a must-have feature if you want toasts rendered above the top layer with `<dialog />` element. Without it, `sonner` is not worth considering.\r\n\r\nI don't understand your point, can you clarify?"
+      },
+      {
+        "createdAt": "2025-08-02T19:51:57Z",
+        "body": "This has been added thanks to @taroj1205.\n\nSee the docs of it here - https://sonner.emilkowal.ski/toaster#multiple-toasters"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/sonner/issues/231",
+    "repo": "sonner",
+    "issue": "231",
+    "title": "Getting module not found error on versions after 0.7.4  · Issue #231 · emilkowalski/sonner · GitHub",
+    "comments": [
+      {
+        "createdAt": "2023-11-20T20:23:55Z",
+        "body": "Can you provide a demo with a reproduction?"
+      },
+      {
+        "createdAt": "2025-02-12T00:34:43Z",
+        "body": "Can someone provide a demo with reproduction please?"
+      },
+      {
+        "createdAt": "2023-11-20T20:23:55Z",
+        "body": "Can you provide a demo with a reproduction?"
+      },
+      {
+        "createdAt": "2025-02-12T00:34:43Z",
+        "body": "Can someone provide a demo with reproduction please?"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/sonner/issues/242",
+    "repo": "sonner",
+    "issue": "242",
+    "title": "Default classNames are not working for other variants · Issue #242 · emilkowalski/sonner · GitHub",
+    "comments": [
+      {
+        "createdAt": "2023-11-30T16:11:05Z",
+        "body": "That's expected, if you want differrent styling for different toast types you can use it like this:\r\n```\r\n<Toaster\r\n  toastOptions={{\r\n    unstyled: true,\r\n    classNames: {\r\n      error: 'bg-red-400',\r\n      success: 'text-green-400',\r\n      warning: 'text-yellow-400',\r\n      info: 'bg-blue-400',\r\n    },\r\n  }}\r\n/>\r\n```"
+      },
+      {
+        "createdAt": "2023-11-30T18:24:07Z",
+        "body": "Again, that's expected. Everything you apply to `toast` is also applied to all toast types."
+      },
+      {
+        "createdAt": "2023-12-02T16:59:56Z",
+        "body": "@imopbuilder Of course, go for it! "
+      },
+      {
+        "createdAt": "2024-02-03T11:41:22Z",
+        "body": "This is fixed in #324. You can now style with the default key, those styles will be overidden by any type specific ones. "
+      },
+      {
+        "createdAt": "2023-11-30T16:11:05Z",
+        "body": "That's expected, if you want differrent styling for different toast types you can use it like this:\r\n```\r\n<Toaster\r\n  toastOptions={{\r\n    unstyled: true,\r\n    classNames: {\r\n      error: 'bg-red-400',\r\n      success: 'text-green-400',\r\n      warning: 'text-yellow-400',\r\n      info: 'bg-blue-400',\r\n    },\r\n  }}\r\n/>\r\n```"
+      },
+      {
+        "createdAt": "2023-11-30T18:24:07Z",
+        "body": "Again, that's expected. Everything you apply to `toast` is also applied to all toast types."
+      },
+      {
+        "createdAt": "2023-12-02T16:59:56Z",
+        "body": "@imopbuilder Of course, go for it! "
+      },
+      {
+        "createdAt": "2024-02-03T11:41:22Z",
+        "body": "This is fixed in #324. You can now style with the default key, those styles will be overidden by any type specific ones. "
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/sonner/issues/306",
+    "repo": "sonner",
+    "issue": "306",
+    "title": "BUG: Invalid WAI-ARIA setup preventing screen readers from announcing new toasts · Issue #306 · emilkowalski/sonner · GitHub",
+    "comments": [
+      {
+        "createdAt": "2024-01-20T15:27:15Z",
+        "body": "Let's use the second solution. Whhat errors did you run into locally? You should be good with `pnpm i` and then `pnpm dev:website`"
+      },
+      {
+        "createdAt": "2024-01-24T14:12:54Z",
+        "body": "@mmalomo Is correct, please use `pnpm`"
+      },
+      {
+        "createdAt": "2024-03-16T21:41:57Z",
+        "body": "Thank you @tricinel "
+      },
+      {
+        "createdAt": "2024-01-20T15:27:15Z",
+        "body": "Let's use the second solution. Whhat errors did you run into locally? You should be good with `pnpm i` and then `pnpm dev:website`"
+      },
+      {
+        "createdAt": "2024-01-24T14:12:54Z",
+        "body": "@mmalomo Is correct, please use `pnpm`"
+      },
+      {
+        "createdAt": "2024-03-16T21:41:57Z",
+        "body": "Thank you @tricinel "
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/sonner/issues/329",
+    "repo": "sonner",
+    "issue": "329",
+    "title": "Bad backdrop filter · Issue #329 · emilkowalski/sonner · GitHub",
+    "comments": [
+      {
+        "createdAt": "2024-02-15T10:45:40Z",
+        "body": "I don't follow, are the toasts blurry for you? There is no css added from sonner that might cause it. Which OS and browser are you using?"
+      },
+      {
+        "createdAt": "2024-02-16T09:36:42Z",
+        "body": "Is this fixed in this preview link? https://sonner-git-fix-blurry-appearance-emilkowalski-s-team.vercel.app/"
+      },
+      {
+        "createdAt": "2024-02-17T08:53:29Z",
+        "body": "Can you try now? @Wollace-Buarque \r\nhttps://sonner-git-fix-blurry-appearance-emilkowalski-s-team.vercel.app/"
+      },
+      {
+        "createdAt": "2024-02-18T09:48:44Z",
+        "body": "Fixed in #336 "
+      },
+      {
+        "createdAt": "2024-02-15T10:45:40Z",
+        "body": "I don't follow, are the toasts blurry for you? There is no css added from sonner that might cause it. Which OS and browser are you using?"
+      },
+      {
+        "createdAt": "2024-02-16T09:36:42Z",
+        "body": "Is this fixed in this preview link? https://sonner-git-fix-blurry-appearance-emilkowalski-s-team.vercel.app/"
+      },
+      {
+        "createdAt": "2024-02-17T08:53:29Z",
+        "body": "Can you try now? @Wollace-Buarque \r\nhttps://sonner-git-fix-blurry-appearance-emilkowalski-s-team.vercel.app/"
+      },
+      {
+        "createdAt": "2024-02-18T09:48:44Z",
+        "body": "Fixed in #336 "
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/sonner/issues/361",
+    "repo": "sonner",
+    "issue": "361",
+    "title": "Shadow DOM support · Issue #361 · emilkowalski/sonner · GitHub",
+    "comments": [
+      {
+        "createdAt": "2025-03-26T08:05:11Z",
+        "body": "Wrote about the solution [here](https://sonner.emilkowal.ski/other#shadow-dom-support)."
+      },
+      {
+        "createdAt": "2025-05-30T20:04:48Z",
+        "body": "@rxliuli Sure, feel free to submit a PR."
+      },
+      {
+        "createdAt": "2025-03-26T08:05:11Z",
+        "body": "Wrote about the solution [here](https://sonner.emilkowal.ski/other#shadow-dom-support)."
+      },
+      {
+        "createdAt": "2025-05-30T20:04:48Z",
+        "body": "@rxliuli Sure, feel free to submit a PR."
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/sonner/issues/386",
+    "repo": "sonner",
+    "issue": "386",
+    "title": "Missing sonner styles in Remix + Vite application · Issue #386 · emilkowalski/sonner · GitHub",
+    "comments": [
+      {
+        "createdAt": "2024-11-02T15:41:22Z",
+        "body": "You can now import styles manually in case you are missing them. #446 "
+      },
+      {
+        "createdAt": "2024-11-02T15:41:22Z",
+        "body": "You can now import styles manually in case you are missing them. #446 "
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/sonner/issues/449",
+    "repo": "sonner",
+    "issue": "449",
+    "title": "Incompatibility with strict CSPs · Issue #449 · emilkowalski/sonner · GitHub",
+    "comments": [
+      {
+        "createdAt": "2025-02-12T00:33:57Z",
+        "body": "The solution here would be moving into a stylesheet instead of injecting the styles into the head, am I understanding it correctly?"
+      },
+      {
+        "createdAt": "2025-04-25T10:43:32Z",
+        "body": "We've looked into it with @huozhi, but decided not to support it. Requiring users to import the styles manually is bad DX and there doesn't seem to be a good solution that would support both.\n\nFeel free to fork this repo and import the styles manually instead of injecting them. Or use the solution that @arnemolland mentioned https://github.com/emilkowalski/sonner/issues/449#issuecomment-2166002302."
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/sonner/issues/5",
+    "repo": "sonner",
+    "issue": "5",
+    "title": "Customization via className prop doesn't work · Issue #5 · emilkowalski/sonner · GitHub",
+    "comments": [
+      {
+        "createdAt": "2023-02-24T10:09:58Z",
+        "body": "@jonasmerlin Are the classnames in the html and just overriden by library css or are they not there at all?"
+      },
+      {
+        "createdAt": "2023-02-28T08:17:17Z",
+        "body": "Could you create a codesandbox/github repo with an example please?"
+      },
+      {
+        "createdAt": "2023-03-01T08:03:13Z",
+        "body": "You'd need to use inline styling via the `style` prop or `!important` for the classes to override it.\r\nFurther customization will be possible in the future by rendering a fully custom toast.\r\n"
+      },
+      {
+        "createdAt": "2023-03-01T17:30:31Z",
+        "body": "> I think can be added `:where` pseudo-class to styles, as it has 0 specificity, so we don't need to rely on `!important` in classes to override styles a bit\r\n\r\nCould you elaborate? "
+      },
+      {
+        "createdAt": "2023-03-11T14:40:52Z",
+        "body": "You should try to use the `style` option as much as possible as that's the easiest way to override the default styling, classes need a higher specificity level which can be achieved with `!important` or just adding more selectors for example. \r\nThat's not ideal when you are using Sonner with tailwind for example, but in that case you probably want to customize the toast even more (lose the default styling) which the [headless](https://github.com/emilkowalski/sonner#headless) option allows."
+      },
+      {
+        "createdAt": "2023-02-24T10:09:58Z",
+        "body": "@jonasmerlin Are the classnames in the html and just overriden by library css or are they not there at all?"
+      },
+      {
+        "createdAt": "2023-02-28T08:17:17Z",
+        "body": "Could you create a codesandbox/github repo with an example please?"
+      },
+      {
+        "createdAt": "2023-03-01T08:03:13Z",
+        "body": "You'd need to use inline styling via the `style` prop or `!important` for the classes to override it.\r\nFurther customization will be possible in the future by rendering a fully custom toast.\r\n"
+      },
+      {
+        "createdAt": "2023-03-01T17:30:31Z",
+        "body": "> I think can be added `:where` pseudo-class to styles, as it has 0 specificity, so we don't need to rely on `!important` in classes to override styles a bit\r\n\r\nCould you elaborate? "
+      },
+      {
+        "createdAt": "2023-03-11T14:40:52Z",
+        "body": "You should try to use the `style` option as much as possible as that's the easiest way to override the default styling, classes need a higher specificity level which can be achieved with `!important` or just adding more selectors for example. \r\nThat's not ideal when you are using Sonner with tailwind for example, but in that case you probably want to customize the toast even more (lose the default styling) which the [headless](https://github.com/emilkowalski/sonner#headless) option allows."
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/sonner/issues/524",
+    "repo": "sonner",
+    "issue": "524",
+    "title": "Can't find variable: Xt (next js 13) · Issue #524 · emilkowalski/sonner · GitHub",
+    "comments": [
+      {
+        "createdAt": "2024-12-07T20:08:45Z",
+        "body": "Please provide a codesandbox demo with reproduction."
+      },
+      {
+        "createdAt": "2024-12-08T13:41:36Z",
+        "body": "Nice. Can you provide a demo of the deployment that errors on vercel?"
+      },
+      {
+        "createdAt": "2025-01-15T01:41:45Z",
+        "body": "Fixed in #538 "
+      },
+      {
+        "createdAt": "2024-12-07T20:08:45Z",
+        "body": "Please provide a codesandbox demo with reproduction."
+      },
+      {
+        "createdAt": "2024-12-08T13:41:36Z",
+        "body": "Nice. Can you provide a demo of the deployment that errors on vercel?"
+      },
+      {
+        "createdAt": "2025-01-15T01:41:45Z",
+        "body": "Fixed in #538 "
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/sonner/issues/603",
+    "repo": "sonner",
+    "issue": "603",
+    "title": "Does not work in monorepo · Issue #603 · emilkowalski/sonner · GitHub",
+    "comments": [
+      {
+        "createdAt": "2025-03-12T19:16:18Z",
+        "body": "Version mismatch potentially? Please provide a code sandbox demo with reproduction."
+      },
+      {
+        "createdAt": "2025-04-01T05:52:31Z",
+        "body": "This works as intended. You initialized Sonner in `super`, but are importing a `toast` function in `fasto/ui`, they don't know about each other. You need to either render `<Toaster />` in `fasto/ui` instead of `super` or pass a `toast` function like you are doing right now."
+      },
+      {
+        "createdAt": "2025-03-12T19:16:18Z",
+        "body": "Version mismatch potentially? Please provide a code sandbox demo with reproduction."
+      },
+      {
+        "createdAt": "2025-04-01T05:52:31Z",
+        "body": "This works as intended. You initialized Sonner in `super`, but are importing a `toast` function in `fasto/ui`, they don't know about each other. You need to either render `<Toaster />` in `fasto/ui` instead of `super` or pass a `toast` function like you are doing right now."
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/vaul/issues/128",
+    "repo": "vaul",
+    "issue": "128",
+    "title": "Input looses focus · Issue #128 · emilkowalski/vaul · GitHub",
+    "comments": [
+      {
+        "createdAt": "2023-10-01T20:17:47Z",
+        "body": "Please provide a codesandbox with reproduction "
+      },
+      {
+        "createdAt": "2023-10-03T22:53:12Z",
+        "body": "So what exactly should I be seeing here? Works fine for me, you can record a video as well."
+      },
+      {
+        "createdAt": "2024-01-19T15:27:26Z",
+        "body": "I can’t reproduce in the codesandbox demo above. What browser and device are you on? "
+      },
+      {
+        "createdAt": "2024-01-19T15:27:26Z",
+        "body": "I can’t reproduce in the codesandbox demo above. What browser and device are you on? "
+      },
+      {
+        "createdAt": "2024-01-31T07:15:35Z",
+        "body": "This has been fixed in #244."
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/vaul/issues/152",
+    "repo": "vaul",
+    "issue": "152",
+    "title": "Opening a drawer scrolls to the top again · Issue #152 · emilkowalski/vaul · GitHub",
+    "comments": [
+      {
+        "createdAt": "2023-11-06T17:21:55Z",
+        "body": "I can't reproduce this on Safari iOS 17. Can you provide reproduction instructions and which device you are using?"
+      },
+      {
+        "createdAt": "2024-01-03T18:45:38Z",
+        "body": "Can someone create a codesandbox demo that shows this problem and include your browser and device? It's hard to reproduce these issues consistently for me so I'd appreciate a demo, thank you! "
+      },
+      {
+        "createdAt": "2024-01-04T09:23:51Z",
+        "body": "@yoannakr Thank you, I will try to fix it somewhere this week once I have some time."
+      },
+      {
+        "createdAt": "2024-01-21T18:33:56Z",
+        "body": "This has been fixed in #219, I updated the package on npm so you guys can update and get it working right away. Have a nice Sunday! "
+      },
+      {
+        "createdAt": "2024-01-04T09:23:51Z",
+        "body": "@yoannakr Thank you, I will try to fix it somewhere this week once I have some time."
+      },
+      {
+        "createdAt": "2024-01-21T18:33:56Z",
+        "body": "This has been fixed in #219, I updated the package on npm so you guys can update and get it working right away. Have a nice Sunday! "
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/vaul/issues/161",
+    "repo": "vaul",
+    "issue": "161",
+    "title": "Drawer still dimissible with snappoints · Issue #161 · emilkowalski/vaul · GitHub",
+    "comments": [
+      {
+        "createdAt": "2023-11-10T01:06:40Z",
+        "body": "This has been fixed in #166 "
+      },
+      {
+        "createdAt": "2023-11-11T23:59:28Z",
+        "body": "Please provide a codesandbox demo in that case, I'm unable to reproduce."
+      },
+      {
+        "createdAt": "2023-11-21T18:44:18Z",
+        "body": "What's the problem with [this one](https://codesandbox.io/p/github/hypeproxy/vaul-dismissible-snappoints-issue/master?layout=%257B%2522sidebarPanel%2522%253A%2522EXPLORER%2522%252C%2522rootPanelGroup%2522%253A%257B%2522direction%2522%253A%2522horizontal%2522%252C%2522contentType%2522%253A%2522UNKNOWN%2522%252C%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522id%2522%253A%2522ROOT_LAYOUT%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522UNKNOWN%2522%252C%2522direction%2522%253A%2522vertical%2522%252C%2522id%2522%253A%2522clp8ol7fx00083b6hkkxfjq4o%2522%252C%2522sizes%2522%253A%255B70%252C30%255D%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522EDITOR%2522%252C%2522direction%2522%253A%2522horizontal%2522%252C%2522id%2522%253A%2522EDITOR%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522EDITOR%2522%252C%2522id%2522%253A%2522clp8ol7fw00033b6hhnhrp2pg%2522%257D%255D%257D%252C%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522SHELLS%2522%252C%2522direction%2522%253A%2522horizontal%2522%252C%2522id%2522%253A%2522SHELLS%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522SHELLS%2522%252C%2522id%2522%253A%2522clp8ol7fx00053b6h4v6zl4zg%2522%257D%255D%252C%2522sizes%2522%253A%255B100%255D%257D%255D%257D%252C%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522DEVTOOLS%2522%252C%2522direction%2522%253A%2522vertical%2522%252C%2522id%2522%253A%2522DEVTOOLS%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522DEVTOOLS%2522%252C%2522id%2522%253A%2522clp8ol7fx00073b6hgqmcxt1w%2522%257D%255D%252C%2522sizes%2522%253A%255B100%255D%257D%255D%252C%2522sizes%2522%253A%255B50%252C50%255D%257D%252C%2522tabbedPanels%2522%253A%257B%2522clp8ol7fw00033b6hhnhrp2pg%2522%253A%257B%2522id%2522%253A%2522clp8ol7fw00033b6hhnhrp2pg%2522%252C%2522tabs%2522%253A%255B%255D%257D%252C%2522clp8ol7fx00073b6hgqmcxt1w%2522%253A%257B%2522tabs%2522%253A%255B%257B%2522id%2522%253A%2522clp8ol7fx00063b6hod04qcdm%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522type%2522%253A%2522TASK_PORT%2522%252C%2522taskId%2522%253A%2522dev%2522%252C%2522port%2522%253A3000%252C%2522path%2522%253A%2522%252F%2522%257D%255D%252C%2522id%2522%253A%2522clp8ol7fx00073b6hgqmcxt1w%2522%252C%2522activeTabId%2522%253A%2522clp8ol7fx00063b6hod04qcdm%2522%257D%252C%2522clp8ol7fx00053b6h4v6zl4zg%2522%253A%257B%2522tabs%2522%253A%255B%257B%2522id%2522%253A%2522clp8ol7fx00043b6hap43pv5a%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522type%2522%253A%2522TASK_LOG%2522%252C%2522taskId%2522%253A%2522dev%2522%257D%255D%252C%2522id%2522%253A%2522clp8ol7fx00053b6h4v6zl4zg%2522%252C%2522activeTabId%2522%253A%2522clp8ol7fx00043b6hap43pv5a%2522%257D%257D%252C%2522showDevtools%2522%253Atrue%252C%2522showShells%2522%253Atrue%252C%2522showSidebar%2522%253Atrue%252C%2522sidebarPanelSize%2522%253A15%257D)? Your code was incorrect, I edited a bunch of lines."
+      },
+      {
+        "createdAt": "2023-11-21T19:24:05Z",
+        "body": "@IsaiahHarris Here you go mate - [example](https://codesandbox.io/p/devbox/drawer-snap-points-forked-8rs2zk?file=%2Fapp%2Fmy-drawer.tsx%3A12%2C17&layout=%257B%2522sidebarPanel%2522%253A%2522EXPLORER%2522%252C%2522rootPanelGroup%2522%253A%257B%2522direction%2522%253A%2522horizontal%2522%252C%2522contentType%2522%253A%2522UNKNOWN%2522%252C%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522id%2522%253A%2522ROOT_LAYOUT%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522UNKNOWN%2522%252C%2522direction%2522%253A%2522vertical%2522%252C%2522id%2522%253A%2522clnb09z4a00093b6faal0dvqs%2522%252C%2522sizes%2522%253A%255B70%252C30%255D%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522EDITOR%2522%252C%2522direction%2522%253A%2522horizontal%2522%252C%2522id%2522%253A%2522EDITOR%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522EDITOR%2522%252C%2522id%2522%253A%2522clnb09z4a00043b6fahmmv1go%2522%257D%255D%252C%2522sizes%2522%253A%255B100%255D%257D%252C%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522SHELLS%2522%252C%2522direction%2522%253A%2522horizontal%2522%252C%2522id%2522%253A%2522SHELLS%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522SHELLS%2522%252C%2522id%2522%253A%2522clnb09z4a00063b6fzir493ee%2522%257D%255D%252C%2522sizes%2522%253A%255B100%255D%257D%255D%257D%252C%257B%2522type%2522%253A%2522PANEL_GROUP%2522%252C%2522contentType%2522%253A%2522DEVTOOLS%2522%252C%2522direction%2522%253A%2522vertical%2522%252C%2522id%2522%253A%2522DEVTOOLS%2522%252C%2522panels%2522%253A%255B%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522DEVTOOLS%2522%252C%2522id%2522%253A%2522clnb09z4a00083b6fp71udpgx%2522%257D%252C%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522DEVTOOLS%2522%252C%2522id%2522%253A%2522clp8q28ye00733b6ifrctbifg%2522%257D%252C%257B%2522type%2522%253A%2522PANEL%2522%252C%2522contentType%2522%253A%2522DEVTOOLS%2522%252C%2522id%2522%253A%2522clp8q29jl00a53b6if26l2x8h%2522%257D%255D%252C%2522sizes%2522%253A%255B33.333333333333336%252C33.333333333333336%252C33.333333333333336%255D%257D%255D%252C%2522sizes%2522%253A%255B50%252C50%255D%257D%252C%2522tabbedPanels%2522%253A%257B%2522clnb09z4a00043b6fahmmv1go%2522%253A%257B%2522tabs%2522%253A%255B%257B%2522id%2522%253A%2522clnb09z4a00033b6fys2ugfub%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522type%2522%253A%2522FILE%2522%252C%2522filepath%2522%253A%2522%252Fapp%252Fmy-drawer.tsx%2522%252C%2522state%2522%253A%2522IDLE%2522%252C%2522initialSelections%2522%253A%255B%257B%2522startLineNumber%2522%253A12%252C%2522startColumn%2522%253A17%252C%2522endLineNumber%2522%253A12%252C%2522endColumn%2522%253A17%257D%255D%257D%255D%252C%2522id%2522%253A%2522clnb09z4a00043b6fahmmv1go%2522%252C%2522activeTabId%2522%253A%2522clnb09z4a00033b6fys2ugfub%2522%257D%252C%2522clnb09z4a00083b6fp71udpgx%2522%253A%257B%2522tabs%2522%253A%255B%257B%2522id%2522%253A%2522clnb09z4a00073b6fa7dd34c3%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522type%2522%253A%2522TASK_PORT%2522%252C%2522taskId%2522%253A%2522dev%2522%252C%2522port%2522%253A3000%252C%2522path%2522%253A%2522%252F%2522%257D%255D%252C%2522id%2522%253A%2522clnb09z4a00083b6fp71udpgx%2522%252C%2522activeTabId%2522%253A%2522clnb09z4a00073b6fa7dd34c3%2522%257D%252C%2522clnb09z4a00063b6fzir493ee%2522%253A%257B%2522id%2522%253A%2522clnb09z4a00063b6fzir493ee%2522%252C%2522tabs%2522%253A%255B%257B%2522id%2522%253A%2522clnb09z4a00053b6fjv6ujb1m%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522type%2522%253A%2522TASK_LOG%2522%252C%2522taskId%2522%253A%2522dev%2522%257D%255D%252C%2522activeTabId%2522%253A%2522clnb09z4a00053b6fjv6ujb1m%2522%257D%252C%2522clp8q28ye00733b6ifrctbifg%2522%253A%257B%2522tabs%2522%253A%255B%257B%2522id%2522%253A%2522clp8q26xn00703b6is44gcgry%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522type%2522%253A%2522TASK_PORT%2522%252C%2522taskId%2522%253A%2522dev%2522%252C%2522port%2522%253A3000%252C%2522path%2522%253A%2522%252F%2522%257D%255D%252C%2522id%2522%253A%2522clp8q28ye00733b6ifrctbifg%2522%252C%2522activeTabId%2522%253A%2522clp8q26xn00703b6is44gcgry%2522%257D%252C%2522clp8q29jl00a53b6if26l2x8h%2522%253A%257B%2522tabs%2522%253A%255B%257B%2522id%2522%253A%2522clp8q29dr00a03b6iaot4zb96%2522%252C%2522mode%2522%253A%2522permanent%2522%252C%2522type%2522%253A%2522TASK_PORT%2522%252C%2522taskId%2522%253A%2522dev%2522%252C%2522port%2522%253A3000%252C%2522path%2522%253A%2522%252F%2522%257D%255D%252C%2522id%2522%253A%2522clp8q29jl00a53b6if26l2x8h%2522%252C%2522activeTabId%2522%253A%2522clp8q29dr00a03b6iaot4zb96%2522%257D%257D%252C%2522showDevtools%2522%253Atrue%252C%2522showShells%2522%253Atrue%252C%2522showSidebar%2522%253Atrue%252C%2522sidebarPanelSize%2522%253A15%257D)"
+      },
+      {
+        "createdAt": "2023-11-21T23:06:36Z",
+        "body": "> @emilkowalski is there a communication issue I am missing?\r\n> \r\n> The issue is the drawer with snapPoints, and dismissible={false}, will still close.\r\n> \r\n> The expected behavior is that the drawer should not close.\r\n> \r\n> Currently there is no known way to have a drawer that stays on the page and is non dismissible that has snapPoints.\r\n> \r\n> Please let me know if you need any more information about the issue if I can clear up any confusion.\r\n> \r\n> cc: @imclint21 @xih\r\n\r\nNo communication issues, I just can’t reproduce it, it doesn’t close for me 🤔 This is interesting, I’ll look into it as soon as I have some spare time. It’ll be most likely this weekend as I’m pretty busy. Sorry about that! "
+      },
+      {
+        "createdAt": "2023-12-17T01:58:20Z",
+        "body": "@IsaiahHarris This is released now! "
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/vaul/issues/164",
+    "repo": "vaul",
+    "issue": "164",
+    "title": "Setting dismissable=false and modal=false still triggers the component to close · Issue #164 · emilkowalski/vaul · GitHub",
+    "comments": [
+      {
+        "createdAt": "2023-11-09T17:45:02Z",
+        "body": "Controlled state issue has been fixed in #166.\r\n\r\n"
+      },
+      {
+        "createdAt": "2023-11-09T17:47:27Z",
+        "body": "> Here is the behavior that I am seeing https://github.com/emilkowalski/vaul/assets/8076886/fb058903-fa8a-49b8-bc4b-739369be16eb\r\n> \r\n> BEST CASE: what i want to happen is:\r\n> \r\n> 1. click on two dots successfully in a row, causes the bottom sheet to stay open\r\n> \r\n> MID CASE:\r\n> \r\n> 1. if i click on two dots in a row, it closes and reopens for each dot\r\n> \r\n> CURRENT CASE:\r\n> \r\n> 1. if I click on two dots in a row. The first one opens, then the sheet doesn't open again.\r\n> \r\n> ```\r\n> <Drawer.Root dismissible={false} open={open} modal={false}>\r\n>    <Drawer.Portal>\r\n>       ...\r\n>    </Drawer.Portal>\r\n> </Drawer.Root>\r\n> ```\r\n> \r\n> How I\"m calling the Bottomsheet:\r\n> \r\n> ```\r\n> <NonDismissBottomSheet\r\n>           open={!!selectedPointData}\r\n>           setOpen={() => {\r\n>             setSelectedIndex(null);\r\n>           }}\r\n>         />\r\n> ```\r\n\r\nWith the setup you provided the drawer doesn't close for me upon interacting with the background. Can you provide a codesandbox demo of this issue? "
+      },
+      {
+        "createdAt": "2023-11-10T00:57:01Z",
+        "body": "@xih Ok yea, I can confirm that this does work as expected after fixing #166. I'll release a new version in the next hour."
+      },
+      {
+        "createdAt": "2023-11-09T17:45:02Z",
+        "body": "Controlled state issue has been fixed in #166.\r\n\r\n"
+      },
+      {
+        "createdAt": "2023-11-09T17:47:27Z",
+        "body": "> Here is the behavior that I am seeing https://github.com/emilkowalski/vaul/assets/8076886/fb058903-fa8a-49b8-bc4b-739369be16eb\r\n> \r\n> BEST CASE: what i want to happen is:\r\n> \r\n> 1. click on two dots successfully in a row, causes the bottom sheet to stay open\r\n> \r\n> MID CASE:\r\n> \r\n> 1. if i click on two dots in a row, it closes and reopens for each dot\r\n> \r\n> CURRENT CASE:\r\n> \r\n> 1. if I click on two dots in a row. The first one opens, then the sheet doesn't open again.\r\n> \r\n> ```\r\n> <Drawer.Root dismissible={false} open={open} modal={false}>\r\n>    <Drawer.Portal>\r\n>       ...\r\n>    </Drawer.Portal>\r\n> </Drawer.Root>\r\n> ```\r\n> \r\n> How I\"m calling the Bottomsheet:\r\n> \r\n> ```\r\n> <NonDismissBottomSheet\r\n>           open={!!selectedPointData}\r\n>           setOpen={() => {\r\n>             setSelectedIndex(null);\r\n>           }}\r\n>         />\r\n> ```\r\n\r\nWith the setup you provided the drawer doesn't close for me upon interacting with the background. Can you provide a codesandbox demo of this issue? "
+      },
+      {
+        "createdAt": "2023-11-10T00:57:01Z",
+        "body": "@xih Ok yea, I can confirm that this does work as expected after fixing #166. I'll release a new version in the next hour."
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/vaul/issues/294",
+    "repo": "vaul",
+    "issue": "294",
+    "title": "Mobile Input - Causes whitespace + keyboard is blocking view · Issue #294 · emilkowalski/vaul · GitHub",
+    "comments": [
+      {
+        "createdAt": "2024-03-16T21:47:39Z",
+        "body": "Can you provide a demo with reproduction?"
+      },
+      {
+        "createdAt": "2024-04-06T16:07:44Z",
+        "body": "If you are experiencing this issue, please ensure that you have [this](https://codesandbox.io/p/devbox/drawer-with-scale-forked-73f8jw?file=%2Fapp%2Fmy-drawer.tsx) html structure. Padding and overflow should be applied to the div right below `Drawer.Content`. This is the optimal structure. If you ever notice that something else is not working as expected, please ensure that your structure matches the examples.\r\n\r\nIt's difficult to ensure that Vaul would work with any structure. The keyboard problem on mobile devices is hard to solve due to many differences between devices. "
+      },
+      {
+        "createdAt": "2024-09-24T05:01:27Z",
+        "body": "Should be fixed in #441, I'll release a new version later today. I've also adjusted the `repositionInputs` prop to disable the `visualViewport` logic as well when this prop is set to `false`."
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/vaul/issues/318",
+    "repo": "vaul",
+    "issue": "318",
+    "title": "Page jumps to top when opening the drawer  · Issue #318 · emilkowalski/vaul · GitHub",
+    "comments": [
+      {
+        "createdAt": "2024-05-07T10:29:54Z",
+        "body": "> Couldn't create reproducible sandbox\r\n\r\nThis proves that this is a tough issue to fix. I'd love to fix it, but without a consistent reproduction I could only guess as to what is causing the problem. Removing `window.scrollTo(0, 0)` might help potentially, but it'll break other stuff."
+      },
+      {
+        "createdAt": "2024-05-07T10:29:54Z",
+        "body": "> Couldn't create reproducible sandbox\r\n\r\nThis proves that this is a tough issue to fix. I'd love to fix it, but without a consistent reproduction I could only guess as to what is causing the problem. Removing `window.scrollTo(0, 0)` might help potentially, but it'll break other stuff."
+      },
+      {
+        "createdAt": "2024-09-07T10:56:25Z",
+        "body": "Scrolling issue should be fixed in #406.\r\n\r\n`useLayoutEffect` hydration errors are fixed in #367 "
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/vaul/issues/346",
+    "repo": "vaul",
+    "issue": "346",
+    "title": "Text in drawer can't be selected · Issue #346 · emilkowalski/vaul · GitHub",
+    "comments": [
+      {
+        "createdAt": "2024-09-13T18:10:33Z",
+        "body": "Fixed in #408 "
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/vaul/issues/422",
+    "repo": "vaul",
+    "issue": "422",
+    "title": "Update from v0.9.1 to v0.9.3 CSS bug · Issue #422 · emilkowalski/vaul · GitHub",
+    "comments": [
+      {
+        "createdAt": "2024-09-16T13:34:57Z",
+        "body": "I'm unable to reproduce both of the bugs. Can you record a video and post it here so I can see exactly what you are doing in order to repro it?"
+      },
+      {
+        "createdAt": "2024-09-16T15:43:36Z",
+        "body": "Can you provide a demo with reproduction? The exact props you are using etc. \r\n\r\nThe black background won't be added unless you have `shouldScaleBackground` to create an iOS-like effect. \r\n\r\nThis codesandbox runs on 0.9.3, it's the default setup. https://codesandbox.io/p/devbox/drawer-with-scale-forked-nx2glp\r\n\r\nAre you able to reproduce it there?"
+      },
+      {
+        "createdAt": "2024-09-16T18:02:07Z",
+        "body": "@maiconcarraro Thank you so much for this reproductions and explanations.\r\n\r\nI changed `vaul-drawer-wrapper` to `data-vaul-drawer-wrapper` in version `0.9.3`, so people that updated are probably still using the old attribute. I made it backwards compatible in this PR #412, will make sure to release a new version later today and close this issue when it's released.\r\n\r\nOnce again thanks @maiconcarraro for this great explanation."
+      },
+      {
+        "createdAt": "2024-09-16T18:11:01Z",
+        "body": "I agree that this is a configuration issue. Consequences of this misconfiguration where avoided before, because we returned early if there was no wrapper even if `shouldScaleBackground` was true. [This](https://github.com/emilkowalski/vaul/pull/426) PR brings back the early return. @maiconcarraro Does this PR make sense to you? Want to double-check before I merge."
+      },
+      {
+        "createdAt": "2024-09-17T10:50:57Z",
+        "body": "> of failing to remove the modifier on drawer\r\n\r\nWhat `useEffect`? I'd say change the data attribute and see if the problem persists. "
+      },
+      {
+        "createdAt": "2024-09-18T12:34:39Z",
+        "body": "@vartdalen Again, please provide a codesandbox demo with reproduction. I don't know what your exact setup is and this is critical for me to debug it. "
+      },
+      {
+        "createdAt": "2024-09-18T14:30:42Z",
+        "body": "I've updated Vaul's version to 0.9.4 where you can keep `vaul-drawer-wrapper` instead of changing it to `data-vaul-drawer-wrapper`. This was what caused the issue on 0.9.3. Waiting on a repro demo for pointer events before closing this one."
+      },
+      {
+        "createdAt": "2024-10-02T11:55:55Z",
+        "body": "> 2024-09-26_10-05-13-2.mp4 \r\n> @emilkowalski\r\n\r\nThis is on purpose. It is now using CSS animations instead of CSS transitions and pointer events none are set on the body until the drawer fully closes, that's how Radix's Dialog work. \r\n\r\n"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/vaul/issues/432",
+    "repo": "vaul",
+    "issue": "432",
+    "title": "0.9.4 Does not fully respect noBodyStyles & modal={false} · Issue #432 · emilkowalski/vaul · GitHub",
+    "comments": [
+      {
+        "createdAt": "2024-09-18T19:59:53Z",
+        "body": "I'm unable to reproduce. Please provide a demo with reproduction."
+      },
+      {
+        "createdAt": "2024-09-19T14:23:21Z",
+        "body": "I might be missing something, but I'm able to interact with the background in the demo you provided and `body` doesn't have `pointer-events: none` for me 🤔 \r\nhttps://github.com/user-attachments/assets/8723e010-2fc6-43ef-a273-84d25e92284b\r\n\r\n"
+      },
+      {
+        "createdAt": "2024-09-25T16:47:53Z",
+        "body": "Thanks for a clear repro demo @Eldrac. This should be fixed in #449. I tested it locally and everything worked fine.\r\n\r\nNot closing this issue until I release a new version later today and you guys confirm that it's working as expected."
+      },
+      {
+        "createdAt": "2024-09-25T22:00:27Z",
+        "body": "I've just released a new version, could you verify whether it works?"
+      },
+      {
+        "createdAt": "2024-09-25T16:47:53Z",
+        "body": "Thanks for a clear repro demo @Eldrac. This should be fixed in #449. I tested it locally and everything worked fine.\r\n\r\nNot closing this issue until I release a new version later today and you guys confirm that it's working as expected."
+      },
+      {
+        "createdAt": "2024-09-25T22:00:27Z",
+        "body": "I've just released a new version, could you verify whether it works?"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/vaul/issues/448",
+    "repo": "vaul",
+    "issue": "448",
+    "title": "Feature Request: Drawer should be able to confine itself within the immediate parent html element · Issue #448 · emilkowalski/vaul · GitHub",
+    "comments": [
+      {
+        "createdAt": "2024-09-25T15:41:39Z",
+        "body": "You can use the `container` prop for it! It's not well documented, but just passing a ref into `Drawer.Root` should be enough! :) \r\n\r\nDocumentation will come soon."
+      },
+      {
+        "createdAt": "2024-10-02T11:56:31Z",
+        "body": "Can you provide a demo of what you tried?"
+      },
+      {
+        "createdAt": "2024-09-25T15:41:39Z",
+        "body": "You can use the `container` prop for it! It's not well documented, but just passing a ref into `Drawer.Root` should be enough! :) \r\n\r\nDocumentation will come soon."
+      },
+      {
+        "createdAt": "2024-10-02T11:56:31Z",
+        "body": "Can you provide a demo of what you tried?"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/vaul/issues/457",
+    "repo": "vaul",
+    "issue": "457",
+    "title": "Nested drawer doesn't fire onOpenChange callback · Issue #457 · emilkowalski/vaul · GitHub",
+    "comments": [
+      {
+        "createdAt": "2024-12-13T00:31:11Z",
+        "body": "Fixed in #516 "
+      },
+      {
+        "createdAt": "2024-12-13T00:31:11Z",
+        "body": "Fixed in #516 "
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/vaul/issues/55",
+    "repo": "vaul",
+    "issue": "55",
+    "title": "Opening a drawer scrolls to the top · Issue #55 · emilkowalski/vaul · GitHub",
+    "comments": [
+      {
+        "createdAt": "2023-08-19T09:15:29Z",
+        "body": "@jackvane Which version of Vaul are you using? This should be fixed in the latest one."
+      },
+      {
+        "createdAt": "2023-08-19T09:35:40Z",
+        "body": "@jackvane Could you make a demo with a reproduction on codesandbox?"
+      },
+      {
+        "createdAt": "2023-08-19T09:36:58Z",
+        "body": "Also, which browser and OS are you using?\r\n"
+      },
+      {
+        "createdAt": "2023-08-19T11:32:00Z",
+        "body": "There is nothing in the code that could be causing this issue. Are you sure this isn't something in your code? If that's not the case, please provide a reproducible example on codesandbox, as I can't reproduce this behavior myself."
+      },
+      {
+        "createdAt": "2023-08-19T13:00:51Z",
+        "body": "I fixed a related bug in #57, please re-open an issue with a reproduction if it persists. Thanks for reporting. "
+      },
+      {
+        "createdAt": "2023-08-31T07:57:03Z",
+        "body": "@jackvane Just seeing it now, let me know if you find out what the problem is."
+      },
+      {
+        "createdAt": "2023-09-12T20:17:20Z",
+        "body": "Can you show me how your body and html styles look like @raimondlume?"
+      },
+      {
+        "createdAt": "2023-09-13T09:59:55Z",
+        "body": "Is it fixed on this preview url for you? https://vaul-git-fix-position-fixed-with-height-100-emilkowalski-s-team.vercel.app/"
+      },
+      {
+        "createdAt": "2023-08-19T11:32:00Z",
+        "body": "There is nothing in the code that could be causing this issue. Are you sure this isn't something in your code? If that's not the case, please provide a reproducible example on codesandbox, as I can't reproduce this behavior myself."
+      },
+      {
+        "createdAt": "2023-08-19T13:00:51Z",
+        "body": "I fixed a related bug in #57, please re-open an issue with a reproduction if it persists. Thanks for reporting. "
+      },
+      {
+        "createdAt": "2023-08-31T07:57:03Z",
+        "body": "@jackvane Just seeing it now, let me know if you find out what the problem is."
+      },
+      {
+        "createdAt": "2023-09-12T20:17:20Z",
+        "body": "Can you show me how your body and html styles look like @raimondlume?"
+      },
+      {
+        "createdAt": "2023-09-13T09:59:55Z",
+        "body": "Is it fixed on this preview url for you? https://vaul-git-fix-position-fixed-with-height-100-emilkowalski-s-team.vercel.app/"
+      },
+      {
+        "createdAt": "2023-09-13T13:12:30Z",
+        "body": "Forgot to update body styles, can you try now? @raimondlume "
+      },
+      {
+        "createdAt": "2023-09-13T16:50:19Z",
+        "body": "Fixed in #98"
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/emilkowalski/vaul/issues/630",
+    "repo": "vaul",
+    "issue": "630",
+    "title": "Vaul's future · Issue #630 · emilkowalski/vaul · GitHub",
+    "comments": [
+      {
+        "createdAt": "2025-12-23T23:46:39Z",
+        "body": "@zechdc Could you email me e@emilkowal.ski if you are still open to this?"
+      },
+      {
+        "createdAt": "2025-12-23T23:46:39Z",
+        "body": "@zechdc Could you email me e@emilkowal.ski if you are still open to this?"
+      }
+    ]
+  }
+]

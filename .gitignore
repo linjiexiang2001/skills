@@ -2,6 +2,11 @@
 .olem-data/
 **/.olem-data/
 node_modules/
+__pycache__/
+*.pyc
+
+# Local skill sync markers
+.*-library
 
 # OS / editor files
 .DS_Store
