@@ -46,12 +46,12 @@
 - 合并 A/B 结果（去重、标出检测器误报，不简单拼接）。
 - 每条发现独立编号 `F1..`，带 `P0–P3`、启发式/维度、位置、现象与可执行改法；未实机项标 `manual`。
 - 按五级权威阶梯做红线校验与优先级标注：`L1 用户指令与存量零丢失 > L2 DESIGN.md/Token > L3 无障碍/IME/5 态/动效底线 > L4 产品意图与 IA > L5 视觉美学与手感`。
-- **圆桌边界**：在 `ux-strategy-gate` 多 Skill 圆桌中，`impeccable` 作为独立席位只提交以「我认为」开头的诊断与 1 票表决；实质方案定稿/改动均按 [multi-skill-roundtable.md](multi-skill-roundtable.md) 由全体入席 Skill 逐席投票（严格多数）决定，不单方仲裁或定稿。
+- 触发正式圆桌时，impeccable 作为独立席位提供证据，按[协议](multi-skill-roundtable.md)逐席投票。普通专项按实际范围和命令要求开展。
 - 标出 `[需用户确认]` 边界：存量功能删减、云端契约/后端筛选、未点名页面、新增依赖/付费、帮助入口等。
-- 报告结构：Provenance 首行、Design Health Score（Nielsen 10 `/40` 或 Audit 5 维 `/20`，N/A 重算分母）、Design Specificity/Integrity Verdict、What's Working、Priority Issues（3–5 条 P0–P3）、Persona Red Flags、All Findings 表、Run Notes；交互运行 ≥3 条 Priority Issue 时在报告末尾用结构化问题询问优先级/范围，或写 `Questions skipped: <原因>`。
+- 报告结构：Provenance 首行、Design Health Score（Nielsen 10 `/40` 或 Audit 5 维 `/20`，N/A 重算分母）、Design Specificity/Integrity Verdict、What's Working、Priority Issues（3–5 条 P0–P3）、Persona Red Flags、All Findings 表、Run Notes；仅在优先级或范围有实质歧义时澄清。
 
 ### S4 阶段 0：规范与语义基线（授权落地时）
-- 按 `document` 规范落 `DESIGN.md`（已有文件先展示并让用户确认 refresh/overwrite/merge；token frontmatter + 8 节正文或项目等价结构），跑项目既有校验（如 `check_design_md.py`）。
+- 规范建设在授权范围内时，按 `document` 维护 `DESIGN.md`（现有规范优先复用，刷新或覆盖前核实具体授权；token frontmatter + 8 节正文或项目等价结构），跑项目既有校验（如 `check_design_md.py`）。
 - 启用语义变量/Token，补齐全局 `prefers-reduced-motion` 与缺失 `aria-label`；记录零回退基线。
 - 在 `DESIGN.md` 登记样板页、用户取舍、不要做与待迁移清单。
 
@@ -77,10 +77,10 @@
 | **Native**（ios/android/adaptive） | A-only 设计评审；技术审计走 `audit.native.md` | 模拟器/真机截图、源码核对 | 不对 native 跑 `detect`（空结果会误导为 clean）；按 impeccable 约定不写 degraded 横幅 |
 | **非 Web 容器**（如微信小程序） | A-only + 源码/静态审计 + 模拟器实拍 + 运行时探针 | 微信开发者工具 MCP、项目静态门禁/单测、前后对比拼图 | `detect`/`live`/`generate` 不适用；Run Notes 显式写明未运行原因 |
 
-## 五、与 B1–B4 的衔接
+## 五、与 B1–B4、B6 的衔接
 
-- **B1** 回答「值不值得做」；**B2** 回答「砍什么 / 背面死角」；**B3** 回答「冲突怎么兼得」；**B4** 回答「工程硬门槛」；**B5** 回答「现状几分 / 差在哪 / 如何系统整改与验收」。
-- B5 直接继承 B1–B4 的契约与五级权威阶梯；产出的整改包可再交下游 `oil-ui-pro` / `oil-motion-effect` / `web-design-guidelines` 执行与终检。
+- **B1** 回答「值不值得做」；**B2** 回答「砍什么 / 背面死角」；**B3** 回答「冲突怎么兼得」；**B4** 回答「工程硬门槛」；**B5** 回答「现状几分 / 差在哪 / 如何系统整改与验收」；**B6**（[kubai-design-craft-review.md](kubai-design-craft-review.md)，枯白方法）回答「质感与手感具体怎么用物理因果、材质分层、最弱分隔和意图时序参数改到位」。
+- B5 直接继承 B1–B4 的契约与五级权威阶梯；在 S2 专项或 S5 精修阶段若涉及「去 AI 味 / 材质按压 / 圆角与光学 / 浮层选型 / 悬停与加载时序 / 拥挤布局」，可叠加读取 B6 参考作为精修参数依据，并始终优先服从 L1–L3 与宿主 `DESIGN.md`；产出的整改包可再交下游 `oil-ui-pro` / `oil-motion-effect` / `web-design-guidelines` 执行与终检。
 
 ## 六、禁止项
 

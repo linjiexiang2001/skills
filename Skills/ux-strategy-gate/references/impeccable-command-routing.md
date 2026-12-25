@@ -2,7 +2,7 @@
 
 > 本文件是 `ux-strategy-gate` 的路由索引，不复制 Impeccable 命令正文。执行前动态探测已安装真源，按需读取 `SKILL.md` 与命中的 `reference/<command>.md`；真源顺序遵循 `impeccable-workflow.md`。未安装或工具不可验证时明确降级，不假称调用，也不下载二进制或修改其安装目录。
 >
-> **圆桌约束**：本路由在 `ux-strategy-gate` 多 Skill 圆桌会议内生效。显式命令优先于意图推断，但不得绕过圆桌：实质方案定稿/改动仍须由全体入席 Skill 逐席投票（严格多数）决定（见 [multi-skill-roundtable.md](multi-skill-roundtable.md)）；单个 Skill 或命令不拥有单方定稿权。
+> 显式命令优先于意图推断。按主入口选择评审方式。触发正式圆桌时，实质动议按[协议](multi-skill-roundtable.md)逐席表决。
 
 ## 路由优先级
 

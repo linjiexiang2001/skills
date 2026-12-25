@@ -1,0 +1,6 @@
+✨ Toast 和 Notification 怎么选？——《999 个小技巧，让你 Vibe 的产品更有质感》016
+
+在网页端，尤其是给操作反馈时，我们常用 Toast 或 Notification 传递信息。两者的使用场景有什么区别？
+
+Toast 用于即时、直接的反馈：展示某个操作的结果，用户知道即可。… pic.twitter.com/k02AbgDvib— 枯白 Kubai (@Kubai087) November 12, 2026
+

@@ -1,0 +1,14 @@
+/notes/
+/notes/tokens/
+/notes/color/
+/notes/typography/
+/notes/icons/
+/notes/layout/
+/notes/components/
+/notes/information-architecture/
+/notes/wording/
+/notes/feedback/
+/notes/motion/
+/notes/agent-ergonomics/
+/notes/craft-checklist/
+/notes/resources/

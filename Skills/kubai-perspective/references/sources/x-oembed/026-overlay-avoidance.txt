@@ -1,0 +1,6 @@
+999 Design Tips · 026 让浮层学会避让
+
+这一期提到的内容，是 AI 生成界面时非常容易忽略的细节。附带一个 Prompt，可基于这套规则帮你快速排查与优化浮层定位，直接抄 ⬇️
+
+对于… pic.twitter.com/9w5Jk1iLre— 枯白 Kubai (@Kubai087) November 29, 2026
+

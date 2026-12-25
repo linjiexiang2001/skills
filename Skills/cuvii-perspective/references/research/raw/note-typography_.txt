@@ -1,0 +1,619 @@
+URL: https://cuvii.dev/notes/typography/
+
+Skip to content
+Hello
+Tokens
+Color
+Typography
+Icons
+Layout
+Components
+IA
+Wording
+Feedback
+Motion
+With agents
+Checklist
+Resources
+English
+Typography
+
+In 2006, 
+Oliver Reichenstein wrote Web Design is 95% Typography for iA.
+
+Twenty years later, AI can draw an illustration, animate it, or render a 3D scene right in the browser. In most apps, text still carries the bulk of the information.
+
+You can take in some of it without reading. Zoom out on an article until you can’t read a word of it. You can still pick out the headings and tell where one section ends and the next begins.
+
+INTERFACE NOTES · CHAPTER 01
+
+Typography and page structure
+
+Open a book in a language you can’t read. You can probably still find the start of a chapter, pick out a quotation, and tell where the author has added a footnote.
+
+The space around a heading
+
+A heading usually sits closer to the paragraph below it than to the one above. Reverse those two spaces and the heading starts to look like the last line of the previous paragraph.
+
+Try setting the heading in the same size and weight as the rest of the text. A little more space above the heading is often enough to tell you where the next section begins.
+
+1
+
+On the facing page of a book, a long quotation might be set in smaller type with wider margins. Even before you get to the first word, you can see where the quotation begins and ends. Take away the quotation marks and the change in margins still gives it away.
+
+An extra inch of margin on either side can tell you that the next few lines belong to a different speaker.
+
+The width of a column
+
+A map may need the full width of a two-page spread. The paragraphs that describe the route are easier to follow in a much narrower column. The same is true of a map on a website.
+
+As the lines get longer, it becomes easier to lose your place on the way back to the left margin. A little extra space between lines can help you find the right one.
+
+2
+
+A page in black and white
+
+Print a page in black ink and hold it at arm’s length. Squint until the letters blur. How many shades of gray can you see?
+
+A bold heading looks almost black.
+A long paragraph looks like a gray rectangle.
+Short lists leave more white paper showing.
+A wide gap marks the start of a new section.
+
+Try the same exercise with a newspaper or a menu. You can tell a lot about the page before you read a single word.
+
+1. Oliver Reichenstein, Web Design is 95% Typography, iA, 2006.
+
+2. Matthew Butterick, Practical Typography — Line Length & Spacing.
+
+3. W3C CSS Inline & Text Layout Working Drafts.
+
+3
+Visual hierarchy
+
+Typography is about getting information across and directing attention. When the hierarchy is clear, you can tell at a glance where to look and what to skip, before you’ve read a word.
+
+You build hierarchy with two levers: styling (size, weight, and color) and space (indentation, position, and spacing). Both serve structure first, aesthetics second.
+
+You don’t need to pull every lever at once. Pile too many text styles into one place and everything looks important, so nothing stands out.
+
+Sometimes you don’t need to touch the styling at all. Headings and body text can share the same size, weight, and color. Spacing and indentation alone are enough to set them apart.
+
+Spacing
+Weight
+Color
+Size
+Cycles
+
+Incoming reports start in Triage, and active work rolls over automatically when a cycle closes.
+
+Scope and cadence
+
+Keep each issue small enough to ship in one cycle; unscoped ideas stay in the backlog.
+
+22px
+Handoff checklist
+H4
+15px
+600
+6px
+
+Before a cycle wraps up, review three things
+600
+:
+Body
+15px
+450
+
+Move unfinished issues to the next cycle
+Assign remaining items in the triage queue
+Post a short update in the project overview
+
+Now 
+turn on
+ Weight, Color, and Size. The level-four heading Handoff checklist is the same size as body text (15px) and the same weight as review three things in the paragraph below.
+
+You can still tell it’s a heading. There’s 22px of space above it and just 6px below, so your eye groups it with the paragraph that follows.
+
+We tend to group things that are close together. That’s the principle of proximity.
+
+I leave less space within a group than between groups. In this settings panel, each description sits just 4px below its label, with 24px between settings. It’s clear which lines go together without a single divider.
+
+Grouped
+Uniform
+
+Auto-save drafts
+
+4px
+Keep a local copy of your drafts between visits.
+
+24px
+
+Desktop notifications
+
+4px
+Get notified when someone comments or mentions you.
+
+24px
+
+Compact sidebar
+
+4px
+Hide extra labels to make more room for the document.
+
+It’s December 2026, and I still get a divider after nearly every row when I ask an agent to build a UI. To avoid that particular bit of AI slop, I’ve banned dividers in my AGENTS.md and asked the agent to leave more space between groups.
+
+Spacing and rhythm
+
+When a line stretches across a wide screen, it’s easy to lose your place and read it twice. I set a maximum width for the column, say 640px for 16px text.
+
+How many letters will fit in that width? The font size alone won’t tell you, since a w takes up a lot more room than an i in most typefaces.
+
+In Practical Typography, 
+Matthew Butterick offers a handy rule of thumb. For comfortable reading, the lowercase alphabet should fit across the column two or three times. In 16px Inter, that works out to roughly 450px to 660px, or 45ch to 65ch in CSS.
+
+Narrow
+Comfortable
+Wide
+a–z
+a–z
+
+A newspaper page can be as wide as a desktop monitor, yet the articles run in narrow columns. Try reading this paragraph all the way across the page. By the time you reach the far edge, you may have to pause for a moment to find the start of the next line. Now read it again in a narrower column.
+
+Tailwind Typography sets the maximum width of its prose column to 65ch, the upper end of that range. The advantage of ch is that the maximum width scales with the type. Increase the font size from 16px to 20px and a full line still holds roughly the same number of characters.
+
+The farther your eyes have to travel back to the left margin, the easier it is to skip a line. As the column gets wider, I usually add a little more space between lines.
+
+You set that space with the line height. To see what it measures, look at the word paying. The a, i, and n sit on an invisible line called the baseline. In a paragraph set in a single font and size, line height is the distance from one baseline to the next.
+
+The p, y, and g each have a stroke that dips below the baseline. That part of the letter is called a descender. If a button uses overflow: hidden, too little line height can cut off the descenders.
+
+paying
+paying
+paying
+Clipped
+Unclipped
+
+The right line height also depends on the font size. With a fixed line height of 24px, the baselines stay the same distance apart as you increase the font size. The bigger the letters get, the less white space there is between lines.
+
+In CSS, a unitless line-height scales with the font size. The paragraph and headline below both use 1.5. To my eye, that’s comfortable for the paragraph but leaves the two lines of the headline too far apart.
+
+Uniform
+Size-tuned
+Small label
+11px
+Line height
+1.5×
+Tracking
+0em
+
+TYPOGRAPHY RELEASE NOTES
+
+Headline
+48px
+Line height
+1.5×
+Tracking
+0em
+
+Typography gives
+the page structure
+
+Body
+15px
+Line height
+1.5×
+Tracking
+0em
+
+At this size, a line height of 1.5 leaves enough space between the lines to make it easy to find the start of the next one.
+
+Switch to 
+Size-tuned
+ and the two lines move closer together. They also get a little shorter. I reduced the line height to 1.06 and tightened the tracking, or letter spacing.
+
+At large sizes, even a small gap between letters is easy to spot. I used letter-spacing: -0.03em for the headline. The small all-caps label looked a bit cramped, so I gave the letters more room with letter-spacing: 0.09em.
+
+S
+P
+A
+C
+E
+Tracking
+0.09
+em
+Reset
+
+Changing the tracking on SPACE affects all four gaps equally. Sometimes you only want to close up one of them.
+
+Compare AW and AY in AWAY. The left stroke of the W slopes all the way down to the baseline. The arms of the Y meet halfway down, leaving a patch of white space to the right of the second A.
+
+Try dragging left in the gap between the A and the Y. Adjusting the space between a particular pair of letters is called kerning.
+
+Kerning
+0.0
+px
+Reset
+
+Squint at a paragraph of black text on a white page and it looks like a patch of gray. Increase the tracking or the line height and that gray gets lighter, even though the color of the letters hasn’t changed. Typographers call the overall lightness or darkness of a block of text its typographic color.
+
+If I’m happy with the spacing and the paragraph still looks too dark, I’ll try a lighter weight. Sometimes 500 feels a touch too heavy and 400 a touch too light.
+
+With a variable font like Inter, you can pick a weight anywhere in between. The Linear preset below uses 450 for body text.
+
+Linear
+Issue description
+Inter Variable
+
+Halfway through a paragraph, you realize you’ve just read the same sentence twice. On a wide screen, it’s easy to lose your place as your eyes travel back to the start of the next line.
+
+Try narrowing the column a little, then give the lines more room. Notice how the whole paragraph looks a shade lighter, even though the letters are still the same color.
+
+Type settings
+Size
+15
+px
+Weight
+450
+Leading
+1.60
+Tracking
+-0.011
+em
+Measure
+640
+px
+Gap
+12
+px
+Paragraph typesetting
+
+English text usually wraps between words. Widen a column by a single pixel and a whole word can move up a line, closing a surprisingly large gap.
+
+The uneven right edge of a left-aligned paragraph is called the rag. A little variation in line length looks natural. What stands out is a deep notch where one line ends much earlier than its neighbors, or a staircase of successively shorter lines.
+
+The shape of the rag comes from how browsers break lines. They typically fill one line at a time, fitting in as many words as they can before moving on. With this greedy algorithm, the browser never goes back to reconsider a line it’s already set.
+
+Keep a copy of this folder on your
+device. Changes will sync
+automatically when you go online.
+
+Tap the card to move your and compare the line endings.
+
+Going back would help here. The second line has no room for automatically at the end, but it has plenty for your at the beginning. Move that one word down from the first line and the two lines come out nearly even.
+
+With justified text (text-align: justify), the extra space at the end of a line goes between the words. A line of four words has only three spaces to stretch. With a fifth word, the browser has less space to distribute across more gaps.
+
+Drag the edge
+242px
+Reset
+Left aligned
+
+Keep a copy of this folder on your device. Changes will sync automatically when you go online.
+
+Justified
+Line by line
+
+Keep a copy of this folder on your device. Changes will sync automatically when you go online.
+
+Justified
+Paragraph-wide
+
+Keep a copy of this folder on your device. Changes will sync automatically when you go online.
+
+Resize the column and compare the spaces between words in the two justified paragraphs.
+
+A browser that works line by line packs each line as full as it can. One more word on this line can mean one fewer on the next, and the gaps there have to stretch further. If the gaps between words on a justified line look unusually wide, check where the line above it breaks.
+
+In print, you can fine-tune the spacing line by line or insert a break by hand. That’s much harder on the web, where the same text has to fit many screen sizes.
+
+Often I just want two words to stay together, whichever line they end up on. With a nonbreaking space (&nbsp;) between them, both words move to the next line if there’s only room for one.
+
+Manual break
+<br>
+
+Keep a copy of this folder on
+your device.
+
+Nonbreaking space
+&nbsp;
+
+Keep a copy of this folder on your device.
+
+Nonbreaking spaces have to go in by hand, but the browser can fix some line breaks for you. Take a word left all by itself on the last line of a heading or paragraph, sometimes called a runt. With CSS text-wrap, the browser can adjust earlier line breaks as the column changes width.
+
+Drag the edge
+262px
+Reset
+Heading
+wrap
+
+A home for your favorite photos
+
+Heading
+balance
+
+A home for your favorite photos
+
+Body
+wrap
+
+You rarely notice the line breaks until a single short word sits on the last line by itself.
+
+Body
+pretty
+
+You rarely notice the line breaks until a single short word sits on the last line by itself.
+
+Resize the column and see which words share the last line with photos and itself.
+
+For headings, I usually set text-wrap: balance. When a heading runs to two lines, I like them to be roughly the same length.
+
+On a landing page, I care more about where the break falls. I try to keep phrases intact and give each sentence its own line, even if one is much shorter.
+
+Balanced lines
+
+It works on my machine, ship it.
+
+One sentence per line
+
+It works on my machine.
+Ship it.
+
+In a paragraph, a short last line looks perfectly natural. Using text-wrap: pretty can help keep the last word from ending up on a line of its own.
+
+Choosing a typeface
+
+A typeface can look beautiful on the foundry’s website and feel all wrong the first time you set a menu in it. A handful of words might fill the whole specimen page, with the layout and colors chosen to show off the letterforms.
+
+When I’m choosing a typeface for an app, I want to see an entire screen set in it. I look at how the letters fit together, how dark the paragraphs look, and how easily I can pick out the headings.
+
+Then I check the smallest labels in menus and tabs. Can I tell a capital I, a lowercase l, and the digit 1 apart? In some typefaces the r and n sit so close together that morning looks like moming.
+
+For code, keyboard shortcuts, and version numbers, a monospaced font makes it easy to line up characters in a column.
+
+Here are a few of my favorites. For UI work, Inter and Geist are both good places to start.
+
+Sans serif. Inter, Geist, Söhne, Allo, PP Neue Montreal, Suisse Int’l
+Serif. Halant, Lora, Newsreader, Tiempos Text, PP Editorial New, Season Mix, ABC Arizona Serif, Signifier
+Monospace. Berkeley Mono, Söhne Mono, Paper Mono, Operator Mono, MonoLisa
+Halant
++
+Inter
+
+How wide should a column be?
+
+It depends on the font and the size of the type.
+
+Lora
++
+Geist
+
+How wide should a column be?
+
+It depends on the font and the size of the type.
+
+Newsreader
++
+Allo
+
+How wide should a column be?
+
+It depends on the font and the size of the type.
+
+Inter
++
+Paper Mono
+
+Release 2.4.0
+
+font-family: "Paper Mono";
+font-size: 14px;
+line-height: 1.5;
+
+There’s a middle ground between monospaced and proportional type. The three fonts in the writing app 
+iA Writer differ mainly in how much space they give each letter.
+
+In Mono, i takes up exactly as much room as m. Duo gives m and w 50% more room. Quattro keeps those wider letters and halves the width of i and l.
+
+For longer pieces, I find Quattro much easier to read than Mono.
+
+Mono
+Duo
+Quattro
+m
+1½
+i
+1
+n
+1
+i
+1
+m
+1½
+a
+1
+l
+1
+ 
+ 
+w
+1½
+o
+1
+r
+1
+l
+1
+d
+1
+
+My mother still writes me a letter twice a month and mails it on her way to the library.
+
+Each letter in Mono is one unit wide. Watch what happens to m, w, i, and l as you switch fonts.
+Perceived size
+
+When you set font-size: 16px, what actually measures 16px?
+
+An invisible square.
+
+Type designers draw letters in relation to the em square. The font size is the length of one side of that square. How much of it a letter fills is up to the designer, and some strokes extend beyond it.
+
+16px
+Inter
+Halant
+LXGW WenKai
+
+How big text looks depends a lot on how much of that square the lowercase letters fill. The distance from the baseline to the top of a lowercase x is the x-height. Letters like a, e, and o are about that tall, too. They turn up so often in English that a small difference in x-height can change how big a whole paragraph looks.
+
+Inter
+Newsreader
+Baseline
+x-height
+55
+%
+Hexagon
+Hexagon
+Switch fonts to see how the height of the x in “Hexagon” changes.
+
+At 16px, Inter looks noticeably bigger than Halant. Its x-height is about 8.7px, compared with 7.3px for Halant. Switch to 
+Matched x-height
+ and all four lines look much closer in size, with Halant now set at 19.2px.
+
+16px
+Matched x-height
+x-height
+Baseline
+Inter
+16px
+x 8.7px
+The library opens at nine.
+Atkinson Hyperlegible Next
+16px
+x 7.9px
+The library opens at nine.
+Halant
+16px
+x 7.3px
+The library opens at nine.
+Newsreader
+16px
+x 7.1px
+The library opens at nine.
+Even at the same x-height, the four lines end in different places.
+
+Even at the same font size, one typeface can look larger and darker than another.
+
+I run into this with inline code. Next to 16px Inter, the wide letters of 16px Paper Mono look a little too big and heavy to me. I prefer the code at 14px.
+
+Set display: grid with gap: 16px on the container.
+
+code: 
+16
+px
+Smaller
+Adjust the code until it looks the same size as the 16px body text.
+Type scales
+
+The type scale in 
+Craft Agents, one of my favorite desktop apps, starts at 11px and goes up a pixel at a time to 16px. Those six sizes cover almost everything from keyboard shortcuts to the text of a reply. The only two larger sizes are 20px for headings in Settings and 30px for large serif titles.
+
+Fix flaky webhook retry test
+webhooks
+Why did the retry test time out on CI after the backoff change?
+3 steps completed
+Read
+webhook.test.ts
+Grep
+advanceTimersByTime
+Edit
+webhook.test.ts
++4
+−2
+
+The suite still waited on real timers after switching to exponential backoff, so the third retry exceeded the 5s limit on slower runners.
+
+Switched the test to fake timers and flushed pending promises between attempts. All 14 cases now finish in under 120ms.
+
+From filenames to the reply, each step up in size is just one pixel.
+
+In the conversation above, the tool calls are easy to skim at 13px with an 18px line height. The reply can run to several paragraphs, so it’s set at 15px with a 24px line height. That’s a difference of just two pixels in font size and six in line height.
+
+For comparison, the default 
+Tailwind CSS scale goes from 12px to 14px to 16px with a 16px root font size. Craft Agents fits five sizes into that same range.
+
+Linear does something similar. Its regular size is 15px, with 13px, 12px, and 11px below it. In Tailwind CSS, the only sizes under 15px are 14px and 12px.
+
+Dense interfaces like Craft Agents and Linear often need finer steps at the small end of the type scale.
+
+For my own work, I usually start with 11px, 13px, 14px, and 15px, then adjust the sizes and line heights once I have real text on the screen. Even with the same typeface, a little more or less space between the lines can change the feel of the whole app.
+
+Font loading
+
+You’re halfway through the first line of an article when the typeface changes. The browser has just switched from a fallback font to the web font it was downloading. That brief glimpse of the fallback is called a flash of unstyled text, or FOUT.
+
+The same text can be a few pixels wider or narrower in the web font than in the fallback. That can be enough to change where the text wraps and shift the content below it.
+
+Fallback font
+Georgia
++24px offset
++24px
+Font swap shifts the layout
+
+When the fallback is wider, the heading wraps early and jumps back once the web font loads.
+
+Web font
+Newsreader
+1 line
+Font swap shifts the layout
+
+When the fallback is wider, the heading wraps early and jumps back once the web font loads.
+
+When the heading fits on one line, the paragraph moves up 24px.
+
+You can reduce that layout shift by adjusting the fallback font in @font-face. Use size-adjust to bring its average letter width closer to the web font’s. The ascent-override and descent-override descriptors let you adjust the space above and below the baseline. Safari only added those two in version 27.3, so older versions use size-adjust alone. Individual letters will still differ in width, but the line breaks are more likely to stay put.
+
+A smaller font file also helps, because the web font arrives sooner. On a landing page with fixed copy, you can keep only the characters you use. This is called subsetting.
+
+When the copy changes often, you can split the font into separate files and use unicode-range to tell the browser which characters each file covers. An English article, for instance, might only need the Latin subset.
+
+But the browser might still download the entire Greek subset just to display “Ελληνικά” in the language menu. Setting the menu in a system font avoids that extra request.
+
+One last thing
+
+Fixing line breaks by hand gets old fast, especially when they change with every screen width. For left-aligned text, I use Good Rag. It looks at the whole paragraph and nudges the line breaks, letter spacing, and word spacing until the right edge evens out. Many of the line breaks on this page were worked out ahead of time with its engine.
+
+Justif does something similar for justified text. It also considers the whole paragraph before choosing where to break, so you’re less likely to end up with one line full of wide gaps.
+
+References
+Summary of key rules
+Matthew Butterick, Practical Typography
+Web Typography
+Richard Rutter
+Font size is useless; let’s fix it
+Nikita Prokopov
+Inter
+Rasmus Andersson
+Invisible Work of Typography
+Anmoldeep
+How browsers break lines
+Preet Suthar
+Better typography with text-wrap pretty
+Jen Simmons, WebKit
+Was this chapter helpful?
+Buy me a coffee
+Visual hierarchy
+Spacing and rhythm
+Paragraph typesetting
+Choosing a typeface
+Perceived size
+Type scales
+Font loading
+One last thing
+References
+Highlights
+Presets
+Font
+Adjust
+Wrap
+Guides

@@ -1,6 +1,6 @@
 # Skills
 
-AI Agent 技能集合，当前收录 15 个通用技能，统一位于 `Skills/` 目录。
+AI Agent 技能集合，当前收录 17 个通用技能，统一位于 `Skills/` 目录。
 
 ## 工程与工作流
 
@@ -25,6 +25,8 @@ AI Agent 技能集合，当前收录 15 个通用技能，统一位于 `Skills/`
 | [`antfu-perspective`](Skills/antfu-perspective/SKILL.md) | Anthony Fu 的思维框架：工具链、抽象、兼容路径与架构取舍 | `Skills/antfu-perspective/SKILL.md` |
 | [`feizhizhang-perspective`](Skills/feizhizhang-perspective/SKILL.md) | 费纸张的思维框架：离散几何刻度、视觉对齐优先与作用域锁 | `Skills/feizhizhang-perspective/SKILL.md` |
 | [`emilkowal-perspective`](Skills/emilkowal-perspective/SKILL.md) | Emil Kowalski 的思维框架：产品品味、默认体验、可打断交互与动效手感 | `Skills/emilkowal-perspective/SKILL.md` |
+| [`kubai-perspective`](Skills/kubai-perspective/SKILL.md) | 枯白啃设计（Kubai）的设计工程框架：物理语义、材质分层、意图时序与参数化质感 | `Skills/kubai-perspective/SKILL.md` |
+| [`cuvii-perspective`](Skills/cuvii-perspective/SKILL.md) | Cuvii（@thecuvii）的设计工程框架：空间先于样式、可计算排版参数与 AGENTS.md 约束 | `Skills/cuvii-perspective/SKILL.md` |
 
 ## 实现风格与代码审查（Ponytail 套件）
 
@@ -45,9 +47,11 @@ AI Agent 技能集合，当前收录 15 个通用技能，统一位于 `Skills/`
 │   ├── agentwork/
 │   ├── antfu-perspective/
 │   ├── badgoods-ui-quality-framework/
+│   ├── cuvii-perspective/
 │   ├── emilkowal-perspective/
 │   ├── feizhizhang-perspective/
 │   ├── grilling/
+│   ├── kubai-perspective/
 │   ├── oil-motion-effect/
 │   ├── oil-ux/
 │   ├── ponytail/

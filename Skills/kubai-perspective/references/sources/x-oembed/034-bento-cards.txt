@@ -1,0 +1,8 @@
+999 Design Tips 034 · 分层波形光效果
+
+今天分享一个新的光效
+
+底色层、色相层、高光层、边缘白光、像素格均已拆成参数，可以自行在 Playground 中调整
+
+附带一个同款效果改造 Prompt，可直接复制使用 ⬇️ pic.twitter.com/LxQXgdUXL3— 枯白 Kubai (@Kubai087) December 21, 2026
+

@@ -1,0 +1,6 @@
+999 Design Tips · 031  AI Agent 的 5 种状态加载动画
+
+昨天那期流式文字效果很受欢迎。今天继续分享一个设计加载动画的作弊技巧：
+
+跳出产品本身，从数学曲线、物理与天体运动中寻找灵感。… pic.twitter.com/eiKM2hWyvn— 枯白 Kubai (@Kubai087) December 15, 2026
+

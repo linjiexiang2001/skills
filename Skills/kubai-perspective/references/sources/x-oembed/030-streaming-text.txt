@@ -1,0 +1,6 @@
+999 Design Tips · 030 AI 流式文字的 5 种出现效果
+
+最近在研究 AI 流式文字的入场细节，上线了一个 Playground，把 5 种效果的参数都做成了滑块，可以调着玩。
+
+这也是我一直想分享的作弊技巧：当你不知道怎么优化一个效果时，就让 Agent 把它参数化，转为… pic.twitter.com/12iZSYB3DN— 枯白 Kubai (@Kubai087) December 14, 2026
+

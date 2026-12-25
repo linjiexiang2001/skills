@@ -1,6 +1,6 @@
 # 本地设计 Skills 能力图谱、动态组局与盲区互捉矩阵
 
-> 本文件只维护路由索引、互补分工与已知盲区，**严禁复制任何上游 Skill 正文**；实际评审与落地一律按需直读各 Skill 真源 `SKILL.md`。所有场景均纳入多 Skill 圆桌会议协议（`references/multi-skill-roundtable.md`）。
+> 按需直读命中技能的原始 SKILL.md。本表提供能力线索和已知盲区。正式圆桌按[协议](multi-skill-roundtable.md)另行组织。
 
 ## 一、真源解析与零拷贝加载纪律
 
@@ -8,14 +8,14 @@
    - 优先级 1：当前工作区 `.agents/skills/<skill>/SKILL.md`
    - 优先级 2：`~/.agents/skills/<skill>/SKILL.md`
    - 优先级 3：宿主技能目录或环境变量指定的技能根目录（动态探测）
-2. **只读本局席位，拒绝全量吞吐**：每局按场景动态选 **3–5 个互补席位（含主持席 `ux-strategy-gate`）**，不启动全量技能名单；每个席位由 `/swarm` 中 1 个独立 worker 承担，只读自己对应的 1 份 `SKILL.md`（及命中参考），主 Agent 不把全部设计 Skills 一次读入主上下文。
-3. **缺失显式降级**：若某推荐席位在当前设备未安装，自动由主持席按其核心视角简要补位或跳过，并在决议报告元数据中标注 `已跳过（未安装）`，严禁假称已调用；有效席位不足 3 席时标 `⚠️ DEGRADED: 有效席位不足 3`，不得冒充正式圆桌表决。
-4. **人物视角自动入席纪律**：`feizhizhang-perspective`、`emilkowal-perspective` 等人物视角 Skill 随场景匹配**自动入席**，不再要求用户点名；入席后必须在派发指令中显式指定 **「第三人称专业分析模式，不角色扮演、不输出套话免责声明」**，直接提取其心智模型、启发式、反例与边界盲区。
-5. **会议与表决纪律**：所有入席 Skill 在会议中公开发言时，正文统一以「我认为 ……」开头；凡涉及实质性方案的定稿与改动，都必须由全体入席 Skill 逐席投票（1 席 1 票、全体严格多数）决定，主持席无单方定稿权。
+2. 只读取任务需要的技能及参考。普通评审按证据选择视角。高风险、专业分歧或规定的独立评审使用真实独立上下文。
+3. 缺失时说明实际可用能力与未验证范围。正式圆桌缺少必要席位时按协议处理。
+4. 人物视角按场景选择，采用第三人称专业分析。
+5. 仅正式圆桌按协议逐席表决。专项审查的独立性与项目验收要求分别核实。
 
 ## 二、设计 Skills 全景能力与已知盲区档案
 
-### A. 策略、减法与底线中枢（默认主持、规则与计票席，1 席 1 票，无单方定稿权）
+### A. 策略、减法与底线（正式圆桌时兼任主持）
 
 | Skill | 真源位置 | 核心专长（上桌价值） | 已知盲区（供 Round 2 互捉） |
 | :--- | :--- | :--- | :--- |
@@ -36,9 +36,11 @@
 
 | Skill | 真源位置 | 核心专长（上桌价值） | 已知盲区（供 Round 2 互捉） |
 | :--- | :--- | :--- | :--- |
-| `feizhizhang-perspective` | `~/.agents/skills/feizhizhang-perspective/` | 存量 Scope Lock、先剥特效去 AI 味、离散刻度（`4/8/12/16/24/32`）、同心圆角 `max(0, R_out - pad - border)`、光学内容对齐、负逻辑外边距保热区、多层语义间距、深色 4 步校准、预测锥与两段式侧栏收起 | 重型 B 端宽表与深层级权限树覆盖弱；浅色次文易掉下 `4.5:1` AA；0→1 暖灰预设不可覆写宿主 Token；`overflow: hidden` 父级会裁切负边距热区；`width` 过渡易触发重排 |
-| `emilkowal-perspective` | `~/.agents/skills/emilkowal-perspective/` | 品味差异化、Opinionated Defaults 砍配置开关、高频（`>100次/天`）与键盘 `0ms` 零动画减法、可打断 transition/spring 物理手感、非对称时间预算、隐形细节复利 | 深度 WAI-ARIA 读屏合规短板（如 Toast `role="status"`）；重度 B2B 多表 IA；极端跨端 iOS Safari 键盘边界 |
-| `shadcnuikit-dashboard-framework` | `~/.agents/skills/shadcnuikit-dashboard-framework/` | 对象驱动首屏（拒默认 4-KPI）、非对称栅格与纵切平齐（`8:4`/`7:5`/`3:2`/`4:3`）、4 档卡片内边距、标题降权 + `tabular-nums` 两档数字、窄卡 `Progress` 替复杂图、Action-First、单页溢出为多页子路由簇、企业跨栈三道清洗闸门 | 展示型模板存在假交互空回调；`1024px` 侧栏不折叠；冗余 `CardDescription` 副标题；灰阶图表 `.dark` 未反转；CJK 截断与高密度宽表短板 |
+| `feizhizhang-perspective` | `~/.agents/skills/feizhizhang-perspective/`（含 `DESIGN.md` 几何与空间契约：默认值、禁区与验收判据） | 存量 Scope Lock、先剥特效去 AI 味、离散刻度（`4/8/12/16/24/32`）、同心圆角 `max(0, R_out - pad - border)`、光学内容对齐、负逻辑外边距保热区、多层语义间距、深色 4 步校准、预测锥与两段式侧栏收起 | 重型 B 端宽表与深层级权限树覆盖弱；浅色次文易掉下 `4.5:1` AA；0→1 暖灰预设不可覆写宿主 Token；`overflow: hidden` 父级会裁切负边距热区；`width` 过渡易触发重排 |
+| `emilkowal-perspective` | `~/.agents/skills/emilkowal-perspective/`（含 `DESIGN.md` 时间与手感契约：默认值、禁区与验收判据） | 品味差异化、Opinionated Defaults 砍配置开关、高频（`>100次/天`）与键盘 `0ms` 零动画减法、可打断 transition/spring 物理手感、非对称时间预算、隐形细节复利 | 深度 WAI-ARIA 读屏合规短板（如 Toast `role="status"`）；重度 B2B 多表 IA；极端跨端 iOS Safari 键盘边界 |
+| `shadcnuikit-dashboard-framework` | `~/.agents/skills/shadcnuikit-dashboard-framework/`（含 `DESIGN.md` 栅格与密度契约：默认值、禁区与验收判据） | 对象驱动首屏（拒默认 4-KPI）、非对称栅格与纵切平齐（`8:4`/`7:5`/`3:2`/`4:3`）、4 档卡片内边距、标题降权 + `tabular-nums` 两档数字、窄卡 `Progress` 替复杂图、Action-First、单页溢出为多页子路由簇、企业跨栈三道清洗闸门 | 展示型模板存在假交互空回调；`1024px` 侧栏不折叠；冗余 `CardDescription` 副标题；灰阶图表 `.dark` 未反转；CJK 截断与高密度宽表短板 |
+| `kubai-perspective`（枯白啃设计 / Kubai） | `~/.agents/skills/kubai-perspective/`（含 `DESIGN.md` 材质与分隔契约：默认值、禁区与验收判据；若本机未安装该独立 Skill，可直接用 `ux-strategy-gate/references/kubai-design-craft-review.md` 模式 B6 承担同等视角） | Design Engineer 质感诊断（Keep my look 清 Token drift 而非盲目换肤）、rule/effect 配额分离、最弱分隔阶梯与固定四角、五层中性灰拟物与 6 层液态玻璃材质参数、物理语义动效（禁 `sx/sy` 压线宽、共享元素原路收回）、300/500ms 与整圈停止、意图驱动悬停热启动与安全三角 | 液态玻璃/冲击波/镭射卡等材质效果 GPU 与合成层开销大（作者极少给低端机帧率基准）；几何光学公式对 B 端高密度宽表与 4.5:1 浅灰字需额外护栏；装饰感与极简效率本身存在张力；其规则仓库 `vibedesign-skills` 未附 LICENSE 不可整段搬源码 |
+| `cuvii-perspective`（Cuvii / @thecuvii） | `~/.agents/skills/cuvii-perspective/`（含 `DESIGN.md` 排版契约：默认值、禁区与验收探针） | 排版与页面结构优先：层级只用两个杠杆（样式 + 空间），标题上 `22px`／下 `6px`、组内 `4px`／组间 `24px`；反分隔线并写进 `AGENTS.md` 禁令；x-height 对齐（16px Inter `8.7px` vs Halant `7.3px`）、行宽 `45–65ch`、大字号 `1.06` 行高配 `-0.03em`；密排界面 1px 级字号阶梯（`11/13/14/15`）；字体加载 CLS（`size-adjust`／`subset`／`unicode-range`）；设计系统与工具型高密度界面、创意编程与动效复刻；交付物先写「做不到什么」 | 方法论只写到排版一章，Motion／Color／Components 仍是占位页，故颜色、图标、动效配额无一手依据；无长访谈、无第三方独立评测；中文长文语料薄（规则多为英文排版语境，中文标点与全角字宽需另算）；原生端排版、B 端宽表、WCAG 系统合规未覆盖；「装饰配额」只有「按载体分区」这一句，无可计算公式 |
 
 ### D. 动效、代码规范与技术栈终检
 
@@ -54,20 +56,20 @@
 | :--- | :--- | :--- | :--- |
 | `badgoods-ui-quality-framework` | `~/.agents/skills/badgoods-ui-quality-framework/` | 前端生产审查（quick/full、`audit.json` 覆盖台账、FND P0–P3/复验）、UI 用例走查（五态/归因/截图证据）、前端转 UE（HTML 地图/`ue-spec`/隐私脱敏）、界面文案策略卡与 AI 味审查；统一「定界—证据—台账—验收—交付」方法 | 源仓库无开放许可证（仅本地试用/需确认授权）；4 源 Skill 缺端到端系统验证；默认只读/文档交付，不能替代真实浏览器/Playwright/Figma 执行；不覆盖性能压测、安全渗透、后端实现证明；需防把 quick/部分审查当完整/上线就绪 |
 
-## 三、6 类场景动态组局表（强制圆桌，每局 3–5 席含主持席）
+## 三、6 类场景的技能选择
 
-| 场景 | 默认参会席位（3–5 席，含主持席） | 按需加席（总数不超 5） | 下游落地与验收接棒（授权后） |
+| 场景 | 互补视角候选 | 按需补充 | 下游落地与验收 |
 | :--- | :--- | :--- | :--- |
-| **1. B 端后台 / Dashboard / 工作台优化** | `ux-strategy-gate` + `shadcnuikit-dashboard-framework` + `feizhizhang-perspective` + `oil-ui-pro` | `impeccable`（Operate 定量启发式）、`badgoods-ui-quality-framework`（前端审查/UI 走查）、`shadcn-vue`（Vue 栈） | 对比：`oil-ui-pro` + `oil-explorer-annotate` + 评审壳；终检：`web-design-guidelines` |
-| **2. 存量 Web App / 业务页全面体验升级** | `ux-strategy-gate` + `impeccable` + `feizhizhang-perspective` + `oil-ui-pro` | `emilkowal-perspective`（高频手感）、`badgoods-ui-quality-framework`（前端审查/UE/文案）、`web-design-guidelines` | 落地：经授权后 `oil-ui-pro` / B5 分包；动效：`oil-motion-effect`；终检：`web-design-guidelines` |
-| **3. 品牌官网 / 营销落地页 / 0→1 新站** | `ux-strategy-gate` + `gemini-frontend-design` + `oil-ui-pro` | `oil-art-landing`（艺术感视觉稿）、`oil-motion-effect`（滚动叙事）、`impeccable`、`badgoods-ui-quality-framework`（界面文案/UE/走查） | 探索：`oil-art-landing` → `oil-ui-pro` + `oil-explorer-annotate`；终检：`oil-motion-effect` + `web-design-guidelines` |
-| **4. 单组件 / 微交互 / 动效手感打磨** | `ux-strategy-gate` + `emilkowal-perspective` + `feizhizhang-perspective` + `oil-motion-effect` | `prototype`（需 3–5 套真异构交互变体挑款）、`impeccable`、`badgoods-ui-quality-framework`（前端审查/文案/走查） | 挑款：`prototype`；实机体检：`oil-motion-effect`（`motion_check.mjs`）；终检：`web-design-guidelines` |
-| **5. 需求立项 / 改版方向争议 / 方案多选一** | `ux-strategy-gate` + `oil-ui-pro` + 场景领域席（默认按页面补 1 席：看板 `shadcnuikit-dashboard-framework` / 存量工作台 `feizhizhang-perspective` / 官网 `gemini-frontend-design`） | `impeccable`、`emilkowal-perspective`、`badgoods-ui-quality-framework`（前端审查/UE/走查，按需补至 5 席） | 纸面僵局或表决未决 → **Demo Derby**（`oil-ui-pro` + `oil-explorer-annotate` 或 `prototype`）交用户裁决 |
-| **6. 单点策略或工程问题** | **简版圆桌**：`ux-strategy-gate` + 按问题动态选 2 个互补席（例：`feizhizhang-perspective` + `web-design-guidelines`，或 `badgoods-ui-quality-framework` + `impeccable`；总 3–5 席） | 按需补第 4–5 互补席 | 仍执行「我认为」发言与逐项投票；发现跨层连锁问题升级标准圆桌 |
+| **1. B 端后台 / Dashboard / 工作台优化** | `ux-strategy-gate`（含 B6 去 drift 与弱分隔）+ `shadcnuikit-dashboard-framework` + `feizhizhang-perspective` + `oil-ui-pro` | `kubai-perspective`（控件选型、意图时序、按压质感；禁用其重材质效果进宽表）、`impeccable`（Operate 定量启发式）、`cuvii-perspective`（排版层级用空间替线条、标题上 22px／下 6px、组内 4px／组间 24px、1px 级字号阶梯、行宽与行高分档）、`badgoods-ui-quality-framework`（前端审查/UI 走查）、`shadcn-vue`（Vue 栈） | 对比：`oil-ui-pro` + `oil-explorer-annotate` + 评审壳；终检：`web-design-guidelines` |
+| **2. 存量 Web App / 业务页全面体验升级** | `ux-strategy-gate` + `impeccable` + `feizhizhang-perspective` + `oil-ui-pro` | `emilkowal-perspective`（高频手感）、`cuvii-perspective`（间距替线条、字号与行宽重排、字体加载 CLS）、`badgoods-ui-quality-framework`（前端审查/UE/文案）、`web-design-guidelines` | 落地：经授权后 `oil-ui-pro` / B5 分包；动效：`oil-motion-effect`；终检：`web-design-guidelines` |
+| **3. 品牌官网 / 营销落地页 / 0→1 新站** | `ux-strategy-gate` + `gemini-frontend-design` + `oil-ui-pro` | `oil-art-landing`（艺术感视觉稿）、`oil-motion-effect`（滚动叙事）、`cuvii-perspective`（标题断行 balance／pretty、字宽度量与字体子集）、`impeccable`、`badgoods-ui-quality-framework`（界面文案/UE/走查） | 探索：`oil-art-landing` → `oil-ui-pro` + `oil-explorer-annotate`；终检：`oil-motion-effect` + `web-design-guidelines` |
+| **4. 单组件 / 微交互 / 动效手感打磨** | `ux-strategy-gate`（B3 + B6）+ `emilkowal-perspective` + `kubai-perspective`（意图时序/物理因果/材质五层） + `feizhizhang-perspective` + `oil-motion-effect` | `prototype`（需 3–5 套真异构交互变体挑款）、`impeccable`、`badgoods-ui-quality-framework`（前端审查/文案/走查） | 挑款：`prototype`；实机体检：`oil-motion-effect`（`motion_check.mjs`）；终检：`web-design-guidelines` |
+| **5. 需求立项 / 改版方向争议 / 方案多选一** | `ux-strategy-gate` + `oil-ui-pro` + 场景领域席（按页面选择：看板 `shadcnuikit-dashboard-framework` / 存量工作台 `feizhizhang-perspective` / 官网 `gemini-frontend-design`） | `impeccable`、`emilkowal-perspective`、`badgoods-ui-quality-framework`（前端审查/UE/走查） | 纸面僵局或表决未决 → **Demo Derby**（`oil-ui-pro` + `oil-explorer-annotate` 或 `prototype`）交用户裁决 |
+| **6. 单点策略或工程问题** | 直接检查问题与反例 | 按需引入前端、可用性或视觉复核 | 核对关联场景，项目明确要求时先走简版圆桌 |
 
-> 所有场景强制执行圆桌会议：按复杂度选「简版圆桌 / 标准圆桌」，但均须由 3–5 个独立 Skill worker 在 `/swarm` 公共板协同；所有公开发言以「我认为 ……」开头；任何实质性方案定稿/改动均须全体入席 Skill 逐席投票（严格多数）决定，单个 Skill 与主持席不得单方拍板。
+> 表中组合供按需选择。正式圆桌的席位、表决与复审条件见[圆桌协议](multi-skill-roundtable.md)。
 
-## 四、高频跨 Skill 张力与盲区互捉对照表（Round 2 必查）
+## 四、跨技能分歧与盲区对照
 
 | 碰撞双方 | 典型冲突 / 盲区雷点 | 标准仲裁方向（仍须经圆桌投票） |
 | :--- | :--- | :--- |
@@ -78,5 +80,9 @@
 | `feizhizhang`（侧栏折叠 / `view-transition-name`）× `oil-motion-effect` | 宽表页直接过渡 `width` 触发 Layout 重排；动态菜单同帧重名 `view-transition-name` 静默失效 | 大容器禁用 `width` 过渡，改用 `oil-motion-effect` 定宽裁切/`transform`/`clip-path` 配方并确保命名唯一 |
 | `gemini-frontend-design`（去一切装饰胶囊）× B 端工作台（`shadcnuikit` / `oil-ui-pro`） | 把营销页“零徽章/零眉标”一刀切套进数据表，误删合法状态标识 | 营销区块/卡片清零装饰性假标签；数据表与业务终态保留低噪 `6px` 语义圆点或合规状态徽章（配图标+文字） |
 | `oil-ui-pro` / `oil-art-landing`（视觉叙事）× `ux-strategy-gate`（MobileMe 承诺对齐） | 首屏视觉惊艳但压挤核心任务，或用 3 行假数据掩盖真实脏数据/空错态崩溃 | 视觉服从页面模式（Operate/Read 直进内容）；必须用真实脏数据、长文本与 5 态做压力核验 |
+| `kubai`（物理材质/液态玻璃/冲击波/翻书卡）× `feizhizhang` / B2 减法（极简去装饰） | 一方主张用折射、按压下沉与材质微动效给产品记忆点，另一方主张先剥光渐变特效保纯扁平秩序；叠加 B 端宽表与高频扫读时易互相否定 | 按「rule 常查 / effect 按需」切分：圆角递进、意图延时、最弱分隔等 rule 可直接共识落地；液态玻璃/冲击波/翻书等 effect 只在低频仪式或特定内容隐喻节点使用，高频 B 端阅读与宽表默认纯色+克制按压反馈；最终由圆桌逐席投票决定 |
+| `kubai`（拟物按压 / 错位位移 1px / 图标 `nudge` 偏移）× `ux-strategy-gate` B4（028 布局偏移 / 基线对齐） | 为做出按压缩进感或光学居中而改动外框尺寸、高度或让图标偏离网格，导致邻排按钮跳动或宽表基线错位 | 按压位移只用 `transform: translateY(1px)` 或内阴影视觉下沉，外框占位尺寸与文字宽度永远不变；图标光学偏移只在图标画布内部做，不破坏表格外框对齐 |
 | 任意两席方向僵局 × `ux-strategy-gate`（反缝合铁律） | 两套互斥布局/交互各有强理，试图各取一半折衷 | 先按圆桌公开辩论与逐项投票收敛；仍未达严格多数时转 **Demo Derby** 产出真数据可视化对比交用户裁决；严禁主持席或单个 Skill 强行缝合/拍板 |
-| `badgoods-ui-quality-framework`（全量台账/逐页取证） × `ux-strategy-gate` / `oil-ui-pro`（快速迭代/局部改版） | 全量台账与逐页走查拉长周期；quick/冒烟又可能被误当完整覆盖或上线就绪 | 按任务选 quick/smoke 或 full/标准并显式标注未覆盖/未验证；证据不足不冒充实测；实质验收结论仍需圆桌逐席投票 |
+| `badgoods-ui-quality-framework`（全量台账/逐页取证） × `ux-strategy-gate` / `oil-ui-pro`（快速迭代/局部改版） | 全量台账与逐页走查拉长周期；quick/冒烟又可能被误当完整覆盖或上线就绪 | 按任务选 quick/smoke 或 full/标准并显式标注未覆盖/未验证；证据不足不冒充实测；正式圆桌中的实质验收结论须逐席投票 |
+| `cuvii`（禁分隔线 / 全删连线）× `feizhizhang`（最弱分隔阶梯 / 外框）/ 宿主 `DESIGN.md` | cuvii 主张删线、用组内 `4px` 对组间 `24px` 重建分组；feizhizhang 要求按「留白→细线→底色→外框」取最弱**有效**分隔，可拖拽/单选/独立对象仍需要外框 | 可归组的设置项先删线做间距分组；宽表、可拖拽卡、危险操作区保留一条最弱线或外框；执行「禁 divider」前先确认宿主 `DESIGN.md` 与真实内容能否归组，不能归组的不得硬删 |
+| `cuvii`（英文排版口径：`45–65ch`、x-height 对齐、`1.06` 行高）× 中文 / CJK 高密度界面 | cuvii 本人声明这些规则多为英文语境；`ch` 由 Inter 字宽推得，中文全角字宽、标点挤压与逐字断行会改变每行字数与观感 | 中文界面把行宽换成字数区间（约 `30–40` 字/行）并按 CJK 字宽重算，标题行高与字距单独标定；不直接搬 `45–65ch` 与 `-0.03em` |

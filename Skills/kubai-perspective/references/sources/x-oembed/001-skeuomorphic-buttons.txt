@@ -1,0 +1,10 @@
+新栏目《999 个小技巧，让你 Vibe 的产品更有质感》
+
+✨ 001 富有点击手感的拟物按钮
+
+Prompt 如下，可以直接抄 ⬇️
+
+Define a tactile, skeuomorphic Button component with five variants, from
+strongest to weakest: primary, secondary, tertiary, ghost, text.
+If the project already has a… pic.twitter.com/wRCgwu8CaL— 枯白 Kubai (@Kubai087) October 25, 2026
+
