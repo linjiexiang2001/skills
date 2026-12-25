@@ -1,0 +1,120 @@
+﻿{
+    "commits":  [
+                    {
+                        "date":  "2026-10-06T18:13:21Z",
+                        "message":  "updated readme.md",
+                        "author":  "toby",
+                        "sha":  "2b9cac0"
+                    },
+                    {
+                        "date":  "2026-10-06T17:47:48Z",
+                        "message":  "added free components",
+                        "author":  "toby",
+                        "sha":  "e9340d1"
+                    },
+                    {
+                        "date":  "2025-12-19T22:23:28Z",
+                        "message":  "proxy",
+                        "author":  "toby",
+                        "sha":  "3e1dbaf"
+                    },
+                    {
+                        "date":  "2025-12-19T22:21:02Z",
+                        "message":  "proxy",
+                        "author":  "toby",
+                        "sha":  "2312c0d"
+                    },
+                    {
+                        "date":  "2025-12-19T22:17:15Z",
+                        "message":  "next.js 16 upgrade and more",
+                        "author":  "toby",
+                        "sha":  "af7bc08"
+                    },
+                    {
+                        "date":  "2024-12-08T15:09:16Z",
+                        "message":  "README updated",
+                        "author":  "toby",
+                        "sha":  "d794529"
+                    },
+                    {
+                        "date":  "2024-11-19T07:44:16Z",
+                        "message":  "buy urls updated",
+                        "author":  "toby",
+                        "sha":  "bc369cd"
+                    },
+                    {
+                        "date":  "2024-11-19T07:40:58Z",
+                        "message":  "README.md updated",
+                        "author":  "toby",
+                        "sha":  "65dd57a"
+                    },
+                    {
+                        "date":  "2024-10-02T18:23:17Z",
+                        "message":  "Updated README.md file and fixed some pages",
+                        "author":  "toby",
+                        "sha":  "5f0c848"
+                    },
+                    {
+                        "date":  "2024-10-01T20:57:34Z",
+                        "message":  "updated sidebar",
+                        "author":  "toby",
+                        "sha":  "d2d47d9"
+                    },
+                    {
+                        "date":  "2024-10-01T20:50:44Z",
+                        "message":  "Project tree reorganized",
+                        "author":  "toby",
+                        "sha":  "b495d90"
+                    },
+                    {
+                        "date":  "2024-10-01T20:49:04Z",
+                        "message":  "Project tree reorganized",
+                        "author":  "toby",
+                        "sha":  "0f45c32"
+                    },
+                    {
+                        "date":  "2024-10-01T20:45:29Z",
+                        "message":  "Project tree reorganized",
+                        "author":  "toby",
+                        "sha":  "ab5b460"
+                    },
+                    {
+                        "date":  "2024-10-01T20:33:16Z",
+                        "message":  "Project tree reorganized",
+                        "author":  "toby",
+                        "sha":  "557d3a5"
+                    },
+                    {
+                        "date":  "2024-10-01T19:59:17Z",
+                        "message":  "first commit",
+                        "author":  "toby",
+                        "sha":  "0e81100"
+                    }
+                ],
+    "fetched_at":  "2026-12-08T15:43:30+08:00",
+    "issues":  [
+                   {
+                       "url":  "https://github.com/bundui/shadcn-ui-kit/issues/2",
+                       "number":  2,
+                       "is_pr":  false,
+                       "created_at":  "2026-09-05T04:36:42Z",
+                       "state":  "open",
+                       "body_preview":  "",
+                       "comments":  0,
+                       "title":  "How to connect to MCP in codex am able to connect to shadcn for not here?",
+                       "user":  "Yokesh-4040"
+                   },
+                   {
+                       "url":  "https://github.com/bundui/shadcn-ui-kit/pull/1",
+                       "number":  1,
+                       "is_pr":  true,
+                       "created_at":  "2026-07-12T06:29:26Z",
+                       "state":  "open",
+                       "body_preview":  "",
+                       "comments":  1,
+                       "title":  "migrate dev - review ui",
+                       "user":  "tqd0105"
+                   }
+               ],
+    "repo":  "bundui/shadcn-ui-kit"
+}

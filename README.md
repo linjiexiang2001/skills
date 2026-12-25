@@ -1,6 +1,6 @@
 # Skills
 
-AI Agent 技能集合，当前收录 17 个通用技能，统一位于 `Skills/` 目录。
+AI Agent 技能集合，当前收录 18 个通用技能，统一位于 `Skills/` 目录。
 
 ## 工程与工作流
 
@@ -17,6 +17,7 @@ AI Agent 技能集合，当前收录 17 个通用技能，统一位于 `Skills/`
 | [`badgoods-ui-quality-framework`](Skills/badgoods-ui-quality-framework/SKILL.md) | 前端与 UI 质量框架：定界—证据—台账—验收—交付 | `Skills/badgoods-ui-quality-framework/SKILL.md` |
 | [`oil-ux`](Skills/oil-ux/SKILL.md) | 新功能/产品操作流程设计、简化流程与中断恢复（MIT） | `Skills/oil-ux/SKILL.md` |
 | [`oil-motion-effect`](Skills/oil-motion-effect/SKILL.md) | 网页与 App 界面动效设计、实现与检查（MIT） | `Skills/oil-motion-effect/SKILL.md` |
+| [`shadcnuikit-dashboard-framework`](Skills/shadcnuikit-dashboard-framework/SKILL.md) | Dashboard 设计与重构框架：对象驱动首屏、非对称栅格配比、密度档位与企业跨栈清洗闸门 | `Skills/shadcnuikit-dashboard-framework/SKILL.md` |
 
 ## 思维视角
 
@@ -60,6 +61,7 @@ AI Agent 技能集合，当前收录 17 个通用技能，统一位于 `Skills/`
 │   ├── ponytail-gain/
 │   ├── ponytail-help/
 │   ├── ponytail-review/
+│   ├── shadcnuikit-dashboard-framework/
 │   └── ux-strategy-gate/
 ├── .gitignore
 └── README.md

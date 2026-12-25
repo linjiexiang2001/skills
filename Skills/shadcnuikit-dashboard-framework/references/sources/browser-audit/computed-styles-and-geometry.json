@@ -1,0 +1,4563 @@
+{
+  "round1": [
+    {
+      "slug": "default",
+      "url": "https://shadcnuikit.com/dashboard/default",
+      "metrics1440": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "title": "Admin Dashboard Template for Shadcn UI",
+        "h1": {
+          "text": "Dashboard",
+          "style": {
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "lineHeight": "28px"
+          }
+        },
+        "shell": {
+          "sidebarRect": {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 1336
+          },
+          "headerRect": {
+            "x": 257,
+            "y": 9,
+            "w": 1164,
+            "h": 48
+          },
+          "mainRect": {
+            "x": 256,
+            "y": 8,
+            "w": 1166,
+            "h": 1320
+          },
+          "mainPadding": "0px",
+          "bodyBg": "rgba(0, 0, 0, 0)",
+          "bodyFont": "Geist, \"Geist Fallback\""
+        },
+        "cardCount": 7,
+        "cards": [
+          {
+            "idx": 0,
+            "title": "Team Members",
+            "desc": "3 members with access",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 121,
+              "w": 367,
+              "h": 244
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 1,
+            "title": "Subscriptions",
+            "desc": "New subscribers this month",
+            "kpiSample": "+4,850",
+            "rect": {
+              "x": 656,
+              "y": 121,
+              "w": 367,
+              "h": 244
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 2,
+            "title": "Total Revenue",
+            "desc": "Revenue this month",
+            "kpiSample": "$15,231.89",
+            "rect": {
+              "x": 1038,
+              "y": 121,
+              "w": 367,
+              "h": 244
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 3,
+            "title": "",
+            "desc": "",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 381,
+              "w": 367,
+              "h": 335
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": null,
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 4,
+            "title": "Exercise Minutes",
+            "desc": "Your exercise minutes are ahead of where you normally are.",
+            "kpiSample": "",
+            "rect": {
+              "x": 656,
+              "y": 381,
+              "w": 749,
+              "h": 335
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 5,
+            "title": "Latest Payments",
+            "desc": "See recent payments from your customers here.",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 732,
+              "w": 749,
+              "h": 578
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": true
+          },
+          {
+            "idx": 6,
+            "title": "Payment Method",
+            "desc": "Add a new payment method to your account",
+            "kpiSample": "",
+            "rect": {
+              "x": 1038,
+              "y": 732,
+              "w": 367,
+              "h": 578
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          }
+        ],
+        "tableCount": 1,
+        "chartCount": 3,
+        "cssVars": {
+          "--background": "lab(100% 0 0)",
+          "--foreground": "lab(2.75381% 0 0)",
+          "--card": "lab(100% 0 0)",
+          "--card-foreground": "lab(2.75381% 0 0)",
+          "--popover": "lab(100% 0 0)",
+          "--primary": "lab(7.78201% -.0000149012 0)",
+          "--primary-foreground": "lab(98.26% 0 0)",
+          "--secondary": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted-foreground": "lab(48.496% 0 0)",
+          "--accent": "lab(96.52% -.0000298023 .0000119209)",
+          "--destructive": "lab(48.4493% 77.4328 61.5452)",
+          "--border": "lab(90.952% 0 -.0000119209)",
+          "--input": "lab(90.952% 0 -.0000119209)",
+          "--ring": "lab(66.128% -.0000298023 .0000119209)",
+          "--radius": ".625rem",
+          "--chart-1": "lab(84.92% 0 -.0000119209)",
+          "--chart-2": "lab(48.496% 0 0)",
+          "--chart-3": "lab(34.924% 0 0)",
+          "--chart-4": "lab(27.036% 0 0)",
+          "--chart-5": "lab(15.204% 0 -.00000596046)",
+          "--sidebar": "lab(98.26% 0 0)",
+          "--sidebar-foreground": "lab(2.75381% 0 0)",
+          "--sidebar-border": "lab(90.952% 0 -.0000119209)"
+        }
+      },
+      "metrics1024": null,
+      "darkVars": {
+        "--background": "lab(2.75381% 0 0)",
+        "--card": "lab(7.78201% -.0000149012 0)",
+        "--border": "lab(100% 0 0/.1)",
+        "--primary": "lab(90.952% 0 -.0000119209)",
+        "--muted": "lab(15.204% 0 -.00000596046)",
+        "--muted-foreground": "lab(66.128% -.0000298023 .0000119209)",
+        "--chart-1": "lab(84.92% 0 -.0000119209)",
+        "--chart-2": "lab(48.496% 0 0)",
+        "--sidebar": "lab(7.78201% -.0000149012 0)"
+      },
+      "interactiveNote": {
+        "headerButtons": [
+          {
+            "text": "",
+            "aria": "",
+            "title": ""
+          },
+          {
+            "text": "Shadcn Outlet",
+            "aria": "",
+            "title": ""
+          },
+          {
+            "text": "",
+            "aria": "",
+            "title": ""
+          },
+          {
+            "text": "",
+            "aria": "",
+            "title": ""
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ecommerce",
+      "url": "https://shadcnuikit.com/dashboard/ecommerce",
+      "metrics1440": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "title": "Ecommerce Admin Dashboard Template for Shadcn UI",
+        "h1": {
+          "text": "E-Commerce Dashboard",
+          "style": {
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "lineHeight": "28px"
+          }
+        },
+        "shell": {
+          "sidebarRect": {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 1722
+          },
+          "headerRect": {
+            "x": 257,
+            "y": 9,
+            "w": 1164,
+            "h": 48
+          },
+          "mainRect": {
+            "x": 256,
+            "y": 8,
+            "w": 1166,
+            "h": 1706
+          },
+          "mainPadding": "0px",
+          "bodyBg": "rgba(0, 0, 0, 0)",
+          "bodyFont": "Geist, \"Geist Fallback\""
+        },
+        "cardCount": 11,
+        "cards": [
+          {
+            "idx": 0,
+            "title": "Revenue",
+            "desc": "",
+            "kpiSample": "$15,231.89",
+            "rect": {
+              "x": 273,
+              "y": 121,
+              "w": 271,
+              "h": 115
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 1,
+            "title": "MRR",
+            "desc": "",
+            "kpiSample": "$34.1K",
+            "rect": {
+              "x": 560,
+              "y": 121,
+              "w": 271,
+              "h": 115
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 2,
+            "title": "Active Users",
+            "desc": "",
+            "kpiSample": "500.1K",
+            "rect": {
+              "x": 847,
+              "y": 121,
+              "w": 271,
+              "h": 115
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 3,
+            "title": "User Growth",
+            "desc": "",
+            "kpiSample": "11.3%",
+            "rect": {
+              "x": 1134,
+              "y": 121,
+              "w": 271,
+              "h": 115
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 4,
+            "title": "Total Revenue",
+            "desc": "Income in the last 6 months",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 252,
+              "w": 558,
+              "h": 329
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 5,
+            "title": "Returning Rate",
+            "desc": "Revenue from returning vs new customers",
+            "kpiSample": "",
+            "rect": {
+              "x": 847,
+              "y": 252,
+              "w": 558,
+              "h": 329
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 6,
+            "title": "Sales by Location",
+            "desc": "Income in the last 28 days",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 598,
+              "w": 367,
+              "h": 438
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 7,
+            "title": "Store Visits by Source",
+            "desc": "Where your visitors come from",
+            "kpiSample": "",
+            "rect": {
+              "x": 656,
+              "y": 598,
+              "w": 367,
+              "h": 438
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 8,
+            "title": "Customer Reviews",
+            "desc": "Based on 7,875 verified purchases",
+            "kpiSample": "",
+            "rect": {
+              "x": 1038,
+              "y": 598,
+              "w": 367,
+              "h": 438
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 9,
+            "title": "Recent Orders",
+            "desc": "16 orders in the last 30 days",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 1052,
+              "w": 654,
+              "h": 646
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": true
+          },
+          {
+            "idx": 10,
+            "title": "Best Selling Products",
+            "desc": "Top 8 products by revenue",
+            "kpiSample": "",
+            "rect": {
+              "x": 943,
+              "y": 1052,
+              "w": 462,
+              "h": 646
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": true
+          }
+        ],
+        "tableCount": 2,
+        "chartCount": 6,
+        "cssVars": {
+          "--background": "lab(100% 0 0)",
+          "--foreground": "lab(2.75381% 0 0)",
+          "--card": "lab(100% 0 0)",
+          "--card-foreground": "lab(2.75381% 0 0)",
+          "--popover": "lab(100% 0 0)",
+          "--primary": "lab(7.78201% -.0000149012 0)",
+          "--primary-foreground": "lab(98.26% 0 0)",
+          "--secondary": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted-foreground": "lab(48.496% 0 0)",
+          "--accent": "lab(96.52% -.0000298023 .0000119209)",
+          "--destructive": "lab(48.4493% 77.4328 61.5452)",
+          "--border": "lab(90.952% 0 -.0000119209)",
+          "--input": "lab(90.952% 0 -.0000119209)",
+          "--ring": "lab(66.128% -.0000298023 .0000119209)",
+          "--radius": ".625rem",
+          "--chart-1": "lab(84.92% 0 -.0000119209)",
+          "--chart-2": "lab(48.496% 0 0)",
+          "--chart-3": "lab(34.924% 0 0)",
+          "--chart-4": "lab(27.036% 0 0)",
+          "--chart-5": "lab(15.204% 0 -.00000596046)",
+          "--sidebar": "lab(98.26% 0 0)",
+          "--sidebar-foreground": "lab(2.75381% 0 0)",
+          "--sidebar-border": "lab(90.952% 0 -.0000119209)"
+        }
+      },
+      "metrics1024": {
+        "viewport": {
+          "width": 1024,
+          "height": 900
+        },
+        "title": "Ecommerce Admin Dashboard Template for Shadcn UI",
+        "h1": {
+          "text": "E-Commerce Dashboard",
+          "style": {
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "lineHeight": "28px"
+          }
+        },
+        "shell": {
+          "sidebarRect": {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 3190
+          },
+          "headerRect": {
+            "x": 257,
+            "y": 9,
+            "w": 748,
+            "h": 48
+          },
+          "mainRect": {
+            "x": 256,
+            "y": 8,
+            "w": 750,
+            "h": 3174
+          },
+          "mainPadding": "0px",
+          "bodyBg": "rgba(0, 0, 0, 0)",
+          "bodyFont": "Geist, \"Geist Fallback\""
+        },
+        "cardCount": 11,
+        "cards": [
+          {
+            "idx": 0,
+            "title": "Revenue",
+            "desc": "",
+            "kpiSample": "$15,231.89",
+            "rect": {
+              "x": 273,
+              "y": 121,
+              "w": 350,
+              "h": 115
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 1,
+            "title": "MRR",
+            "desc": "",
+            "kpiSample": "$34.1K",
+            "rect": {
+              "x": 639,
+              "y": 121,
+              "w": 350,
+              "h": 115
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 2,
+            "title": "Active Users",
+            "desc": "",
+            "kpiSample": "500.1K",
+            "rect": {
+              "x": 273,
+              "y": 252,
+              "w": 350,
+              "h": 115
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 3,
+            "title": "User Growth",
+            "desc": "",
+            "kpiSample": "11.3%",
+            "rect": {
+              "x": 639,
+              "y": 252,
+              "w": 350,
+              "h": 115
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 4,
+            "title": "Total Revenue",
+            "desc": "Income in the last 6 months",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 384,
+              "w": 716,
+              "h": 321
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 5,
+            "title": "Returning Rate",
+            "desc": "Revenue from returning vs new customers",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 721,
+              "w": 716,
+              "h": 329
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 6,
+            "title": "Sales by Location",
+            "desc": "Income in the last 28 days",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 1066,
+              "w": 350,
+              "h": 438
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 7,
+            "title": "Store Visits by Source",
+            "desc": "Where your visitors come from",
+            "kpiSample": "",
+            "rect": {
+              "x": 639,
+              "y": 1066,
+              "w": 350,
+              "h": 438
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 8,
+            "title": "Customer Reviews",
+            "desc": "Based on 7,875 verified purchases",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 1520,
+              "w": 716,
+              "h": 392
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 9,
+            "title": "Recent Orders",
+            "desc": "16 orders in the last 30 days",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 1928,
+              "w": 716,
+              "h": 610
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": true
+          },
+          {
+            "idx": 10,
+            "title": "Best Selling Products",
+            "desc": "Top 8 products by revenue",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 2555,
+              "w": 716,
+              "h": 610
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": true
+          }
+        ],
+        "tableCount": 2,
+        "chartCount": 6,
+        "cssVars": {
+          "--background": "lab(100% 0 0)",
+          "--foreground": "lab(2.75381% 0 0)",
+          "--card": "lab(100% 0 0)",
+          "--card-foreground": "lab(2.75381% 0 0)",
+          "--popover": "lab(100% 0 0)",
+          "--primary": "lab(7.78201% -.0000149012 0)",
+          "--primary-foreground": "lab(98.26% 0 0)",
+          "--secondary": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted-foreground": "lab(48.496% 0 0)",
+          "--accent": "lab(96.52% -.0000298023 .0000119209)",
+          "--destructive": "lab(48.4493% 77.4328 61.5452)",
+          "--border": "lab(90.952% 0 -.0000119209)",
+          "--input": "lab(90.952% 0 -.0000119209)",
+          "--ring": "lab(66.128% -.0000298023 .0000119209)",
+          "--radius": ".625rem",
+          "--chart-1": "lab(84.92% 0 -.0000119209)",
+          "--chart-2": "lab(48.496% 0 0)",
+          "--chart-3": "lab(34.924% 0 0)",
+          "--chart-4": "lab(27.036% 0 0)",
+          "--chart-5": "lab(15.204% 0 -.00000596046)",
+          "--sidebar": "lab(98.26% 0 0)",
+          "--sidebar-foreground": "lab(2.75381% 0 0)",
+          "--sidebar-border": "lab(90.952% 0 -.0000119209)"
+        }
+      },
+      "darkVars": null,
+      "interactiveNote": {}
+    },
+    {
+      "slug": "crm",
+      "url": "https://shadcnuikit.com/dashboard/crm",
+      "metrics1440": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "title": "CRM Admin Dashboard Template for Shadcn UI",
+        "h1": {
+          "text": "CRM Dashboard",
+          "style": {
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "lineHeight": "28px"
+          }
+        },
+        "shell": {
+          "sidebarRect": {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 1340
+          },
+          "headerRect": {
+            "x": 257,
+            "y": 9,
+            "w": 1164,
+            "h": 48
+          },
+          "mainRect": {
+            "x": 256,
+            "y": 8,
+            "w": 1166,
+            "h": 1324
+          },
+          "mainPadding": "0px",
+          "bodyBg": "rgba(0, 0, 0, 0)",
+          "bodyFont": "Geist, \"Geist Fallback\""
+        },
+        "cardCount": 6,
+        "cards": [
+          {
+            "idx": 0,
+            "title": "Performance Overview",
+            "desc": "28 Oct - 24 Nov 2026",
+            "kpiSample": "48%",
+            "rect": {
+              "x": 273,
+              "y": 121,
+              "w": 1132,
+              "h": 172
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 1,
+            "title": "Leads by Source",
+            "desc": "Where new leads come from",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 309,
+              "w": 367,
+              "h": 385
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 2,
+            "title": "Tasks",
+            "desc": "Track and manage your upcoming tasks",
+            "kpiSample": "",
+            "rect": {
+              "x": 656,
+              "y": 309,
+              "w": 367,
+              "h": 385
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 3,
+            "title": "Sales Pipeline",
+            "desc": "",
+            "kpiSample": "",
+            "rect": {
+              "x": 1038,
+              "y": 309,
+              "w": 367,
+              "h": 385
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 4,
+            "title": "Leads",
+            "desc": "",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 710,
+              "w": 749,
+              "h": 605
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": true
+          },
+          {
+            "idx": 5,
+            "title": "Top Sales Reps",
+            "desc": "Closed deals this month",
+            "kpiSample": "",
+            "rect": {
+              "x": 1038,
+              "y": 710,
+              "w": 367,
+              "h": 605
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          }
+        ],
+        "tableCount": 1,
+        "chartCount": 2,
+        "cssVars": {
+          "--background": "lab(100% 0 0)",
+          "--foreground": "lab(2.75381% 0 0)",
+          "--card": "lab(100% 0 0)",
+          "--card-foreground": "lab(2.75381% 0 0)",
+          "--popover": "lab(100% 0 0)",
+          "--primary": "lab(7.78201% -.0000149012 0)",
+          "--primary-foreground": "lab(98.26% 0 0)",
+          "--secondary": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted-foreground": "lab(48.496% 0 0)",
+          "--accent": "lab(96.52% -.0000298023 .0000119209)",
+          "--destructive": "lab(48.4493% 77.4328 61.5452)",
+          "--border": "lab(90.952% 0 -.0000119209)",
+          "--input": "lab(90.952% 0 -.0000119209)",
+          "--ring": "lab(66.128% -.0000298023 .0000119209)",
+          "--radius": ".625rem",
+          "--chart-1": "lab(84.92% 0 -.0000119209)",
+          "--chart-2": "lab(48.496% 0 0)",
+          "--chart-3": "lab(34.924% 0 0)",
+          "--chart-4": "lab(27.036% 0 0)",
+          "--chart-5": "lab(15.204% 0 -.00000596046)",
+          "--sidebar": "lab(98.26% 0 0)",
+          "--sidebar-foreground": "lab(2.75381% 0 0)",
+          "--sidebar-border": "lab(90.952% 0 -.0000119209)"
+        }
+      },
+      "metrics1024": null,
+      "darkVars": null,
+      "interactiveNote": {}
+    },
+    {
+      "slug": "finance",
+      "url": "https://shadcnuikit.com/dashboard/finance",
+      "metrics1440": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "title": "Finance Admin Dashboard Template for Shadcn UI",
+        "h1": {
+          "text": "Finance Dashboard",
+          "style": {
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "lineHeight": "28px"
+          }
+        },
+        "shell": {
+          "sidebarRect": {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 1315
+          },
+          "headerRect": {
+            "x": 257,
+            "y": 9,
+            "w": 1164,
+            "h": 48
+          },
+          "mainRect": {
+            "x": 256,
+            "y": 8,
+            "w": 1166,
+            "h": 1299
+          },
+          "mainPadding": "0px",
+          "bodyBg": "rgba(0, 0, 0, 0)",
+          "bodyFont": "Geist, \"Geist Fallback\""
+        },
+        "cardCount": 10,
+        "cards": [
+          {
+            "idx": 0,
+            "title": "My balance",
+            "desc": "",
+            "kpiSample": "$125,430",
+            "rect": {
+              "x": 273,
+              "y": 121,
+              "w": 271,
+              "h": 163
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 1,
+            "title": "Net profit",
+            "desc": "",
+            "kpiSample": "$38,700",
+            "rect": {
+              "x": 560,
+              "y": 121,
+              "w": 271,
+              "h": 163
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 2,
+            "title": "Expenses",
+            "desc": "",
+            "kpiSample": "$26,450",
+            "rect": {
+              "x": 847,
+              "y": 121,
+              "w": 271,
+              "h": 163
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 3,
+            "title": "Pending invoices",
+            "desc": "",
+            "kpiSample": "$3,200",
+            "rect": {
+              "x": 1134,
+              "y": 121,
+              "w": 271,
+              "h": 163
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 4,
+            "title": "Income Sources",
+            "desc": "Total income this month",
+            "kpiSample": "$92,000",
+            "rect": {
+              "x": 273,
+              "y": 300,
+              "w": 367,
+              "h": 445
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "30px",
+              "fontWeight": "600",
+              "lineHeight": "36px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 5,
+            "title": "Monthly Expenses",
+            "desc": "Last 6 months",
+            "kpiSample": "$26,450",
+            "rect": {
+              "x": 656,
+              "y": 300,
+              "w": 367,
+              "h": 445
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "30px",
+              "fontWeight": "600",
+              "lineHeight": "36px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 6,
+            "title": "Spending Summary",
+            "desc": "Expenses by category this month",
+            "kpiSample": "",
+            "rect": {
+              "x": 1038,
+              "y": 300,
+              "w": 367,
+              "h": 445
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 7,
+            "title": "Transactions",
+            "desc": "Latest activity this month",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 761,
+              "w": 673,
+              "h": 529
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": true
+          },
+          {
+            "idx": 8,
+            "title": "Saving Goal",
+            "desc": "Emergency fund, due Dec 31",
+            "kpiSample": "$1,052.98",
+            "rect": {
+              "x": 962,
+              "y": 761,
+              "w": 443,
+              "h": 148
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "30px",
+              "fontWeight": "600",
+              "lineHeight": "36px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 9,
+            "title": "My Wallet",
+            "desc": "4 cards",
+            "kpiSample": "$5,325.57",
+            "rect": {
+              "x": 962,
+              "y": 925,
+              "w": 443,
+              "h": 365
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "16px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          }
+        ],
+        "tableCount": 1,
+        "chartCount": 6,
+        "cssVars": {
+          "--background": "lab(100% 0 0)",
+          "--foreground": "lab(2.75381% 0 0)",
+          "--card": "lab(100% 0 0)",
+          "--card-foreground": "lab(2.75381% 0 0)",
+          "--popover": "lab(100% 0 0)",
+          "--primary": "lab(7.78201% -.0000149012 0)",
+          "--primary-foreground": "lab(98.26% 0 0)",
+          "--secondary": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted-foreground": "lab(48.496% 0 0)",
+          "--accent": "lab(96.52% -.0000298023 .0000119209)",
+          "--destructive": "lab(48.4493% 77.4328 61.5452)",
+          "--border": "lab(90.952% 0 -.0000119209)",
+          "--input": "lab(90.952% 0 -.0000119209)",
+          "--ring": "lab(66.128% -.0000298023 .0000119209)",
+          "--radius": ".625rem",
+          "--chart-1": "lab(84.92% 0 -.0000119209)",
+          "--chart-2": "lab(48.496% 0 0)",
+          "--chart-3": "lab(34.924% 0 0)",
+          "--chart-4": "lab(27.036% 0 0)",
+          "--chart-5": "lab(15.204% 0 -.00000596046)",
+          "--sidebar": "lab(98.26% 0 0)",
+          "--sidebar-foreground": "lab(2.75381% 0 0)",
+          "--sidebar-border": "lab(90.952% 0 -.0000119209)"
+        }
+      },
+      "metrics1024": null,
+      "darkVars": null,
+      "interactiveNote": {}
+    },
+    {
+      "slug": "project-management",
+      "url": "https://shadcnuikit.com/dashboard/project-management",
+      "metrics1440": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "title": "Project Management Admin Dashboard for Shadcn UI",
+        "h1": {
+          "text": "Project Dashboard",
+          "style": {
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "lineHeight": "28px"
+          }
+        },
+        "shell": {
+          "sidebarRect": {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 1983
+          },
+          "headerRect": {
+            "x": 257,
+            "y": 9,
+            "w": 1164,
+            "h": 48
+          },
+          "mainRect": {
+            "x": 256,
+            "y": 8,
+            "w": 1166,
+            "h": 1967
+          },
+          "mainPadding": "0px",
+          "bodyBg": "rgba(0, 0, 0, 0)",
+          "bodyFont": "Geist, \"Geist Fallback\""
+        },
+        "cardCount": 10,
+        "cards": [
+          {
+            "idx": 0,
+            "title": "Total Revenue",
+            "desc": "",
+            "kpiSample": "$45,231.89",
+            "rect": {
+              "x": 273,
+              "y": 177,
+              "w": 271,
+              "h": 115
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 1,
+            "title": "Active Projects",
+            "desc": "",
+            "kpiSample": "1,423",
+            "rect": {
+              "x": 560,
+              "y": 177,
+              "w": 271,
+              "h": 115
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 2,
+            "title": "New Leads",
+            "desc": "",
+            "kpiSample": "3,500",
+            "rect": {
+              "x": 847,
+              "y": 177,
+              "w": 271,
+              "h": 115
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 3,
+            "title": "Time Spent",
+            "desc": "",
+            "kpiSample": "168h 40m",
+            "rect": {
+              "x": 1134,
+              "y": 177,
+              "w": 271,
+              "h": 115
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 4,
+            "title": "Projects Overview",
+            "desc": "Tasks completed vs started",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 308,
+              "w": 749,
+              "h": 274
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 5,
+            "title": "Team",
+            "desc": "Professionals across all projects",
+            "kpiSample": "357",
+            "rect": {
+              "x": 1038,
+              "y": 308,
+              "w": 367,
+              "h": 274
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 6,
+            "title": "Reminders",
+            "desc": "Your upcoming tasks and meetings",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 599,
+              "w": 1132,
+              "h": 415
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 7,
+            "title": "Achievement by Year",
+            "desc": "",
+            "kpiSample": "57projects",
+            "rect": {
+              "x": 273,
+              "y": 1030,
+              "w": 558,
+              "h": 401
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "24px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 8,
+            "title": "Project Efficiency",
+            "desc": "Visitors by month, January to May",
+            "kpiSample": "",
+            "rect": {
+              "x": 847,
+              "y": 1030,
+              "w": 558,
+              "h": 401
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 9,
+            "title": "Recent Projects",
+            "desc": "",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 1447,
+              "w": 1132,
+              "h": 495
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": true
+          }
+        ],
+        "tableCount": 1,
+        "chartCount": 12,
+        "cssVars": {
+          "--background": "lab(100% 0 0)",
+          "--foreground": "lab(2.75381% 0 0)",
+          "--card": "lab(100% 0 0)",
+          "--card-foreground": "lab(2.75381% 0 0)",
+          "--popover": "lab(100% 0 0)",
+          "--primary": "lab(7.78201% -.0000149012 0)",
+          "--primary-foreground": "lab(98.26% 0 0)",
+          "--secondary": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted-foreground": "lab(48.496% 0 0)",
+          "--accent": "lab(96.52% -.0000298023 .0000119209)",
+          "--destructive": "lab(48.4493% 77.4328 61.5452)",
+          "--border": "lab(90.952% 0 -.0000119209)",
+          "--input": "lab(90.952% 0 -.0000119209)",
+          "--ring": "lab(66.128% -.0000298023 .0000119209)",
+          "--radius": ".625rem",
+          "--chart-1": "lab(84.92% 0 -.0000119209)",
+          "--chart-2": "lab(48.496% 0 0)",
+          "--chart-3": "lab(34.924% 0 0)",
+          "--chart-4": "lab(27.036% 0 0)",
+          "--chart-5": "lab(15.204% 0 -.00000596046)",
+          "--sidebar": "lab(98.26% 0 0)",
+          "--sidebar-foreground": "lab(2.75381% 0 0)",
+          "--sidebar-border": "lab(90.952% 0 -.0000119209)"
+        }
+      },
+      "metrics1024": null,
+      "darkVars": null,
+      "interactiveNote": {}
+    },
+    {
+      "slug": "hospital-management",
+      "url": "https://shadcnuikit.com/dashboard/hospital-management",
+      "metrics1440": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "title": "Hospital Management Dashboard Template for Shadcn UI",
+        "h1": {
+          "text": "Hospital Management",
+          "style": {
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "lineHeight": "28px"
+          }
+        },
+        "shell": {
+          "sidebarRect": {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 1818
+          },
+          "headerRect": {
+            "x": 257,
+            "y": 9,
+            "w": 1164,
+            "h": 48
+          },
+          "mainRect": {
+            "x": 256,
+            "y": 8,
+            "w": 1166,
+            "h": 1802
+          },
+          "mainPadding": "0px",
+          "bodyBg": "rgba(0, 0, 0, 0)",
+          "bodyFont": "Geist, \"Geist Fallback\""
+        },
+        "cardCount": 8,
+        "cards": [
+          {
+            "idx": 0,
+            "title": "",
+            "desc": "",
+            "kpiSample": "2,350",
+            "rect": {
+              "x": 273,
+              "y": 177,
+              "w": 1132,
+              "h": 112
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": null,
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 1,
+            "title": "Patient Visits by Gender",
+            "desc": "Monthly visits, 2026",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 305,
+              "w": 640,
+              "h": 458
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 2,
+            "title": "Patients by Department",
+            "desc": "Share of patients this month",
+            "kpiSample": "",
+            "rect": {
+              "x": 929,
+              "y": 305,
+              "w": 476,
+              "h": 458
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 3,
+            "title": "",
+            "desc": "",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 779,
+              "w": 367,
+              "h": 495
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": null,
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": true
+          },
+          {
+            "idx": 4,
+            "title": "Notes",
+            "desc": "7 notes for the team",
+            "kpiSample": "",
+            "rect": {
+              "x": 656,
+              "y": 779,
+              "w": 367,
+              "h": 495
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 5,
+            "title": "Top Treatment",
+            "desc": "Patients and recovery rate by treatment",
+            "kpiSample": "3,278",
+            "rect": {
+              "x": 1038,
+              "y": 779,
+              "w": 367,
+              "h": 495
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "30px",
+              "fontWeight": "600",
+              "lineHeight": "36px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 6,
+            "title": "Upcoming Appointments",
+            "desc": "Next 7 days",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 1291,
+              "w": 640,
+              "h": 486
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": true
+          },
+          {
+            "idx": 7,
+            "title": "Patients with Last Procedure",
+            "desc": "Most recent procedures",
+            "kpiSample": "",
+            "rect": {
+              "x": 929,
+              "y": 1291,
+              "w": 476,
+              "h": 486
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          }
+        ],
+        "tableCount": 2,
+        "chartCount": 4,
+        "cssVars": {
+          "--background": "lab(100% 0 0)",
+          "--foreground": "lab(2.75381% 0 0)",
+          "--card": "lab(100% 0 0)",
+          "--card-foreground": "lab(2.75381% 0 0)",
+          "--popover": "lab(100% 0 0)",
+          "--primary": "lab(7.78201% -.0000149012 0)",
+          "--primary-foreground": "lab(98.26% 0 0)",
+          "--secondary": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted-foreground": "lab(48.496% 0 0)",
+          "--accent": "lab(96.52% -.0000298023 .0000119209)",
+          "--destructive": "lab(48.4493% 77.4328 61.5452)",
+          "--border": "lab(90.952% 0 -.0000119209)",
+          "--input": "lab(90.952% 0 -.0000119209)",
+          "--ring": "lab(66.128% -.0000298023 .0000119209)",
+          "--radius": ".625rem",
+          "--chart-1": "lab(84.92% 0 -.0000119209)",
+          "--chart-2": "lab(48.496% 0 0)",
+          "--chart-3": "lab(34.924% 0 0)",
+          "--chart-4": "lab(27.036% 0 0)",
+          "--chart-5": "lab(15.204% 0 -.00000596046)",
+          "--sidebar": "lab(98.26% 0 0)",
+          "--sidebar-foreground": "lab(2.75381% 0 0)",
+          "--sidebar-border": "lab(90.952% 0 -.0000119209)"
+        }
+      },
+      "metrics1024": {
+        "viewport": {
+          "width": 1024,
+          "height": 900
+        },
+        "title": "Hospital Management Dashboard Template for Shadcn UI",
+        "h1": {
+          "text": "Hospital Management",
+          "style": {
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "lineHeight": "28px"
+          }
+        },
+        "shell": {
+          "sidebarRect": {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 2332
+          },
+          "headerRect": {
+            "x": 257,
+            "y": 9,
+            "w": 748,
+            "h": 48
+          },
+          "mainRect": {
+            "x": 256,
+            "y": 8,
+            "w": 750,
+            "h": 2316
+          },
+          "mainPadding": "0px",
+          "bodyBg": "rgba(0, 0, 0, 0)",
+          "bodyFont": "Geist, \"Geist Fallback\""
+        },
+        "cardCount": 8,
+        "cards": [
+          {
+            "idx": 0,
+            "title": "",
+            "desc": "",
+            "kpiSample": "2,350",
+            "rect": {
+              "x": 273,
+              "y": 177,
+              "w": 716,
+              "h": 112
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": null,
+            "kpiStyle": {
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "32px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 1,
+            "title": "Patient Visits by Gender",
+            "desc": "Monthly visits, 2026",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 305,
+              "w": 402,
+              "h": 458
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 2,
+            "title": "Patients by Department",
+            "desc": "Share of patients this month",
+            "kpiSample": "",
+            "rect": {
+              "x": 691,
+              "y": 305,
+              "w": 298,
+              "h": 458
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": true,
+            "hasTable": false
+          },
+          {
+            "idx": 3,
+            "title": "",
+            "desc": "",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 779,
+              "w": 350,
+              "h": 495
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": null,
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": true
+          },
+          {
+            "idx": 4,
+            "title": "Notes",
+            "desc": "7 notes for the team",
+            "kpiSample": "",
+            "rect": {
+              "x": 639,
+              "y": 779,
+              "w": 350,
+              "h": 495
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 5,
+            "title": "Top Treatment",
+            "desc": "Patients and recovery rate by treatment",
+            "kpiSample": "3,278",
+            "rect": {
+              "x": 273,
+              "y": 1291,
+              "w": 350,
+              "h": 464
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": {
+              "fontSize": "30px",
+              "fontWeight": "600",
+              "lineHeight": "36px",
+              "fontVariantNumeric": "tabular-nums",
+              "fontFamily": "Geist, \"Geist Fallback\""
+            },
+            "hasChart": false,
+            "hasTable": false
+          },
+          {
+            "idx": 6,
+            "title": "Upcoming Appointments",
+            "desc": "Next 7 days",
+            "kpiSample": "",
+            "rect": {
+              "x": 273,
+              "y": 1771,
+              "w": 402,
+              "h": 520
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": true
+          },
+          {
+            "idx": 7,
+            "title": "Patients with Last Procedure",
+            "desc": "Most recent procedures",
+            "kpiSample": "",
+            "rect": {
+              "x": 691,
+              "y": 1771,
+              "w": 298,
+              "h": 520
+            },
+            "style": {
+              "radius": "14px",
+              "padding": "16px 0px",
+              "bg": "lab(100 0 0)",
+              "borderColor": "lab(90.952 0 -0.0000119209)",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.145 -0.00000143796 0.00000340492 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "gap": "12px"
+            },
+            "titleStyle": {
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "lineHeight": "19.25px"
+            },
+            "kpiStyle": null,
+            "hasChart": false,
+            "hasTable": false
+          }
+        ],
+        "tableCount": 2,
+        "chartCount": 4,
+        "cssVars": {
+          "--background": "lab(100% 0 0)",
+          "--foreground": "lab(2.75381% 0 0)",
+          "--card": "lab(100% 0 0)",
+          "--card-foreground": "lab(2.75381% 0 0)",
+          "--popover": "lab(100% 0 0)",
+          "--primary": "lab(7.78201% -.0000149012 0)",
+          "--primary-foreground": "lab(98.26% 0 0)",
+          "--secondary": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted": "lab(96.52% -.0000298023 .0000119209)",
+          "--muted-foreground": "lab(48.496% 0 0)",
+          "--accent": "lab(96.52% -.0000298023 .0000119209)",
+          "--destructive": "lab(48.4493% 77.4328 61.5452)",
+          "--border": "lab(90.952% 0 -.0000119209)",
+          "--input": "lab(90.952% 0 -.0000119209)",
+          "--ring": "lab(66.128% -.0000298023 .0000119209)",
+          "--radius": ".625rem",
+          "--chart-1": "lab(84.92% 0 -.0000119209)",
+          "--chart-2": "lab(48.496% 0 0)",
+          "--chart-3": "lab(34.924% 0 0)",
+          "--chart-4": "lab(27.036% 0 0)",
+          "--chart-5": "lab(15.204% 0 -.00000596046)",
+          "--sidebar": "lab(98.26% 0 0)",
+          "--sidebar-foreground": "lab(2.75381% 0 0)",
+          "--sidebar-border": "lab(90.952% 0 -.0000119209)"
+        }
+      },
+      "darkVars": null,
+      "interactiveNote": {}
+    }
+  ],
+  "round2": [
+    {
+      "slug": "ai-analytics",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://shadcnuikit.com/dashboard/ai-analytics",
+      "title": "AI Analytics Admin Dashboard for Shadcn UI",
+      "h1": "AI Analytics",
+      "headings": [
+        "H1:AI Analytics"
+      ],
+      "cardCount": 12,
+      "cards": [
+        {
+          "idx": 0,
+          "title": "Volume",
+          "desc": "Total Tokens Generated",
+          "kpiSample": "2,450,230",
+          "rect": {
+            "x": 273,
+            "y": 161,
+            "w": 271,
+            "h": 141
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 1,
+          "title": "Activity",
+          "desc": "Total Interactions",
+          "kpiSample": "14,302",
+          "rect": {
+            "x": 560,
+            "y": 161,
+            "w": 271,
+            "h": 141
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 2,
+          "title": "Cost",
+          "desc": "Estimated Cost",
+          "kpiSample": "$245.80",
+          "rect": {
+            "x": 847,
+            "y": 161,
+            "w": 271,
+            "h": 141
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 3,
+          "title": "Efficiency",
+          "desc": "Cache Hit Rate",
+          "kpiSample": "68.4%",
+          "rect": {
+            "x": 1134,
+            "y": 161,
+            "w": 271,
+            "h": 141
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 4,
+          "title": "Daily token consumption",
+          "desc": "Input and output token volume across your workspace",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 318,
+            "w": 1132,
+            "h": 401
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": true,
+          "hasTable": false
+        },
+        {
+          "idx": 5,
+          "title": "Additional Tokens",
+          "desc": "Avg 296.96K (23$)",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 736,
+            "w": 367,
+            "h": 302
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": true,
+          "hasTable": false
+        },
+        {
+          "idx": 6,
+          "title": "Usage by Model",
+          "desc": "Avg 5.42K (23$)",
+          "kpiSample": "",
+          "rect": {
+            "x": 656,
+            "y": 736,
+            "w": 367,
+            "h": 302
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": true,
+          "hasTable": false
+        },
+        {
+          "idx": 7,
+          "title": "Requests",
+          "desc": "By country, last 28 days",
+          "kpiSample": "",
+          "rect": {
+            "x": 1038,
+            "y": 736,
+            "w": 367,
+            "h": 302
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 8,
+          "title": "Cost Breakdown",
+          "desc": "Share of total cost",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 1054,
+            "w": 367,
+            "h": 546
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": true,
+          "hasTable": false
+        },
+        {
+          "idx": 9,
+          "title": "Token Usage",
+          "desc": "Total tokens over time",
+          "kpiSample": "339,170",
+          "rect": {
+            "x": 656,
+            "y": 1054,
+            "w": 367,
+            "h": 546
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": true,
+          "hasTable": false
+        },
+        {
+          "idx": 10,
+          "title": "Model usage comparison",
+          "desc": "Sarah vs team benchmark",
+          "kpiSample": "",
+          "rect": {
+            "x": 1038,
+            "y": 1054,
+            "w": 367,
+            "h": 546
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 11,
+          "title": "Member usage",
+          "desc": "Top contributors by token volume",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 1616,
+            "w": 1132,
+            "h": 386
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": true
+        }
+      ],
+      "tableCount": 1,
+      "tableHeaders": [
+        "User",
+        "Role",
+        "Requests",
+        "Tokens used",
+        "Estimated cost",
+        "Change",
+        "Actions"
+      ],
+      "chartCount": 10,
+      "tabTexts": [
+        "Last 24 hours",
+        "Last 7 days",
+        "Last 30 days",
+        "Tokens",
+        "Cost",
+        "All",
+        "7d",
+        "1m",
+        "6m",
+        "1y",
+        "All",
+        "7d",
+        "1m",
+        "6m",
+        "1y"
+      ],
+      "hasFlowCanvas": false,
+      "visibleTextSample": "Shadcn Outlet Download Toggle theme TB AI Analytics Last 24 hours Last 7 days Last 30 days Export Report Volume Total Tokens Generated 2,450,230 of 5,000,000 Activity Total Interactions 14,302 of 18,000 Cost Estimated Cost $245.80 Efficiency Cache Hit Rate 68.4% of 80% goal Daily token consumption Input and output token volume across your workspace Input tokens Output tokens Tokens Cost Apr 2026 1 3 5 7 9 11 13 15 17 19 21 23 25 27 29 0 450K 900K 1.35M 1.80M Additional Tokens Avg 296.96K (23$) All 7d 1m 6m 1y Mon Tue Wed Thu Fri Sat Sun 0 250k 500k 750k 1M 1.25M Usage by Model Avg 5.42K (23$) All 7d 1m 6m 1y 10k 20k 30k 40k 50k Claude 3.5: 26.4k tokens (23% of total volume) Requests By country, last 28 days Australia 5,459 United States 4,863 Philippines 4,592 United Kingdom 3,952 Netherlands 963 Cost Breakdown Share of total cost $97.61Total GPT-4 $51.96 (53.2%) Claude 3 Opus $27.68 (28"
+    },
+    {
+      "slug": "workflow-automation",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://shadcnuikit.com/dashboard/workflow-automation",
+      "title": "Workflow Automation for Shadcn UI",
+      "h1": "Order processing",
+      "headings": [
+        "H2:Steps",
+        "H1:Order processing",
+        "H2:Add step"
+      ],
+      "cardCount": 0,
+      "cards": [],
+      "tableCount": 0,
+      "tableHeaders": [],
+      "chartCount": 0,
+      "tabTexts": [],
+      "hasFlowCanvas": true,
+      "visibleTextSample": "Shadcn Outlet Download Toggle theme Steps Click or drag onto the canvas. Favorites 2 ChatGPT Analyze and generate output Slack Send message Triggers 6 S Stripe Payment succeeded S Stripe Checkout completed Webhook Receive incoming webhook Schedule Run on a schedule Form New form submission Email New email received Actions 6 Google Sheets Add row ChatGPT Analyze and generate output Email Send email Slack Send message HS HubSpot Create or update contact Delay Wait before continuing Order processing Active 5 steps · Saved 2 hours ago Active Test run Save S Stripe USD 200+ payments Trigger Fires when a customer completes a purchase. Google Sheets Add row to Orders 2026 ChatGPT Summarize with gpt-4o-mini Email Send “Your order receipt” Slack Post to #orders Add step Select a trigger or action to add to the workflow"
+    },
+    {
+      "slug": "sales",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://shadcnuikit.com/dashboard/sales",
+      "title": "Sales Admin Dashboard for Shadcn UI",
+      "h1": "Sales Dashboard",
+      "headings": [
+        "H1:Sales Dashboard"
+      ],
+      "cardCount": 9,
+      "cards": [
+        {
+          "idx": 0,
+          "title": "Revenue Chart",
+          "desc": "Last 28 days",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 121,
+            "w": 558,
+            "h": 293
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": true,
+          "hasTable": false
+        },
+        {
+          "idx": 1,
+          "title": "Total Balance",
+          "desc": "",
+          "kpiSample": "$103,045",
+          "rect": {
+            "x": 847,
+            "y": 121,
+            "w": 271,
+            "h": 139
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 2,
+          "title": "Total Income",
+          "desc": "",
+          "kpiSample": "$78,000",
+          "rect": {
+            "x": 1134,
+            "y": 121,
+            "w": 271,
+            "h": 139
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 3,
+          "title": "Total Expense",
+          "desc": "",
+          "kpiSample": "$15,010",
+          "rect": {
+            "x": 847,
+            "y": 276,
+            "w": 271,
+            "h": 139
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 4,
+          "title": "Total Sales Tax",
+          "desc": "",
+          "kpiSample": "$9,090",
+          "rect": {
+            "x": 1134,
+            "y": 276,
+            "w": 271,
+            "h": 139
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 5,
+          "title": "Customer Orders",
+          "desc": "1 Jan - 12 Dec 2026",
+          "kpiSample": "45,637",
+          "rect": {
+            "x": 273,
+            "y": 430,
+            "w": 367,
+            "h": 369
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": true,
+          "hasTable": false
+        },
+        {
+          "idx": 6,
+          "title": "Sales by Countries",
+          "desc": "Keep track of all orders here",
+          "kpiSample": "",
+          "rect": {
+            "x": 656,
+            "y": 430,
+            "w": 749,
+            "h": 369
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 7,
+          "title": "Best Selling Product",
+          "desc": "Top-Selling Products at a Glance",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 816,
+            "w": 367,
+            "h": 620
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 8,
+          "title": "Track Order Status",
+          "desc": "Analyze growth and changes in visitor patterns",
+          "kpiSample": "43",
+          "rect": {
+            "x": 656,
+            "y": 816,
+            "w": 749,
+            "h": 620
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": true
+        }
+      ],
+      "tableCount": 1,
+      "tableHeaders": [
+        "ID",
+        "Customer Name",
+        "Qty Items",
+        "Amount",
+        "Payment Method",
+        "Status"
+      ],
+      "chartCount": 4,
+      "tabTexts": [
+        "Daily",
+        "Weekly",
+        "Monthly"
+      ],
+      "hasFlowCanvas": false,
+      "visibleTextSample": "Shadcn Outlet Download Toggle theme Sales Dashboard 11 Nov 2026 - 08 Dec 2026 Export Revenue Chart Last 28 days Daily Weekly Monthly Desktop 7,717 Mobile 6,437 Oct 28 Oct 31 Nov 3 Nov 6 Nov 9 Nov 12 Nov 15 Nov 18 Nov 21 Nov 24 Total Balance $103,045 +3.6% vs last month View details Total Income $78,000 +2.5% vs last month View details Total Expense $15,010 -6.0% vs last month View details Total Sales Tax $9,090 +5.0% vs last month View details Customer Orders 1 Jan - 12 Dec 2026 45,637 +9.4% +245 this month Orders 2,345 May Jun Jul Aug Sep Oct Nov Dec Sales by Countries Keep track of all orders here All products Top countries Top performing country $1,245,680 United States Revenue growth +34% United States and Canada Period 12 months Jan to Dec 2026 Best Selling Product Top-Selling Products at a Glance Sports Shoes 316 sold Black T-Shirt 274 sold Jeans 195 sold Red Sneakers 402 sold Red "
+    },
+    {
+      "slug": "logistics",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://shadcnuikit.com/dashboard/logistics",
+      "title": "Logistics Dashboard for Shadcn UI – Admin Dashboard Template",
+      "h1": "Logistics",
+      "headings": [
+        "H1:Logistics"
+      ],
+      "cardCount": 8,
+      "cards": [
+        {
+          "idx": 0,
+          "title": "",
+          "desc": "",
+          "kpiSample": "7",
+          "rect": {
+            "x": 273,
+            "y": 137,
+            "w": 1132,
+            "h": 104
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 1,
+          "title": "Live fleet",
+          "desc": "New York metro · updated 10:00",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 257,
+            "w": 756,
+            "h": 680
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 2,
+          "title": "Operations",
+          "desc": "Vehicles currently on the road",
+          "kpiSample": "",
+          "rect": {
+            "x": 1045,
+            "y": 257,
+            "w": 360,
+            "h": 187
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 3,
+          "title": "Alerts",
+          "desc": "5 open · 1 critical",
+          "kpiSample": "",
+          "rect": {
+            "x": 1045,
+            "y": 460,
+            "w": 360,
+            "h": 477
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 4,
+          "title": "Deliveries",
+          "desc": "1,875 packages · 5.3% late",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 953,
+            "w": 367,
+            "h": 287
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": true,
+          "hasTable": false
+        },
+        {
+          "idx": 5,
+          "title": "On-time by zone",
+          "desc": "90.4% average · target 90%",
+          "kpiSample": "",
+          "rect": {
+            "x": 656,
+            "y": 953,
+            "w": 367,
+            "h": 287
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 6,
+          "title": "Fleet status",
+          "desc": "10 vehicles",
+          "kpiSample": "",
+          "rect": {
+            "x": 1038,
+            "y": 953,
+            "w": 367,
+            "h": 287
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 7,
+          "title": "Active shipments",
+          "desc": "7 on the road right now",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 1257,
+            "w": 1132,
+            "h": 501
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": true
+        }
+      ],
+      "tableCount": 1,
+      "tableHeaders": [
+        "Shipment",
+        "Route",
+        "Vehicle",
+        "Next stop",
+        "Progress",
+        "Status"
+      ],
+      "chartCount": 2,
+      "tabTexts": [
+        "7d",
+        "14d"
+      ],
+      "hasFlowCanvas": false,
+      "visibleTextSample": "Shadcn Outlet Download Toggle theme Logistics Tuesday, November 24 · New York metro network Appointments New shipment Active vehicles 7 / 10 2 running late On-time delivery 94.7% Last 14 days Delivered today 64 122 packages still on board Exceptions 2 Shipments needing action Dock appointments 7 Next at 13:00 Live fleet New York metro · updated 10:00 Open live map TRK-208 Box truck · NY 84-KLM Delayed Ethan Brooks Next stop Long Island City ETA 10:20+25 min Stops 3 of 7 Remaining 16.4 km On route 5 Delayed 2 Completed 1 Idle 1 In workshop 1 Operations Vehicles currently on the road 57% Load factor 22,930 of 40,300 kg 94.7% On-time Last 14 days 66% Avg fuel 7 vehicles on route Alerts 5 open · 1 critical Engine temperature high TRK-115 at 97 °C on Bruckner Blvd · 09:52 Track TRK-115 Running 25 min late TRK-208 stuck in traffic on the BQE · 09:40 Track TRK-208 Service overdue TRK-611 is 220"
+    },
+    {
+      "slug": "crypto",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://shadcnuikit.com/dashboard/crypto",
+      "title": "Crypto Admin Dashboard Template for Shadcn UI",
+      "h1": "Crypto Dashboard",
+      "headings": [
+        "H1:Crypto Dashboard"
+      ],
+      "cardCount": 5,
+      "cards": [
+        {
+          "idx": 0,
+          "title": "Overview",
+          "desc": "Your crypto portfolio",
+          "kpiSample": "$46,200",
+          "rect": {
+            "x": 273,
+            "y": 121,
+            "w": 367,
+            "h": 378
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": true,
+          "hasTable": false
+        },
+        {
+          "idx": 1,
+          "title": "Digital Wallets",
+          "desc": "5 connected wallets",
+          "kpiSample": "",
+          "rect": {
+            "x": 656,
+            "y": 121,
+            "w": 367,
+            "h": 378
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 2,
+          "title": "$46,200",
+          "desc": "Trading",
+          "kpiSample": "$46,200",
+          "rect": {
+            "x": 1038,
+            "y": 121,
+            "w": 367,
+            "h": 378
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 3,
+          "title": "Recent Activities",
+          "desc": "Latest transactions across wallets",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 515,
+            "w": 367,
+            "h": 459
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 4,
+          "title": "Portfolio Value",
+          "desc": "Total value across all wallets",
+          "kpiSample": "$46,200",
+          "rect": {
+            "x": 656,
+            "y": 515,
+            "w": 749,
+            "h": 459
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": true,
+          "hasTable": false
+        }
+      ],
+      "tableCount": 0,
+      "tableHeaders": [],
+      "chartCount": 4,
+      "tabTexts": [
+        "Buy",
+        "Sell",
+        "1M",
+        "2M",
+        "6M",
+        "Max"
+      ],
+      "hasFlowCanvas": false,
+      "visibleTextSample": "Shadcn Outlet Download Toggle theme Crypto Dashboard Export Overview Your crypto portfolio Buy $46,200 +11.6% current balance vs last month Transactions 150 Wallets 5 USDT 4,620,910 +12% Digital Wallets 5 connected wallets View all Bitcoin Wallet 4.434953 BTC Ethereum Wallet 4.434953 ETH Avalanche Wallet 3.434953 AVAX Solana Wallet 12.508400 SOL Tether Wallet 2,500.00 USDT Trading $46,200 Buy Sell Coin Bitcoin/BTC Bitcoin/BTC Avalanche/AVAX Ethereum/ETH Solana/SOL Tether/USDT XRP/XRP Dogecoin/DOGE Amount (BTC) Amount (USD) Make Payment Network fee ≈ $1.20 · Settles in about 10 minutes Recent Activities Latest transactions across wallets View all Ethereum Buy Nov 28, 2024 · 11:34 PM 1.2500 ETH $3,812.40 Bitcoin Buy Nov 12, 2024 · 11:34 PM 0.0842 BTC $3,980.93 Tether Buy Nov 12, 2024 · 09:15 AM 2,500.00 USDT $2,500.00 Dogecoin Sell Nov 10, 2024 · 11:34 PM 12,500 DOGE $1,962.50 Avalanche Se"
+    },
+    {
+      "slug": "real-estate",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://shadcnuikit.com/dashboard/real-estate",
+      "title": "Real Estate Admin Dashboard for Shadcn UI",
+      "h1": "Real Estate Dashboard",
+      "headings": [
+        "H1:Real Estate Dashboard"
+      ],
+      "cardCount": 13,
+      "cards": [
+        {
+          "idx": 0,
+          "title": "Active Leads",
+          "desc": "",
+          "kpiSample": "120",
+          "rect": {
+            "x": 273,
+            "y": 121,
+            "w": 271,
+            "h": 115
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 1,
+          "title": "Total Revenue",
+          "desc": "",
+          "kpiSample": "$96.7M",
+          "rect": {
+            "x": 560,
+            "y": 121,
+            "w": 271,
+            "h": 115
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 2,
+          "title": "Active Listing",
+          "desc": "",
+          "kpiSample": "23",
+          "rect": {
+            "x": 847,
+            "y": 121,
+            "w": 271,
+            "h": 115
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 3,
+          "title": "Total Closed",
+          "desc": "",
+          "kpiSample": "42",
+          "rect": {
+            "x": 1134,
+            "y": 121,
+            "w": 271,
+            "h": 115
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 4,
+          "title": "Performance",
+          "desc": "Revenue and listing visits",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 252,
+            "w": 558,
+            "h": 371
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": true,
+          "hasTable": false
+        },
+        {
+          "idx": 5,
+          "title": "The Somerset",
+          "desc": "House · Recommended to 14 leads",
+          "kpiSample": "",
+          "rect": {
+            "x": 847,
+            "y": 252,
+            "w": 558,
+            "h": 225
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 6,
+          "title": "Deals",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 847,
+            "y": 493,
+            "w": 558,
+            "h": 130
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 7,
+          "title": "Reminders",
+          "desc": "Upcoming this month",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 639,
+            "w": 558,
+            "h": 381
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 8,
+          "title": "Leads",
+          "desc": "Recent inquiries to follow up",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 1036,
+            "w": 271,
+            "h": 290
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 9,
+          "title": "Sales Analytics",
+          "desc": "Revenue by sales channel",
+          "kpiSample": "",
+          "rect": {
+            "x": 560,
+            "y": 1036,
+            "w": 558,
+            "h": 290
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": true,
+          "hasTable": false
+        },
+        {
+          "idx": 10,
+          "title": "Property Overview",
+          "desc": "",
+          "kpiSample": "1,232",
+          "rect": {
+            "x": 1134,
+            "y": 1036,
+            "w": 271,
+            "h": 290
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 11,
+          "title": "Active Listings",
+          "desc": "7 properties on the market",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 1342,
+            "w": 845,
+            "h": 591
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": true
+        },
+        {
+          "idx": 12,
+          "title": "",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 1134,
+            "y": 1342,
+            "w": 271,
+            "h": 591
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": true
+        }
+      ],
+      "tableCount": 2,
+      "tableHeaders": [
+        "Property",
+        "Type",
+        "Cost",
+        "Active Leads",
+        "Views",
+        "Status",
+        "Su",
+        "Mo",
+        "Tu",
+        "We",
+        "Th",
+        "Fr",
+        "Sa"
+      ],
+      "chartCount": 2,
+      "tabTexts": [
+        "W",
+        "M",
+        "Y",
+        "All",
+        "Assigned",
+        "My Schedule"
+      ],
+      "hasFlowCanvas": false,
+      "visibleTextSample": "Shadcn Outlet Download TB Real Estate Dashboard 11 Nov 2026 - 08 Dec 2026 Export Active Leads 120 +12% vs last month Total Revenue $96.7M +12% vs last month Active Listing 23 -12% vs last month Total Closed 42 +12% vs last month Performance Revenue and listing visits W M Y Revenue Visits The Somerset House · Recommended to 14 leads Sold 175 Rented 125 Views 2K+ Deals 24% closed Closed 42 In progress 132 Reminders Upcoming this month OCT 08 Follow up with client Follow up with Mr. Aditya about payment status. U U OCT 12 Upload new photos Upload new listing photos for the new villa launch. U OCT 17 Review sales contract Review and sign contract draft for The Somerset sale. U U OCT 21 Schedule property viewing Arrange a viewing of Cheery Castle for the Chen family. U OCT 28 Renew listing agreement Renew the exclusive listing agreement for Summer House. U U Leads Recent inquiries to follow u"
+    },
+    {
+      "slug": "real-estate-filter",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://shadcnuikit.com/dashboard/real-estate/filter",
+      "title": "Real Estate Filter for Shadcn UI – Admin Dashboard Template",
+      "h1": "Properties",
+      "headings": [
+        "H1:Properties",
+        "H3:The Somerset",
+        "H3:Old Trafford Homes",
+        "H3:Maple Ridge Residence",
+        "H3:Bougenville House",
+        "H3:Sunset Villa Bali",
+        "H3:Medical Center Plaza",
+        "H3:Modern Office Tower",
+        "H3:Cozy Apartment Surabaya",
+        "H3:Shophouse Heritage"
+      ],
+      "cardCount": 10,
+      "cards": [
+        {
+          "idx": 0,
+          "title": "Filter",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 73,
+            "w": 320,
+            "h": 736
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "16px 0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 1,
+          "title": "The Somerset",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 609,
+            "y": 121,
+            "w": 255,
+            "h": 291
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px 0px 16px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 2,
+          "title": "Old Trafford Homes",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 880,
+            "y": 121,
+            "w": 255,
+            "h": 291
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px 0px 16px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 3,
+          "title": "Maple Ridge Residence",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 1150,
+            "y": 121,
+            "w": 255,
+            "h": 291
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px 0px 16px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 4,
+          "title": "Bougenville House",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 609,
+            "y": 428,
+            "w": 255,
+            "h": 291
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px 0px 16px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 5,
+          "title": "Sunset Villa Bali",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 880,
+            "y": 428,
+            "w": 255,
+            "h": 291
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px 0px 16px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 6,
+          "title": "Medical Center Plaza",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 1150,
+            "y": 428,
+            "w": 255,
+            "h": 291
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px 0px 16px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 7,
+          "title": "Modern Office Tower",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 609,
+            "y": 735,
+            "w": 255,
+            "h": 291
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px 0px 16px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 8,
+          "title": "Cozy Apartment Surabaya",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 880,
+            "y": 735,
+            "w": 255,
+            "h": 291
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px 0px 16px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        },
+        {
+          "idx": 9,
+          "title": "Shophouse Heritage",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 1150,
+            "y": 735,
+            "w": 255,
+            "h": 291
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px 0px 16px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": false
+        }
+      ],
+      "tableCount": 0,
+      "tableHeaders": [],
+      "chartCount": 0,
+      "tabTexts": [],
+      "hasFlowCanvas": false,
+      "visibleTextSample": "Shadcn Outlet Download Toggle theme Filter Reset Location All locations Price range All prices Under $10,000 $10,000 to $20,000 More than $20,000 Custom Property type All House Medical Office Shophouse Apartment Bedrooms Any Amenities Backyard Fireplace Garden Garage Gym Swimming Pool Surveillance Cameras Laundry Properties Recommended $19,999 /year The Somerset Jl. Klan Aldebaran Ou, Jakarta 4.6 8 rooms 4 beds 3 baths $22,396 /year Old Trafford Homes Jl. The Central Of Edelweis 5.0 4 rooms 3 beds 2 baths $15,000 /year Maple Ridge Residence Jl. Pegangsaan Timur, Jakarta 4.9 6 rooms 4 beds 2 baths $20,000 $18,989 /year Bougenville House Jl. Mencari Cinta Sejati, Jakarta 4.8 9 rooms 5 beds 3 baths $25,000 /year Sunset Villa Bali Jl. Pantai Kuta, Bali 4.7 5 rooms 3 beds 2 baths $45,000 /year Medical Center Plaza Jl. Sudirman, Jakarta 4.5 12 rooms 4 baths $55,000 /year Modern Office Tower Jl"
+    },
+    {
+      "slug": "real-estate-list",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://shadcnuikit.com/dashboard/real-estate/list",
+      "title": "Real Estate Property List for Shadcn UI – Admin Dashboard Template",
+      "h1": "Properties",
+      "headings": [
+        "H1:Properties"
+      ],
+      "cardCount": 1,
+      "cards": [
+        {
+          "idx": 0,
+          "title": "",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 121,
+            "w": 1132,
+            "h": 962
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": true
+        }
+      ],
+      "tableCount": 1,
+      "tableHeaders": [
+        "Property name",
+        "Status",
+        "Price",
+        "Sqft",
+        "Complaints"
+      ],
+      "chartCount": 0,
+      "tabTexts": [],
+      "hasFlowCanvas": false,
+      "visibleTextSample": "Shadcn Outlet Download Toggle theme Properties Add property Filters Property name Status Price Sqft Complaints The Somerset ID4567 For rent $610,000 – $630,000 50,000 70% Happy Lagoon Farm ID3321 For sale $880,000 – $930,000 45,000 44% Green Hangout Place ID2345 Renovation $650,000 – $690,000 95,000 53% Summer House ID9980 Under construction $640,000 – $670,000 100,000 10% Cheery Castle ID1144 For rent $580,000 – $620,000 80,000 90% Lazy Shore Palace ID0987 For sale $820,000 – $860,000 170,000 0% Willow Creek Villa ID5467 For rent $729,000 – $765,000 115,000 44% Bright Forest Camp ID2953 For sale $630,000 – $690,000 55,000 10% Mountain Fabric ID8989 For rent $910,000 – $960,000 200,000 53% Restful House ID4554 Renovation $860,000 – $940,000 110,000 44% Results: 1 - 10 of 16 10 1 2"
+    },
+    {
+      "slug": "hotel-bookings",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://shadcnuikit.com/dashboard/hotel/bookings",
+      "title": "Bookings for Shadcn UI",
+      "h1": "Bookings",
+      "headings": [
+        "H1:Bookings"
+      ],
+      "cardCount": 0,
+      "cards": [],
+      "tableCount": 0,
+      "tableHeaders": [],
+      "chartCount": 0,
+      "tabTexts": [],
+      "hasFlowCanvas": false,
+      "visibleTextSample": "Shadcn Outlet Download Toggle theme Bookings Tue, Dec 8 Booking Room Time 07:00 AM 08:00 AM 09:00 AM 10:00 AM 11:00 AM 12:00 AM 13:00 AM Room 1 ID1928309 Renata 07:00 PM - 08:00 PM Add ID1928312 Renata 09:00 PM - 10:00 PM Add ID1928314 Jauhari 11:00 PM - 12:00 PM Add Add Room 2 ID1928310 Marcel 07:00 PM - 08:00 PM Add ID1928313 Dr. Yosep 09:00 PM - 10:00 PM Add ID1928315 Anita 11:00 PM - 12:00 PM Add Add Room 3 ID1928311 Damar 07:00 PM - 10:00 PM Add Add Add Add Add Add Room 4 Add Add Add Add Add Add Add Room 5 Add Add Add Add Add Add Add Room 6 Add Add Add Add Add Add Add Room 7 Add Add Add Add Add Add Add"
+    },
+    {
+      "slug": "payment-transactions",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://shadcnuikit.com/dashboard/payment/transactions",
+      "title": "Transactions for Shadcn UI",
+      "h1": "Transactions",
+      "headings": [
+        "H1:Transactions"
+      ],
+      "cardCount": 1,
+      "cards": [
+        {
+          "idx": 0,
+          "title": "",
+          "desc": "",
+          "kpiSample": "",
+          "rect": {
+            "x": 273,
+            "y": 169,
+            "w": 1142,
+            "h": 679
+          },
+          "style": {
+            "radius": "14px",
+            "padding": "0px",
+            "bg": "lab(100 0 0)",
+            "borderColor": "lab(90.952 0 -0.0000119209)"
+          },
+          "hasChart": false,
+          "hasTable": true
+        }
+      ],
+      "tableCount": 1,
+      "tableHeaders": [
+        "Transaction",
+        "Status",
+        "Amount",
+        "Date"
+      ],
+      "chartCount": 0,
+      "tabTexts": [
+        "Latest",
+        "Upcoming"
+      ],
+      "hasFlowCanvas": false,
+      "visibleTextSample": "Shadcn Outlet Download Toggle theme Transactions 11 Nov 2026 - 08 Dec 2026 Latest Upcoming Filters Transaction Status Amount Date Payment from Stripe Completed +2,345.75 USD Aug 19, 2026 Open menu Withdrawal to JP Morgan Chase (0440) Completed -1,275.79 USD Aug 16, 2026 Open menu Payment from Paddle Completed +5,651.56 USD Aug 14, 2026 Open menu Withdrawal to Bank of America (3311) Pending -1,272.30 USD Aug 12, 2026 Open menu Payment from Shopify Payouts Completed +1,820.40 USD Aug 9, 2026 Open menu Withdrawal to HSBC (5522) Completed -1,679.35 USD Aug 7, 2026 Open menu Withdrawal to Citibank (2290) Failed -202.99 USD Aug 5, 2026 Open menu Payment from PayPal Completed +980.25 USD Aug 3, 2026 Open menu Withdrawal to JP Morgan Chase (1133) Completed -3,420.00 USD Jul 31, 2026 Open menu Payment from Lemon Squeezy Pending +1,145.90 USD Jul 29, 2026 Open menu Rows per page 10 1 - 10 of 12 Pr"
+    },
+    {
+      "slug": "widgets-analytics",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://shadcnuikit.com/dashboard/widgets/analytics",
+      "title": "Analytic Widgets for Shadcn UI – Admin Dashboard Template",
+      "h1": "Widgets",
+      "headings": [
+        "H1:Widgets"
+      ],
+      "cardCount": 0,
+      "cards": [],
+      "tableCount": 0,
+      "tableHeaders": [],
+      "chartCount": 0,
+      "tabTexts": [
+        "Fitness",
+        "E-commerce",
+        "Analytics"
+      ],
+      "hasFlowCanvas": false,
+      "visibleTextSample": "Shadcn Outlet Download Toggle theme Widgets Ready-made cards you can drop into any dashboard. Fitness E-commerce Analytics Coming soon..."
+    },
+    {
+      "slug": "widgets-ecommerce",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "url": "https://shadcnuikit.com/dashboard/widgets/ecommerce",
+      "title": "E-commerce Widgets for Shadcn UI – Admin Dashboard Template",
+      "h1": "Widgets",
+      "headings": [
+        "H1:Widgets"
+      ],
+      "cardCount": 0,
+      "cards": [],
+      "tableCount": 0,
+      "tableHeaders": [],
+      "chartCount": 0,
+      "tabTexts": [
+        "Fitness",
+        "E-commerce",
+        "Analytics"
+      ],
+      "hasFlowCanvas": false,
+      "visibleTextSample": "Shadcn Outlet Download Toggle theme Widgets Ready-made cards you can drop into any dashboard. Fitness E-commerce Analytics Coming soon..."
+    }
+  ],
+  "interactionAudit": {
+    "shellInspection": {
+      "btns": [
+        {
+          "i": 0,
+          "tag": "BUTTON",
+          "text": "",
+          "aria": "",
+          "classes": "group/button inline-flex shrink-0 items-center justify-center rounded-lg border "
+        },
+        {
+          "i": 1,
+          "tag": "BUTTON",
+          "text": "Shadcn Outlet",
+          "aria": "",
+          "classes": "group/button inline-flex shrink-0 items-center justify-center border border-tran"
+        },
+        {
+          "i": 2,
+          "tag": "A",
+          "text": "Download",
+          "aria": "",
+          "classes": "group/button inline-flex shrink-0 items-center justify-center border border-tran"
+        },
+        {
+          "i": 3,
+          "tag": "BUTTON",
+          "text": "",
+          "aria": "",
+          "classes": "group/button inline-flex shrink-0 items-center justify-center border border-tran"
+        },
+        {
+          "i": 4,
+          "tag": "BUTTON",
+          "text": "Toggle theme",
+          "aria": "",
+          "classes": "group/button inline-flex shrink-0 items-center justify-center border border-tran"
+        },
+        {
+          "i": 5,
+          "tag": "BUTTON",
+          "text": "",
+          "aria": "",
+          "classes": "group/button inline-flex shrink-0 items-center justify-center border border-tran"
+        }
+      ],
+      "sidebarGroups": [
+        "Dashboards",
+        "Apps",
+        "AI Apps",
+        "Pages",
+        "Others"
+      ],
+      "sidebarLinksCount": 39,
+      "sidebarLinks": [
+        {
+          "text": "Shadcn UI Kit",
+          "href": "/dashboard/default"
+        },
+        {
+          "text": "Classic Dashboard",
+          "href": "/dashboard/default"
+        },
+        {
+          "text": "Sales",
+          "href": "/dashboard/sales"
+        },
+        {
+          "text": "HR",
+          "href": "/dashboard/hr"
+        },
+        {
+          "text": "CRM",
+          "href": "/dashboard/crm"
+        },
+        {
+          "text": "Website Analytics",
+          "href": "/dashboard/website-analytics"
+        },
+        {
+          "text": "AI Analytics",
+          "href": "/dashboard/ai-analytics"
+        },
+        {
+          "text": "File Manager",
+          "href": "/dashboard/file-manager"
+        },
+        {
+          "text": "Crypto",
+          "href": "/dashboard/crypto"
+        },
+        {
+          "text": "Hospital Management",
+          "href": "/dashboard/hospital-management"
+        },
+        {
+          "text": "Finance Dashboard",
+          "href": "/dashboard/finance"
+        },
+        {
+          "text": "Kanban",
+          "href": "/dashboard/apps/kanban"
+        },
+        {
+          "text": "Notes",
+          "href": "/dashboard/apps/notes"
+        },
+        {
+          "text": "Chats",
+          "href": "/dashboard/apps/chat"
+        },
+        {
+          "text": "Social Media",
+          "href": "/dashboard/apps/social-media"
+        },
+        {
+          "text": "Workflow Automation",
+          "href": "/dashboard/workflow-automation"
+        },
+        {
+          "text": "Mail",
+          "href": "/dashboard/apps/mail"
+        },
+        {
+          "text": "Todo List App",
+          "href": "/dashboard/apps/todo-list-app"
+        },
+        {
+          "text": "Tasks",
+          "href": "/dashboard/apps/tasks"
+        },
+        {
+          "text": "Calendar",
+          "href": "/dashboard/apps/calendar"
+        },
+        {
+          "text": "File Manager",
+          "href": "/dashboard/apps/file-manager"
+        },
+        {
+          "text": "Api Keys",
+          "href": "/dashboard/apps/api-keys"
+        },
+        {
+          "text": "AI Chat",
+          "href": "/dashboard/apps/ai-chat"
+        },
+        {
+          "text": "AI Chat V2",
+          "href": "/dashboard/apps/ai-chat-v2"
+        },
+        {
+          "text": "Image Generator",
+          "href": "/dashboard/apps/ai-image-generator"
+        },
+        {
+          "text": "Text to Speech",
+          "href": "/dashboard/apps/text-to-speech"
+        },
+        {
+          "text": "Users List",
+          "href": "/dashboard/pages/users"
+        },
+        {
+          "text": "Profile V1",
+          "href": "/dashboard/pages/profile"
+        },
+        {
+          "text": "Profile V2",
+          "href": "/dashboard/pages/user-profile"
+        },
+        {
+          "text": "Onboarding Flow",
+          "href": "/dashboard/pages/onboarding-flow"
+        },
+        {
+          "text": "Notifications Page",
+          "href": "/dashboard/pages/notifications"
+        },
+        {
+          "text": "Get This Template",
+          "href": "/pricing"
+        },
+        {
+          "text": "Components",
+          "href": "/components"
+        },
+        {
+          "text": "Blocks",
+          "href": "/blocks"
+        },
+        {
+          "text": "Examples",
+          "href": "/examples"
+        },
+        {
+          "text": "WebsiteTemplates",
+          "href": "/templates"
+        },
+        {
+          "text": "Illustrations",
+          "href": "/illustrations"
+        },
+        {
+          "text": "Github",
+          "href": "https://github.com/bundui"
+        },
+        {
+          "text": "Get all 16 dashboards · $79",
+          "href": "https://shadcnuikit.com/pricing"
+        }
+      ]
+    },
+    "initialTabs": [
+      {
+        "text": "Last 24 hours",
+        "state": "active"
+      },
+      {
+        "text": "Last 7 days",
+        "state": "inactive"
+      },
+      {
+        "text": "Last 30 days",
+        "state": "inactive"
+      },
+      {
+        "text": "Tokens",
+        "state": "active"
+      },
+      {
+        "text": "Cost",
+        "state": "inactive"
+      },
+      {
+        "text": "All",
+        "state": "inactive"
+      }
+    ],
+    "commandPaletteOpen": {
+      "open": true,
+      "text": "SearchDashboardsClassic DashboardE-commercePayment DashboardHotel DashboardProject ManagementReal EstateSalesHRCRMWebsite AnalyticsAI AnalyticsFile ManagerCryptoAcademy/SchoolHospital ManagementFinance DashboardLogisticsAffiliateAppsKanbanNotesChatsSocial MediaWorkflow AutomationMailTodo List AppTas"
+    }
+  }
+}
